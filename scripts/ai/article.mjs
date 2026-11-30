@@ -1,5 +1,6 @@
 // ニュース記事の取得と本文の抽出
 import { jinaReady, jinaRead } from '../jina.mjs';
+import { firecrawlLocalReady, firecrawlLocalRead } from '../firecrawl-local.mjs';
 const UA = 'Mozilla/5.0 (compatible; haveibeenmorasareta-bot; +https://github.com/n0bisuke/haveibeenmorasareta)';
 const MAX_TEXT = Number(process.env.ARTICLE_MAX_CHARS) || 8000;
 
@@ -96,7 +97,8 @@ function toText(html) {
 }
 
 // 候補（RSS の項目）から元記事を取得して本文を返す
-// 直接取得できない・本文が短いページ（JavaScript で描画するページなど）は、JINA_API_KEY があれば Jina Reader で読み直す
+// 直接取得できない・本文が短いページ（JavaScript で描画するページなど）は、Firecrawl Local（FIRECRAWL_LOCAL_URL）、
+// JINA_API_KEY があれば Jina Reader の順で読み直す
 export async function loadArticle(candidate) {
   const url = await resolveGoogleNews(candidate.url);
   let direct;
@@ -108,9 +110,22 @@ export async function loadArticle(candidate) {
   } catch (e) {
     direct = e;
   }
-  if (!jinaReady) throw direct;
-  const page = await jinaRead(url);
-  const text = page.text.replace(/[ \t\u3000]+/g, ' ').replace(/\n{2,}/g, '\n').trim().slice(0, MAX_TEXT);
-  if (text.length < 150) throw new Error(`本文を取得できませんでした（直接: ${direct.message} / Jina でも本文なし）`);
-  return { url: page.url, title: page.title || candidate.title, published: page.published, text };
+  const errors = [`直接: ${direct.message}`];
+  // Firecrawl Local（Actions で起動したとき）→ Jina Reader の順に読み直す
+  const readers = [
+    ...(firecrawlLocalReady ? [['Firecrawl Local', firecrawlLocalRead]] : []),
+    ...(jinaReady ? [['Jina', jinaRead]] : []),
+  ];
+  if (!readers.length) throw direct;
+  for (const [name, read] of readers) {
+    try {
+      const page = await read(url);
+      const text = page.text.replace(/[ \t\u3000]+/g, ' ').replace(/\n{2,}/g, '\n').trim().slice(0, MAX_TEXT);
+      if (text.length >= 150) return { url: page.url, title: page.title || candidate.title, published: page.published, text };
+      errors.push(`${name}: 本文なし`);
+    } catch (e) {
+      errors.push(`${name}: ${e.message}`);
+    }
+  }
+  throw new Error(`本文を取得できませんでした（${errors.join(' / ')}）`);
 }

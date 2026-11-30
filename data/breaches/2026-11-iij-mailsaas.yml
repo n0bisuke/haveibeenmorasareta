@@ -1,0 +1,24 @@
+organization: 株式会社インターネットイニシアティブ（IIJ）
+services:
+  - ISP向けMailSaaSソリューション
+industry: IT・通信
+country: JP
+date_announced: 2026-11-30
+affected_count: 309342
+count_note: 最大13事業者のメールアドレスおよびメールパスワード情報が最大309,342件。実際に取得された範囲と件数は調査中。対象事業者名は公表されていない
+cause: unauthorized_access
+root_cause: ISP・ケーブルテレビ事業者向けメールサービスを構成するサーバ1台が第三者の不正アクセスを受けた。侵入経路は未公表
+data_types:
+  - メールアドレス
+  - パスワード（保管形式不明）
+summary: 一部のISP・ケーブルテレビ事業者に提供している「ISP向けMailSaaSソリューション」を構成するサーバ1台が第三者による不正アクセスを受け、最大13事業者のエンドユーザーのメールアドレスとメールパスワード情報が最大309,342件漏えいした可能性があると公表した。11月19日に利用事業者から不審な利用記録の相談を受けて調査し、26日に不正アクセスの痕跡を確認してサーバをネットワークから切り離した。その後、情報が外部から参照されたことを確認した。実際に取得された範囲と件数は調査中で、法人向けのIIJセキュアMXサービスやIIJmioなど他のサービスでは被害は確認されていないとしている。
+sources:
+  - title: 「ISP向けMailSaaSソリューション」への不正アクセスについて（IIJ）
+    url: https://www.iij.ad.jp/news/pressrelease/2026/1130.html
+  - title: IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性（INTERNET Watch）
+    url: https://internet.watch.impress.co.jp/docs/news/2160549.html
+  - title: IIJのISP向けメールシステムに不正アクセス、最大13事業者のユーザー情報が流出か IIJmioには影響なし（ITmedia Mobile）
+    url: https://www.itmedia.co.jp/mobile/articles/2611/30/news079.html
+checklist:
+  - text: 契約しているISP・ケーブルテレビ事業者から届くパスワード変更の案内を確認する
+  - text: プロバイダーのメールパスワードを他のサービスで使い回していれば変更する

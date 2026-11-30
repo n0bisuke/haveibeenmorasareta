@@ -8,12 +8,20 @@ status: investigating
 issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
 date_announced: 2026-11-25
 affected_count: null
-count_note: 漏えいした情報の種類・件数・影響顧客数は調査中で未公表
+count_note: 顧客企業10社の従業員・元従業員（10社の従業員数は計約12万人）。漏えい件数は未公表
 cause: unauthorized_access
 root_cause: 導入業務に使うクラウドストレージサービスのアカウントの一つが第三者に不正利用された
-summary: 株式会社WHI Holdingsは、子会社サイダスが「COMPANY Talent Management 2.0」の導入業務で利用するクラウドストレージサービスで、第三者にアカウントの一つが不正利用され、導入業務に関する情報の一部が外部に漏えいしたと公表した。当該アカウントは直ちに無効化し、外部専門機関と連携して調査している。影響があると思われる顧客には個別に連絡するとしている。
+data_types:
+  - 氏名
+  - 生年月日
+  - パスワード（保管形式不明）
+  - アカウント名
+  - 従業員情報
+summary: 株式会社WHI Holdingsは、子会社サイダスが「COMPANY Talent Management 2.0」の導入業務で利用するクラウドストレージサービスで、第三者にアカウントの一つが不正利用され、導入業務に関する情報の一部が外部に漏えいしたと公表した。当該アカウントは直ちに無効化し、外部専門機関と連携して調査している。影響があると思われる顧客には個別に連絡するとしている。11月30日に提出した訂正有価証券届出書で、顧客企業10社の従業員・元従業員の氏名、生年月日、ログインID・パスワード、給与・賞与、人事評価、一部の要配慮個人情報が流出したと明らかにした。攻撃者とみられる人物が情報の公開を予告し、一部はすでに公開されたとしている。
 sources:
   - title: 不正アクセスによる情報漏洩に関するお知らせ（第1報）（WHI Holdings）
     url: https://www.whi-holdings.co.jp/ja/news/news-20261125.html
   - title: WHI Holdings子会社のサイダスで情報漏えい「COMPANY Talent Management 2.0」導入業務用クラウドストレージに不正アクセス（セキュリティ対策Lab）
     url: https://rocket-boys.co.jp/security-measures-lab/whi_holdings_cydas_ctm20_cloud_storage_data_breach_202611/
+  - title: 日本経済新聞（旧ワークスアプリのWHI、子会社で顧客10社の給与・評価など情報流出）
+    url: https://www.nikkei.com/article/DGXZQOUC3080L0Q6A131C2000000/

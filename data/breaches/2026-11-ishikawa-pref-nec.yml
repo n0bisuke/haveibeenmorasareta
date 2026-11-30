@@ -1,0 +1,24 @@
+organization: 石川県
+services:
+  - 県関係人口ポータルサイト「いしかわのWa!」
+industry: 行政
+country: JP
+org_type: local_gov
+prefecture: 石川県
+date_occurred: 2026-11-16
+date_announced: 2026-11-18
+affected_count: 4
+count_note: 利用者4名分（詳細調査中）
+cause: third_party
+root_cause: サイトの基盤であるNEC製「NEC応援経済圏構築プラットフォーム」が不正アクセスを受けた
+vendor:
+  name: 日本電気株式会社
+data_types:
+  - 氏名
+  - 会員ID
+summary: 石川県は、県関係人口ポータルサイト「いしかわのWa!」の各種機能の基盤であるNEC製「NEC応援経済圏構築プラットフォーム」が不正アクセスを受け、利用者4名分の氏名と内部管理用のIDが漏えいした可能性があると公表した。契約先の石川コンピュータ・センターから報告を受けた。NECが11月16日夕方に不正アクセスの兆候を検知し、17日未明に侵入経路を遮断、同日午後にサイトを閉鎖した。詳細は調査中で、復旧時期は未定としている。
+sources:
+  - title: 石川県 「いしかわのＷａ!」への不正アクセスについて（PDF）
+    url: https://www.pref.ishikawa.lg.jp/shinkou/documents/ishikawanowa1118.pdf
+  - title: ScanNetSecurity 「NEC応援経済圏構築プラットフォーム」に不正アクセス、「いしかわのWa!」利用者の個人情報が漏えいした可能性
+    url: https://scan.netsecurity.ne.jp/article/2026/11/30/56928.html

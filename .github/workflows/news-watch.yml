@@ -62,6 +62,9 @@ jobs:
           path: ai-state
           key: ai-state-${{ github.run_id }}
           restore-keys: ai-state-
+      # 記事の本文を API キーなしで取得する Firecrawl Local を起動する（失敗しても Jina だけで続ける）
+      - uses: ./.github/actions/firecrawl-local
+        continue-on-error: true
       - run: node scripts/ai-draft.mjs --in candidates.json --out ai-out --state ai-state/seen.json
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
