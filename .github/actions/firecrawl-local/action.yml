@@ -1,0 +1,47 @@
+# Firecrawl Local（https://docs.firecrawl.dev/quickstarts/firecrawl-local）をジョブ内で起動する
+#   ・API キーなしで、記事ページの取得と本文の抽出をランナー上で行う（Firecrawl の API の利用枠を使わない）
+#   ・起動できたら FIRECRAWL_LOCAL_URL を環境変数に設定し、scripts/ai/article.mjs が Jina より先に使う
+#   ・ビルド済みのバイナリは actions/cache に残し、2回目以降はビルドしない
+#   ・使う側のステップには continue-on-error: true を付け、失敗しても Jina だけで続ける
+name: Firecrawl Local を起動する
+description: firecrawl-local をインストール（キャッシュ）して localhost で serve する
+inputs:
+  version:
+    description: crates.io の firecrawl-local の版
+    default: '0.1.1'
+  port:
+    description: serve のポート
+    default: '3002'
+runs:
+  using: composite
+  steps:
+    - id: cache
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+      with:
+        path: ~/.firecrawl-local/bin
+        key: firecrawl-local-${{ inputs.version }}-${{ runner.os }}-${{ runner.arch }}
+    - if: steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      env:
+        VERSION: ${{ inputs.version }}
+      run: cargo install firecrawl-local --version "$VERSION" --locked --root ~/.firecrawl-local
+    - shell: bash
+      env:
+        PORT: ${{ inputs.port }}
+        # ページを直接取れなかったときだけ Firecrawl Cloud が取得する（API キーなし）。検索などは使わない
+        FIRECRAWL_CLOUD: auto
+      run: |
+        BIN=~/.firecrawl-local/bin/firecrawl-local
+        "$BIN" --version
+        nohup "$BIN" serve --port "$PORT" > "$RUNNER_TEMP/firecrawl-local.log" 2>&1 &
+        for i in $(seq 1 30); do
+          if curl -fsS "http://127.0.0.1:$PORT/health" > /dev/null; then
+            echo "FIRECRAWL_LOCAL_URL=http://127.0.0.1:$PORT" >> "$GITHUB_ENV"
+            echo "Firecrawl Local を起動しました（http://127.0.0.1:$PORT）"
+            exit 0
+          fi
+          sleep 1
+        done
+        cat "$RUNNER_TEMP/firecrawl-local.log"
+        echo "::warning::Firecrawl Local を起動できませんでした。Jina だけで続けます"
+        exit 1
