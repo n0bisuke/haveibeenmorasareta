@@ -1,0 +1,21 @@
+organization: 日本アムウェイ合同会社
+services:
+  - 会員向けサイト「amwaylive」
+industry: 小売・EC
+country: JP
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_occurred: 2026-11-26
+date_announced: 2026-11-27
+affected_count: null
+count_note: ごく一部の会員アカウントへの不正アクセスとしており、件数と個人情報への影響は調査中
+cause: unauthorized_access
+root_cause: 会員向けサイトamwayliveの一部会員アカウントに第三者が不正アクセスした。原因は調査中
+summary: 会員向けサイト「amwaylive」で、11月26日から27日午前10時ごろまでの間に、ごく一部の会員アカウントへの第三者による不正アクセスを確認したと公表した。amwayliveを停止し、外部専門家と連携して原因と影響範囲を調べている。影響を受けた可能性のあるアカウントの確認や、アカウント情報の変更、本人によらない注文への対応を進めているとしている。個人情報への影響は調査中で、件数は公表していない。
+sources:
+  - title: 日本アムウェイ amwayliveにおける一部会員アカウントへの不正アクセスについて
+    url: https://www.amway.co.jp/news/detail/news20261127_1.html
+  - title: 日本アムウェイ amwaylive不正アクセス事象の概要
+    url: https://amway-jpn.zendesk.com/hc/ja/articles/56075678572436-amwaylive%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E4%BA%8B%E8%B1%A1%E3%81%AE%E6%A6%82%E8%A6%81
+  - title: 日本アムウェイ amwaylive不正アクセスによる個人情報への影響
+    url: https://amway-jpn.zendesk.com/hc/ja/articles/56075687649812-amwaylive%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%B8%E3%81%AE%E5%BD%B1%E9%9F%BF
