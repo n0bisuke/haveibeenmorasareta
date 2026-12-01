@@ -6,15 +6,17 @@ services:
 industry: メディア・出版
 country: JP
 date_announced: 2026-10-04
-affected_count: 1646
-count_note: Google Workspace の不正ログインで漏えいした可能性がある人数。Microsoft 365 の件（なりすましメール約9,000件）の影響範囲は調査中
+affected_count: 6353
+count_note: Google Workspace の不正ログインで漏えいした可能性がある1,646人と、Microsoft 365 の件で11月30日の第2報により漏えいまたはそのおそれとされた6,353件（社外505件、従業員等5,848件）。件数は最大の項目
 cause: unauthorized_access
 data_types:
   - 氏名
   - メールアドレス
   - 従業員情報
   - 取引先情報
-summary: 社員が業務で使うGoogle Workspaceのアカウントが7月下旬以降に外部から不正ログインされ、社員や取引先など1,646人分の氏名とメールアドレスが漏えいした可能性がある。同日、社員のMicrosoft 365アカウントも不正ログインを受け、9月30日に悪性サイトへ誘導するなりすましメール約9,000件が社内外に送信されたと公表した。
+  - 住所
+  - 電話番号
+summary: 社員が業務で使うGoogle Workspaceのアカウントが7月下旬以降に外部から不正ログインされ、社員や取引先など1,646人分の氏名とメールアドレスが漏えいした可能性がある。同日、社員のMicrosoft 365アカウントも不正ログインを受け、9月30日に悪性サイトへ誘導するなりすましメール約9,000件が社内外に送信されたと公表した。11月30日の第2報で、不正ログインを受けたMicrosoft 365アカウント上の個人情報6,353件（社外505件、同社と一部グループ会社の従業員等5,848件）が漏えいまたはそのおそれがあると公表した。主に氏名とメールアドレスで、一部に電話番号、住所、勤務先、学歴も含む。
 sources:
   - title: ITmedia NEWS（Google Workspace）
     url: https://www.itmedia.co.jp/news/article/2610/05/2000001994/
@@ -22,3 +24,7 @@ sources:
     url: https://www.itmedia.co.jp/news/article/2610/05/2000001991/
   - title: 日本経済新聞
     url: https://www.nikkei.com/article/DGXZQOUD255YG0V20C26A9000000/
+  - title: 日本経済新聞社 お知らせ（Microsoft 365 第2報）
+    url: https://www.nikkei.co.jp/nikkeiinfo/news/information/1593.html
+  - title: ASCII.jp（日経新聞、個人情報6353件流出か）
+    url: https://ascii.jp/elem/000/004/456/4456478/

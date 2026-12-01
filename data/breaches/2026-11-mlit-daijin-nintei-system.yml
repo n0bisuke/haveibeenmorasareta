@@ -1,0 +1,25 @@
+organization: 国土交通省
+services:
+  - 建築基準法に基づく構造方法等の認定（大臣認定）の申請システム
+industry: 行政
+country: JP
+org_type: national_gov
+prefecture: 東京都
+date_announced: 2026-11-20
+affected_count: 24
+count_note: 申請者に関する情報6件（個人情報を含む）と申請内容に関する情報18件の計24件（11月20日時点）
+cause: unauthorized_access
+root_cause: 大臣認定の申請・認定書交付システムが外部から不正操作を受けた
+data_types:
+  - 氏名
+  - 電話番号
+  - 取引先情報
+  - 保存データ（写真・文書等）
+summary: 建築基準法に基づく構造方法等の認定（大臣認定）の申請や認定書の交付を行うシステムが外部から不正操作を受け、申請に関する図書の情報が漏洩したと公表した。漏洩が判明したのは、申請を行った法人の代表者の氏名・役職、担当者の氏名・部署・業務用電話番号を含む申請者に関する情報6件と、構造方法や建築材料の概要など申請内容に関する情報18件。システムの機能を停止して外部からのアクセスを遮断し、申請はシステムを介さずに受け付けている。
+sources:
+  - title: 国土交通省 建築基準法に基づく「構造方法等の認定」の申請を行うシステムにおける申請に関する図書情報の漏洩について
+    url: https://www.mlit.go.jp/report/press/house05_hh_001376.html
+  - title: 日経クロステック 刷新控えた大臣認定申請システムに不正アクセス、個人情報含む24件が漏洩
+    url: https://xtech.nikkei.com/atcl/nxt/column/18/00154/02993/
+  - title: 建通新聞 建築基準法の大臣認定システム 不正操作で情報漏洩24件
+    url: https://www.senmonshi.com/news/2026/11/24/n12950/

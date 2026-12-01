@@ -1,0 +1,20 @@
+organization: note株式会社
+services:
+  - 書籍・手帳などの商品発送
+industry: IT・通信
+country: JP
+date_occurred: 2026-11-08
+date_announced: 2026-11-27
+affected_count: 7
+count_note: 2019年に商品を発送した配送先7名の個人情報の漏えいを確認
+cause: third_party
+root_cause: 書籍・手帳の保管・発送を委託していたオープンロジが11月8日〜9日に不正アクセスを受け、出荷データの一部が持ち出された
+vendor:
+  name: 株式会社オープンロジ
+data_types:
+  - 氏名
+  - 住所
+summary: 書籍や手帳などの保管・発送を委託していた株式会社オープンロジが2026年11月8日から9日にかけて第三者の不正アクセスを受け、出荷データの一部が外部に持ち出されたと公表した。2019年に商品を発送した際の配送先7名の個人情報の漏えいを確認した。Web制作サービス「Studio」への不正アクセスによるフォーム回答の漏えいのおそれとあわせて公表した。パスワードや決済情報は含まれない。対象者には個別に連絡している。
+sources:
+  - title: セキュリティ対策Lab note、外部委託先2社へのサイバー攻撃で個人情報漏洩・漏洩の恐れ
+    url: https://rocket-boys.co.jp/security-measures-lab/note-studio-openlogi-data-breach-20261127/

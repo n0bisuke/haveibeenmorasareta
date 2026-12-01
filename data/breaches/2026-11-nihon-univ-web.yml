@@ -1,0 +1,26 @@
+organization: 日本大学
+services:
+  - 全学統合Web基盤（学部等の公式Webサイト）
+  - 通信教育部サイト
+industry: 人材・教育
+country: JP
+org_type: university
+prefecture: 東京都
+date_occurred: 2026-10-22
+date_announced: 2026-11-17
+affected_count: null
+count_note: 第一報では件数の記載なし。影響を受けたのは学部等の24サイト（本部内3サイトを含む）。11月30日に第二報を掲載
+cause: unauthorized_access
+root_cause: 公式Webサイト群を収容する全学統合Web基盤に不正アクセスされ、管理者権限を不正に利用された
+data_types:
+  - アカウント名
+  - パスワード（保管形式不明）
+  - 保存データ（写真・文書等）
+summary: 公式Webサイト群を収容する「全学統合Web基盤」が10月22日以降に不正アクセスを受け、11月5日に検知したと公表した。学部等の24サイト（本部内3サイトを含む）でファイルの改ざんや不審ファイルの設置を確認した。管理者権限が不正に利用され、各サイトのWeb管理アカウント情報や、バックアップ等に含まれる非公開データ（各種フォーム入力データ、非公開ファイル等）が閲覧されたおそれがあるほか、通信教育部サイトの改ざん期間（11月5日〜10日）のログイン認証情報も閲覧されたおそれがある。外部への一括持ち出しや不正利用、二次被害は確認されていない。
+sources:
+  - title: 日本大学 不正アクセスによるWebサイト改ざん及び個人情報漏えいのおそれに関するおわびと御報告（第一報）
+    url: https://www.nihon-u.ac.jp/hojin_news/others/20261117-314.html
+  - title: セキュリティ対策Lab 日本大学、公式Webサイト24件を改ざん 通信教育部のID・パスワード閲覧のおそれ
+    url: https://rocket-boys.co.jp/security-measures-lab/nihon-university-24-sites-web-defacement-login-credential-risk-incidents/
+checklist:
+  - text: 通信教育部サイトを11月5日〜10日に利用した人はパスワードを変更する
