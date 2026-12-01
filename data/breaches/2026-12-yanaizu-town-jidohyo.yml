@@ -1,0 +1,18 @@
+organization: 福島県柳津町
+services:
+  - 町立保育所
+industry: 行政
+country: JP
+org_type: local_gov
+prefecture: 福島県
+date_announced: 2026-12-01
+affected_count: 2
+count_note: 園児2人分の児童票。紛失は2026年10月
+cause: human_error
+root_cause: 町立保育所の保育士が児童票を所定の保管場所に置かず放置し、紛失した
+summary: 町立保育所の保育士2人が園児2人分の「児童票」を保管場所に置かずに放置し、10月に紛失させたとして、12月1日に戒告の懲戒処分を公表した。上司への報告も遅れていた。町は現時点で個人情報の外部流出や悪用の事実は確認されていないとしている。同日、不適正な事務処理を繰り返した別の職員1人も停職6か月とした。
+sources:
+  - title: NHK 不適正事務処理や個人情報紛失で柳津町職員ら3人懲戒処分
+    url: https://news.web.nhk/newsweb/na/nd-20261201de84455
+  - title: 福島テレビ 不適切な事務処理を繰り返した職員に停職6か月の懲戒処分＜福島・柳津町＞
+    url: https://news.yahoo.co.jp/articles/a0679d61c0e2a8d56b290896f19f1b01c4359080

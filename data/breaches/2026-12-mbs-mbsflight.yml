@@ -1,0 +1,25 @@
+organization: 株式会社MBS
+services:
+  - 素材搬入システム「MBSFLight」
+industry: メディア・出版
+country: JP
+date_announced: 2026-12-01
+affected_count: 1100
+count_note: システム利用者（放送業務関係者限定）の個人情報およそ1,100件が閲覧・取得された可能性。放送番組データ等への影響は調査中
+cause: unauthorized_access
+root_cause: 番組素材の受け渡しに使う素材搬入システムに海外から不正侵入され、データベース操作の痕跡が確認された
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - アカウント名
+  - 従業員情報
+  - 取引先情報
+summary: 番組制作で映像素材の受け渡しなどに利用する素材搬入システム「MBSFLight」が第三者の不正アクセスを受けたと公表した。11月29日からメール通知の不具合の問い合わせがあり、開発・保守会社が調べたところ海外からの不正侵入とデータベース操作の痕跡が見つかり、11月30日に発覚した。システム利用者（放送業務関係者限定）の氏名・連絡先・アカウント情報等およそ1,100件が閲覧・取得された可能性がある。放送番組データ等は調査中。放送送出システムは別ネットワークで影響はなく、二次被害は確認されていない。
+sources:
+  - title: 株式会社MBS 当社素材搬入システム「MBSFLight」への不正アクセスに関するお詫びとお知らせ
+    url: https://www.mbs.jp/kouhou/log/9f38f737e042ab50334a23b0ceec6a79df12147d.pdf
+  - title: TBS NEWS DIG（MBS）番組素材の搬入システムに不正アクセス 放送業務関係者の個人情報約1100件が流出した可能性
+    url: https://newsdig.tbs.co.jp/articles/-/3125326
+  - title: 47NEWS（共同通信）映像素材システムから流出 MBS、関係者千件超か
+    url: https://www.47news.jp/15314788.html

@@ -1,0 +1,25 @@
+organization: 広島県三次市
+services:
+  - 保育業務を民間委託している市立保育所3園
+industry: 行政
+country: JP
+org_type: local_gov
+prefecture: 広島県
+date_announced: 2026-11-30
+affected_count: null
+count_note: 市立保育所3園の保護者・園児。件数は報道で未確認
+cause: third_party
+root_cause: 保育業務の委託先である運営会社が使うツールが不正アクセスを受けた
+data_types:
+  - 氏名
+  - メールアドレス
+  - 生年月日
+summary: 保育業務を民間委託している市立保育所3園について、運営会社が使用するツールが第三者の不正アクセスを受け、保護者の名前やメールアドレス、園児の生年月日などが外部に漏えいした可能性があると11月30日に公表した。運営会社の名称、ツールの名称、対象人数、発生日は報道からは確認できておらず、市の公式発表も見つかっていない。
+sources:
+  - title: 中国新聞デジタル 三次市の保育所利用者の個人情報、外部流出か 運営会社ツールに不正アクセス
+    url: https://www.chugoku-np.co.jp/articles/-/932977
+  - title: 47NEWS（中国新聞） 三次市の保育所利用者の個人情報、外部流出か
+    url: https://www.47news.jp/15315156.html
+checklist:
+  - text: 保育所や運営会社を装った不審なメールのURLや添付ファイルを開かない
+  - text: 市や保育所からの個別の案内を確認する

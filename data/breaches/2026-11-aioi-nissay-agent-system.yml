@@ -1,0 +1,24 @@
+organization: あいおいニッセイ同和損害保険株式会社
+group: MS&ADグループ
+services:
+  - 募集人情報管理システム
+industry: 金融・保険
+country: JP
+date_occurred: 2026-10-28
+date_announced: 2026-11-30
+affected_count: 1788
+count_note: 1,788件（11月30日9時時点）。うち2件はメールアドレスを含む
+cause: unauthorized_access
+root_cause: 募集人情報管理システムが不正アクセスを受けた。侵入経路は公表されていない
+data_types:
+  - 氏名
+  - 生年月日
+  - 会員ID
+  - メールアドレス
+  - 従業員情報
+summary: 10月28日に不正アクセスを検知した「募集人情報管理システム」について、保険募集人らの個人情報1,788件の漏えいを確認したと公表した。対象は過去に同社のIPA社員として在籍していた人と、現職・元職の代理店の保険募集人で、氏名、生年月日、募集人IDが漏えいし、うち2件はメールアドレスも含む。11月に公表した契約者向けページの約44万4,000件の漏えいとは別の事案。
+sources:
+  - title: セキュリティ対策Lab あいおいニッセイ同和損保、サイバー攻撃で保険募集人の個人情報漏洩
+    url: https://rocket-boys.co.jp/security-measures-lab/aioi-nissay-dowa-agent-data-breach-1788-2026/
+checklist:
+  - text: 保険会社や代理店を装った不審な連絡に注意する
