@@ -1,0 +1,31 @@
+organization: 株式会社メディカルノート
+services:
+  - Medical Note ID
+  - Hospital Manager
+  - 医療相談
+industry:
+  - 医療
+  - IT・通信
+country: JP
+date_occurred: 2026-11-25
+date_announced: 2026-12-01
+affected_count: 577000
+count_note: 11月30日時点。Medical Note ID 約57.7万件（主にメールアドレス、任意入力のプロフィール）、Hospital Manager 12,428件、非公開の医療相談5,858件（3,684名、氏名・連絡先は含まない）、同社宛て受信メール14,624通など。サービス間で重複があり合計は非公表のため最大の件数を記載
+cause: unauthorized_access
+root_cause: 11月25〜26日に第三者が同社サービスのシステムと会員サービス「Medical Note ID」に不正アクセスし情報を取得した
+data_types:
+  - メールアドレス
+  - 氏名
+  - 電話番号
+  - 健康・医療情報
+  - 問い合わせ内容
+  - メッセージ・チャット履歴
+summary: 11月25日から26日にかけて第三者が同社サービスのシステムに不正アクセスし、会員サービス「Medical Note ID」の約57.7万件（主にメールアドレス）、医療機関向け予約システム「Hospital Manager」の予約者の氏名・連絡先・予約内容など12,428件、非公開の医療相談5,858件、同社宛て受信メール14,624通などが漏えいした（おそれを含む）と公表した。Medical Note IDの一部アカウントでは第三者によるパスワードの不正な変更なども確認した。予約時の添付画像や医師免許証等の画像は取得された可能性があるものとして扱うとしている。12月1日0時から全サービスを停止した。クレジットカード番号の漏えいは確認していない。
+sources:
+  - title: メディカルノート 当社サービスへの不正アクセスによる個人情報の漏洩に関するお詫びとお知らせ
+    url: https://medicalnote.co.jp/posts/klyniEA8
+  - title: ITmedia NEWS 病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか 富山赤十字病院など
+    url: https://www.itmedia.co.jp/news/article/2612/02/2000003619/
+checklist:
+  - text: Medical Note ID のパスワードを再設定し、同じパスワードを使っている他サービスも変更する
+  - text: メディカルノートや医療機関を装ったメール・SMS・電話のリンクや添付ファイルを開かない

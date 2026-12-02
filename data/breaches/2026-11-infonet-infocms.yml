@@ -1,0 +1,25 @@
+organization: 株式会社インフォネット
+group: インフォネットグループ
+services:
+  - infoCMS
+industry: IT・通信
+country: JP
+date_announced: 2026-11-22
+affected_count: 96663
+count_note: 外部流出を示す記録が確認された利用企業・団体11者の延べ96,663件（本人単位で重複を除き合算）。他の調査対象サイトでは持ち出しの痕跡は確認されず
+cause: vulnerability
+root_cause: コンテンツ管理システム「infoCMS」の共用サーバーで、外部からWebアプリケーションの脆弱性を悪用された
+data_types:
+  - 氏名
+  - メールアドレス
+  - 問い合わせ内容
+  - アカウント名
+  - パスワード（保管形式不明）
+summary: 同社が運用するコンテンツ管理システム「infoCMS」の共用サーバーで第三者の不正アクセスを確認し、11月21日に対象サーバー上の顧客Webサイトの公開を停止したと公表した。12月1日の第4報で、原因は外部からのWebアプリケーション脆弱性の悪用と判明し、外部流出を示す記録が確認された利用企業・団体は11者、影響を受けた可能性があるのは延べ96,663件とした。情報には氏名や連絡先、会員登録情報、問い合わせフォームへの入力内容、アカウント・認証情報などが含まれ、一部環境ではパスワード欄を含むCMSアカウント情報の取得も確認した。
+sources:
+  - title: インフォネット 【第4報】当社運用サーバーへの不正アクセスに関する調査結果および対応状況（個人データへの影響について）
+    url: https://www.e-infonet.jp/news/detail.html?itemid=1071&dispmid=594&TabModule1304=0
+  - title: インフォネット 当社運用サーバーへの不正アクセスおよびお客様Webサイトの一時停止に関するお知らせとお詫び
+    url: https://www.e-infonet.jp/news/detail.html?itemid=1067&dispmid=594&TabModule1304=0
+  - title: インフォネットグループ 当社子会社が運用するinfoCMSへの不正アクセスに関するお知らせ（第3報）（PDF）
+    url: https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20261130/g9b097/140120261130588907.pdf

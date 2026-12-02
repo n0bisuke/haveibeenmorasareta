@@ -1,0 +1,26 @@
+organization: 慶應義塾
+services:
+  - 湘南藤沢メディアセンター チャットによるお問い合わせ受付
+industry: 人材・教育
+country: JP
+org_type: university
+prefecture: 神奈川県
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_announced: 2026-12-01
+affected_count: null
+count_note: 件数・対象となる情報は未公表。過去の問い合わせ履歴等が対象に含まれるかをチャットプラスに調査依頼中
+cause: third_party
+root_cause: 問い合わせ受付に使っていたチャットプラスのチャットサービスのWebサーバーが不正アクセスを受けた
+vendor:
+  name: チャットプラス株式会社
+data_types:
+  - 問い合わせ内容
+summary: 慶應義塾大学湘南藤沢メディアセンターは、問い合わせ受付に利用していたチャットプラス株式会社のチャットサービスが第三者による不正アクセスを受けたことを受け、同サービスでの問い合わせ受付を11月末で終了したと公表した。チャットプラスの発表では顧客の個人データが閲覧・取得された可能性があり、同館がサービス内で管理する過去の問い合わせ履歴等が対象に含まれるかについて、同社に詳細な調査と報告を求めている。同館の管理者アカウントはパスワード変更等を実施済みで、不正ログインの履歴は確認されていない。
+sources:
+  - title: 慶應義塾大学メディアセンター チャットサービスへの不正アクセスに伴う個人情報漏洩の可能性について
+    url: https://www.lib.keio.ac.jp/news/012397_Jp.html
+  - title: セキュリティ対策Lab 慶應義塾大学、ChatPlusへのサイバー攻撃でチャット問い合わせサービスを終了
+    url: https://rocket-boys.co.jp/security-measures-lab/keio-sfc-chatplus-information-leak-20261201/
+checklist:
+  - text: 湘南藤沢メディアセンターを装った不審なメール・SMS・電話に注意する

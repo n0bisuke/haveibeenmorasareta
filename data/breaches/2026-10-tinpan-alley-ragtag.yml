@@ -8,8 +8,10 @@ date_occurred: 2026-10-17
 date_announced: 2026-10-30
 affected_count: 1200000
 count_note: 延べ約120万件
-cause: unauthorized_access
-root_cause: 業務サーバーが第三者の不正アクセスを受け、データを抽出する操作が行われた
+cause: vulnerability
+root_cause: 同じ環境のブログ記事掲載用ソフトの脆弱性から侵入され、管理用認証情報を窃取された
+attack_methods:
+  - stolen_credentials
 data_types:
   - 氏名
   - 住所
@@ -17,9 +19,15 @@ data_types:
   - 生年月日
   - 性別
   - メールアドレス
-summary: ワールドの連結子会社で、ブランド古着店「RAGTAG」を運営する同社の業務サーバーが10月17日に不正アクセスを受け、会員情報延べ約120万件の氏名・住所・電話番号・生年月日・性別・メールアドレスが流出した可能性があると公表した。28日に検知した。決済情報の流出は確認されていない。
+  - 購入履歴
+  - クレジットカード情報（番号の一部・有効期限等）
+summary: ワールドの連結子会社で、ブランド古着店「RAGTAG」を運営する同社の業務サーバーが10月17日に不正アクセスを受け、会員情報延べ約120万件の氏名・住所・電話番号・生年月日・性別・メールアドレスが流出した可能性があると公表した。28日に検知した。決済情報の流出は確認されていない。11月20日の中間報告で、同じシステム環境で運用していたブログ記事掲載用ソフトウェアの脆弱性を悪用して侵入され、取得されたシステム管理用の認証情報で顧客情報が不正に取得された可能性が高いと公表した。注文情報（届け先・注文内容）とカード番号の一部（先頭6桁・末尾2桁）も対象となる。新環境で再構築し、同日オンラインショップを再開した。
 sources:
   - title: 日本経済新聞
     url: https://www.nikkei.com/article/DGXZQOUC303310Q6A031C2000000/
   - title: WWDJAPAN
     url: https://www.wwdjapan.com/articles/2539583
+  - title: RAGTAG Online 不正アクセスに関するお詫びとお知らせ（中間報告）
+    url: https://www.ragtag.jp/info/261120/
+  - title: ScanNetSecurity
+    url: https://s.netsecurity.ne.jp/article/2026/12/02/56948.html

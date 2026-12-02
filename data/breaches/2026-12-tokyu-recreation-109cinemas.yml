@@ -1,0 +1,17 @@
+organization: 株式会社東急レクリエーション
+group: 東急グループ
+services:
+  - 109シネマズ
+industry: エンタメ・スポーツ
+country: JP
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_announced: 2026-12-01
+affected_count: null
+count_note: 個人情報への影響の有無を含め確認中
+cause: unauthorized_access
+root_cause: 同社が運営するシステムが不正アクセスを受けた可能性がある（詳細は調査中）
+summary: 映画館チェーン「109シネマズ」を運営する東急レクリエーションは、同社が運営するシステムが不正アクセスを受けた可能性があると公表した。確認後にシステムの一部を停止するなどの対策を講じ、オンラインチケット販売を停止した。復旧は未定で、12月2日は劇場窓口と自動券売機で当日券のみを販売する。顧客の個人情報への影響の有無を含め、詳細は確認中としている。
+sources:
+  - title: ITmedia NEWS 「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止 劇場での当日販売のみに
+    url: https://www.itmedia.co.jp/news/article/2612/02/2000003613/
