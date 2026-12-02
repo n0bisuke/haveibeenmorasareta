@@ -1,0 +1,23 @@
+organization: 三菱自動車工業株式会社
+services:
+  - PHEV World
+  - 三菱オートギャラリー
+  - 工場見学予約サイト
+industry: 製造
+country: JP
+date_occurred: 2026-11-23
+date_announced: 2026-12-01
+affected_count: 2062
+count_note: 過去に運営していたPHEV Worldの予約者情報（2017年3月23日〜2020年7月14日分）で、取得された可能性がある件数。閲覧の有無を含め調査中で、今後変動する可能性あり
+cause: unauthorized_access
+root_cause: 見学予約関連システムが第三者の不正アクセスを受け、PHEV Worldと三菱オートギャラリーのWebサイトが改ざんされた
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+summary: 11月23日に見学予約関連システムへの第三者の不正アクセスを確認し、過去に運営していたPHEV Worldの予約者情報2,062件（2017年3月〜2020年7月分）の氏名（漢字・カナ）、メールアドレス、電話番号が取得された可能性があると公表した。同じシステム基盤を使うPHEV Worldと三菱オートギャラリーではWebサイトの改ざんも確認した。三菱オートギャラリーと岡崎・水島・京都製作所の工場見学予約サイトでは情報漏えいの痕跡は確認されていないが、予防措置としてサービスを停止した。決済情報は対象外。
+sources:
+  - title: 三菱自動車 当社見学予約関連システムへの不正アクセスに関するお詫びとお知らせ
+    url: https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261201/index.html
+  - title: セキュリティ対策Lab 三菱自動車の見学システムにサイバー攻撃、の予約者情報2,062件が漏洩した恐れ
+    url: https://rocket-boys.co.jp/security-measures-lab/mitsubishi_motors_phev_world_2062_data_breach_2026/
