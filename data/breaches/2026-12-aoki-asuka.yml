@@ -1,0 +1,34 @@
+organization: 株式会社AOKI
+group: AOKIグループ
+services:
+  - AOKIオンラインショップ
+  - ORIHICAオンラインショップ
+industry: 小売・EC
+country: JP
+date_announced: 2026-12-02
+affected_count: null
+count_note: 対象となる顧客の範囲・人数は確認中（12月2日時点）
+cause: third_party
+root_cause: 委託先ダイアモンドヘッドの再委託先アクルの不正ログイン対策サービス「ASUKA Account Protection」が不正アクセスを受けた
+vendor:
+  name: 株式会社アクル
+data_types:
+  - 会員ID
+  - メールアドレス
+  - 氏名
+  - 電話番号
+  - 郵便番号
+  - 住所
+summary: AOKIオンラインショップとORIHICAオンラインショップについて、サービスを委託するダイアモンドヘッドの再委託先であるアクルの不正ログイン対策サービス「ASUKA Account Protection」が第三者の不正アクセスを受け、顧客の会員ID、メールアドレス、氏名・氏名カナ、電話番号、郵便番号、住所、IPアドレスが漏えいしたおそれがあると公表した。クレジットカード情報とパスワードは含まれない。対象の範囲・人数は確認中。アクルからは外部に持ち出された事実や痕跡は確認されていないが、漏えいを完全に否定できないため調査を続けていると報告を受けたとしている。
+sources:
+  - title: AOKI 委託先外部サービスへの不正アクセスに伴う個人情報漏えいの可能性について
+    url: https://www.aoki-style.com/shop/topics/3126
+  - title: AOKIホールディングス 業務委託企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ（適時開示）
+    url: https://www.nikkei.com/nkd/disclosure/tdnr/20261202590494/
+  - title: 日本経済新聞 AOKIHD、ECサイト情報漏洩か 委託先に不正アクセス
+    url: https://www.nikkei.com/article/DGXZQOUC0271U0S6A201C2000000/
+  - title: ITmedia NEWS（Yahoo!ニュース）不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか
+    url: https://news.yahoo.co.jp/articles/fa792e7e2f74f105a5c23bacaf3e02bc5353be45
+checklist:
+  - text: AOKIやORIHICAを名乗るメールでも、心当たりのないメールのURLや添付ファイルは開かない
+  - text: パスワード等の入力を求めるメールに注意する

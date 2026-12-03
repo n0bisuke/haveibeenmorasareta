@@ -1,0 +1,22 @@
+organization: ラクスル株式会社
+services:
+  - ラクスル
+  - ダンボールワン
+  - ペライチ
+industry: IT・通信
+country: JP
+date_occurred: 2026-11-13
+date_announced: 2026-12-02
+affected_count: 5110000
+count_note: 延べ約511万件（ラクスル約419万件、ダンボールワン約86万件、ペライチ約6万件）
+cause: third_party
+root_cause: 顧客データの管理に使っていたプレイドの「KARTE」が不正アクセスを受け、連携していた会員情報が漏えいした可能性
+vendor:
+  name: 株式会社プレイド
+data_types:
+  - 会員ID
+  - 氏名
+summary: 利用していたプレイドの「KARTE」が11月13日に不正アクセスを受けた件で、11月24日にプレイドから影響範囲の報告を受け、運営する3サービスの会員情報が延べ約511万件漏えいした可能性があると公表した。内訳はラクスル約419万件（会員ID、従業員規模、業種、都道府県、一部は氏名・所属法人名など）、ダンボールワン約86万件（会員ID、都道府県、一部は所属法人名・投稿レビューなど）、ペライチ約6万件（会員ID）。KARTEとの連携経路は遮断した。同日、Notion AIのチャット記録の漏えいも公表した（別事案）。
+sources:
+  - title: ラクスル 当社が利用するクラウドサービスの不正アクセスおよび情報漏えいに関するお知らせ
+    url: https://corp.raksul.com/news/press/20261202_raksul_karte_notion/
