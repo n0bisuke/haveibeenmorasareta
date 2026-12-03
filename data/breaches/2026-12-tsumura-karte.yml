@@ -1,0 +1,24 @@
+organization: 株式会社ツムラ
+services:
+  - ツムラ医療関係者向けサイト
+industry: 製造
+country: JP
+date_announced: 2026-12-01
+affected_count: 52933
+count_note: KARTE経由で漏えいしたシステムユニークIDが52,933件（IDのみでは個人特定不可）。このほかメールアドレス・閲覧履歴77件が漏えいのおそれ
+cause: third_party
+root_cause: 医療関係者向けサイトで利用するプレイドの「KARTE」が不正アクセスを受け、ID漏えいと連携用認証情報への影響が生じた
+vendor:
+  name: 株式会社プレイド
+data_types:
+  - 会員ID
+  - メールアドレス
+  - 利用履歴
+summary: 医療関係者向けサイトで利用する株式会社プレイドの「KARTE」への不正アクセスにより、システムユニークID52,933件が漏えいしたと公表した。連携用クラウド環境の接続認証情報も影響を受け、メールアドレスと閲覧履歴77件が漏えいのおそれがあるとした。IDだけでは個人を特定できず、パスワードとクレジットカード情報は含まれないとしている。同じ発表で、チャットサービス「K-Chat」に使う「ChatPlus」経由の別事案も公表した。
+sources:
+  - title: ツムラ 医療関係者向けサイトで利用する外部サービスへの不正アクセスに関するお知らせ
+    url: https://www.tsumura.co.jp/news/topics/2026/202612011500.html
+  - title: NHKニュース ツムラ 医療関係者向けサイトの利用者IDなど漏えいのおそれ
+    url: https://news.web.nhk/newsweb/na/nd-20261202de85180
+checklist:
+  - text: ツムラや関係企業を装った不審なメール・SMSのURLや添付ファイルを開かない

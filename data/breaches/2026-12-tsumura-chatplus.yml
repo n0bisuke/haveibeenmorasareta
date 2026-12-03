@@ -1,0 +1,19 @@
+organization: 株式会社ツムラ
+services:
+  - K-Chat
+industry: 製造
+country: JP
+date_announced: 2026-12-01
+affected_count: 2238
+count_note: システムユニークIDやIPアドレス、利用履歴等の影響件数（KARTE経由の事案と一部重複）
+cause: third_party
+root_cause: 医療関係者向けチャットサービス「K-Chat」で利用するチャットプラスの「ChatPlus」が不正アクセスを受けた
+vendor:
+  name: チャットプラス株式会社
+data_types:
+  - 会員ID
+  - 利用履歴
+summary: 医療関係者向けのチャットサービス「K-Chat」で利用するチャットプラス株式会社の「ChatPlus」が不正アクセスを受け、システムユニークIDやIPアドレス、利用履歴等2,238件が影響を受けたと公表した。プレイドの「KARTE」経由の事案と同じ発表で公表し、対象者は一部重複するとしている。パスワードとクレジットカード情報は含まれないとしている。
+sources:
+  - title: ツムラ 医療関係者向けサイトで利用する外部サービスへの不正アクセスに関するお知らせ（K-Chat）
+    url: https://www.tsumura.co.jp/news/topics/2026/202612011500.html#k-chat

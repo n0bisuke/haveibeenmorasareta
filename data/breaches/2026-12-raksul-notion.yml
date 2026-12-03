@@ -1,0 +1,25 @@
+organization: ラクスル株式会社
+services:
+  - Notion AI
+industry: IT・通信
+country: JP
+date_announced: 2026-12-02
+affected_count: 3929
+count_note: 3,929人（2026年10月5日〜24日のNotion AI利用分）
+cause: third_party
+root_cause: 利用するNotionのAI機能の委託先Fireworks AIが不正アクセスを受け、AIチャットの記録が流出した
+vendor:
+  name: Notion Labs, Inc.
+data_types:
+  - メッセージ・チャット履歴
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 住所
+  - 問い合わせ内容
+  - 取引先情報
+  - 従業員情報
+summary: 業務で使う「Notion AI」について、11月9日にNotionから、同社の委託先Fireworks AIへの不正アクセスにより、Notion AI利用時のやり取りの記録の一部が外部に漏えいしたと連絡を受けたと公表した。対象は10月5日〜24日の利用分で、顧客、取引先担当者、採用応募者、従業員など3,929人の氏名、会社名、連絡先、注文番号、取引・問い合わせ・選考に関する内容などが含まれていた。NotionはFireworks AIとの接続を停止し、残っていたデータを削除した。
+sources:
+  - title: CNET Japan（Yahoo!ニュース）ラクスル、会員情報が延べ約511万件漏えいか 「Notion AI」のチャット記録も流出
+    url: https://news.yahoo.co.jp/articles/e40c14a4628b16f786dfb4585594fa8307929f59

@@ -1,0 +1,30 @@
+organization: 株式会社オペレーションシェアードサービス
+services:
+  - トイザらス・ベビーザらス公式アプリ
+industry: 小売・EC
+country: JP
+date_occurred: 2026-11-14
+date_announced: 2026-12-02
+affected_count: null
+count_note: 件数は未公表
+cause: unauthorized_access
+root_cause: 公式アプリと顧客情報管理システムの接続に使う認証情報が悪用され、許可外の接続元からアクセスされた
+attack_methods:
+  - stolen_credentials
+data_types:
+  - 氏名
+  - 性別
+  - メールアドレス
+  - 電話番号
+  - 住所
+  - 生年月日
+  - ポイント情報
+  - 会員ID
+summary: トイザらス・ベビーザらス公式アプリから接続するポイント残高照会用の顧客情報管理システムのサーバーが第三者の不正アクセスを受け、個人情報の一部が漏えいしたおそれがあると公表した。11月14日から15日未明にかけて公式アプリ用の接続アカウントで外部から不審なアクセスがあり、委託先のログ解析で27日に外部攻撃の可能性が極めて高いと判明した。対象は氏名、性別、メールアドレス、携帯電話番号、住所、生年月日、会員番号、ポイント残高・有効期限、子どもの名前・生年月日・性別。パスワードや決済情報は含まれない。同社はPPIHの完全子会社で、10月30日付で日本トイザらスの事業を譲り受けた。
+sources:
+  - title: オペレーションシェアードサービス トイザらス・ベビーザらス公式アプリ不正アクセスに関するお詫びとお知らせ
+    url: https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf
+  - title: ITmedia NEWS（Yahoo!ニュース）「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ 認証情報悪用されたか
+    url: https://news.yahoo.co.jp/articles/54fa82cb4c052e83c4b30db3018c106e9bf76e07
+checklist:
+  - text: トイザらスやPPIHグループを装った不審な電話・メール・SMSに注意する

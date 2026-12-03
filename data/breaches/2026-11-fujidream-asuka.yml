@@ -1,0 +1,21 @@
+organization: 株式会社フジドリームエアラインズ
+services:
+  - FDAメンバーズ
+industry: 交通・モビリティ
+country: JP
+date_announced: 2026-11-30
+affected_count: null
+count_note: 対象となる顧客の範囲・人数は確認中（11月30日時点）
+cause: third_party
+root_cause: 利用する外部サービスの提供元であるアクルのシステムが第三者の不正アクセスを受けた
+vendor:
+  name: 株式会社アクル
+data_types:
+  - 会員ID
+  - メールアドレス
+summary: 利用する外部サービスの提供元である株式会社アクルのシステムが第三者の不正アクセスを受け、「FDAメンバーズ」の会員ID、メールアドレス、IPアドレスが漏えいしたおそれがあると公表した。クレジットカード情報は含まれない。対象の範囲・人数は確認中。アクルからは外部に持ち出された事実や痕跡は確認されていないが、漏えいを完全には否定できないため調査を続けていると報告を受けたとしている。
+sources:
+  - title: フジドリームエアラインズ 【重要】お客さま情報の漏えいのおそれに関するお詫びとお知らせ
+    url: https://www.fujidream.co.jp/special_notice/20261130/
+checklist:
+  - text: FDAを名乗るメールのURLや添付ファイルを開かず、パスワードを入力しない

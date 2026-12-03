@@ -1,0 +1,28 @@
+organization: 株式会社ビューカード
+group: JR東日本グループ
+services:
+  - VIEW's NET
+  - ビューカードアプリ
+industry: 金融・保険
+country: JP
+date_occurred: 2026-11-30
+date_announced: 2026-12-02
+affected_count: 4838
+count_note: 漏えいが確認された件数
+cause: unauthorized_access
+root_cause: 11月30日に会員サイト「VIEW's NET」が外部から不正アクセスを受けた。原因は調査中
+data_types:
+  - 氏名
+  - 性別
+  - 生年月日
+  - 電話番号
+  - 住所
+summary: 11月30日に会員サイト「VIEW's NET」が外部から不正アクセスを受け、一部会員の氏名・性別・生年月日・電話番号・住所4,838件が漏えいしたことが12月1日に判明したと公表した。クレジットカード番号の漏えいは確認していない。原因は調査中で、VIEW's NET とビューカードアプリの利用を停止した。カードでの買い物や「VIEW ALTTE」は通常どおり利用できる。対象者には個別に連絡するとしている。
+sources:
+  - title: ビューカード 不正アクセスに伴う個人情報漏えいについて（PDF）
+    url: https://www.jreast.co.jp/card/news/pdf/20261202.pdf
+  - title: ITmedia NEWS ビューカード会員の個人情報4838件漏えい 会員サイト「VIEW's NET」に不正アクセス、サービス停止
+    url: https://www.itmedia.co.jp/news/article/2612/02/2000003639/
+checklist:
+  - text: ビューカードやJR東日本を装った郵便物・電話・SMSに注意し、記載の連絡先やリンクを使わない
+  - text: 利用明細はカード会社からの正規の案内で確認し、身に覚えのない請求がないか確認する

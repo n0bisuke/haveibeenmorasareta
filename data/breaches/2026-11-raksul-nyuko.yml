@@ -1,0 +1,22 @@
+organization: ラクスル株式会社
+services:
+  - ラクスル
+industry: IT・通信
+country: JP
+date_occurred: 2026-11-08
+date_announced: 2026-11-09
+affected_count: null
+count_note: 対象件数は集計中（11月9日時点）
+cause: unauthorized_access
+root_cause: データ入稿の処理に関わるシステムの認証情報が不正に取得され、保管データに外部からアクセスできる状態になった
+attack_methods:
+  - stolen_credentials
+data_types:
+  - 氏名
+  - 住所
+  - 電話番号
+  - メールアドレス
+summary: 「ラクスル」のデータ入稿の処理に関わるシステムに第三者が不正アクセスし、入稿された印刷データや請求書、Web郵便などのデータに記載された氏名、会社名、住所、電話番号、メールアドレスなどが流出したおそれがあると公表した。11月8日0時20分ごろに発覚した。システムの認証情報が不正に取得され、保管データの一部に外部からアクセスできる状態だった。印刷物に記載された注文者以外の情報も含まれる場合がある。クレジットカード情報、ログインID、パスワードは漏えいしていないとしている。
+sources:
+  - title: ラクスル 当社システムへの不正アクセスによる個人情報漏えいのおそれについて
+    url: https://corp.raksul.com/news/press/261109_unauthorized-access/
