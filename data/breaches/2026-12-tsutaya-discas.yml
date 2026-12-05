@@ -1,0 +1,31 @@
+organization: カルチュア・エンタテインメント株式会社
+services:
+  - TSUTAYA DISCAS
+industry: エンタメ・スポーツ
+country: JP
+date_occurred: 2026-11-09
+date_announced: 2026-12-03
+affected_count: 744616
+count_note: 最大744,616件（2002年10月〜2008年3月に会員登録した会員情報の件数）
+cause: third_party
+root_cause: 委託先カルチュア・エクスペリエンスのデータセンター内システムに残っていた旧会員情報が不正アクセスを受けた
+vendor:
+  name: カルチュア・エクスペリエンス株式会社
+data_types:
+  - 氏名
+  - メールアドレス
+  - 住所
+  - 電話番号
+summary: 宅配レンタル「TSUTAYA DISCAS」の業務を委託するカルチュア・エクスペリエンスが利用するデータセンター内のシステムが第三者の不正アクセスを受け、2002年10月〜2008年3月に登録した会員の情報最大744,616件が漏えいした可能性があると公表した。対象は氏名、メールアドレス、住所、電話番号で、暗号化された状態で保存されていた。パスワード、決済情報、レンタル商品情報は含まれない。同社は11月9日に不正アクセスを確認し、11月20日の第1報では一般客の個人情報は保持していないとしていたが、復旧作業中にDISCAS会員情報が保存されていたことが判明し訂正した。現在の会員情報は別インフラで管理している。
+sources:
+  - title: カルチュア・エンタテインメント TSUTAYA DISCAS会員情報の漏えいの可能性に関するお詫びとお知らせ
+    url: https://movie-tsutaya.tsite.jp/netdvd/dvd/information.do?infoID=1946&pT=0
+  - title: カルチュア・エクスペリエンス 当社システムへの不正アクセスによる「TSUTAYA DISCAS」の会員情報漏えいの可能性に関するお知らせ（第2報）
+    url: https://tsutaya.tsite.jp/information/6067
+  - title: TSUTAYA DISCAS 2026年12月3日掲載リリースに関するご質問とご回答
+    url: https://ssl.help.tsite.jp/faq/show/88660?site_domain=qa-discas
+  - title: テクノエッジ（Yahoo!ニュース）18年以上前のTSUTAYA DISCAS会員情報が漏えいの恐れ、最大74万4616件
+    url: https://news.yahoo.co.jp/articles/89a8f97e5e30f76501a7453ee27530c85ec1e629
+checklist:
+  - text: 2002〜2008年にTSUTAYA DISCASに登録した人は、DISCASを装った不審なメールや電話に注意する
+  - text: メールでパスワード等の入力を求められても応じない

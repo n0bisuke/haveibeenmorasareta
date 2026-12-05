@@ -1,0 +1,26 @@
+organization: 厚生労働省
+services:
+  - 共育（トモイク）プロジェクト
+industry: 行政
+country: JP
+org_type: national_gov
+prefecture: 東京都
+date_occurred: 2026-11-27
+date_announced: 2026-12-03
+affected_count: 6508
+count_note: 漏えいのおそれがある人数
+cause: third_party
+root_cause: 委託事業の受託者・博報堂の再委託先が運営するWebサイトが第三者に不正アクセスされた
+vendor:
+  name: 株式会社コクーンエイト
+data_types:
+  - メールアドレス
+  - 電話番号
+  - 氏名
+  - 住所
+summary: 委託事業「共働き・共育て推進事業（共育（トモイク）プロジェクト）」を受託する博報堂と再委託先のコクーンエイトから、両社が運営する「共育プロジェクト」サイト等が第三者に不正アクセスされたと報告を受けたと公表した。投稿型コンテンツやイベントに申し込んだ個人等のメールアドレス・電話番号、一部企業担当者の氏名・連絡先など計6,508名分が漏えいしたおそれがある。報道によると不正アクセスは11月27日で、30日に報告を受けた。二次被害は確認されていない。
+sources:
+  - title: 厚生労働省 委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて
+    url: https://www.mhlw.go.jp/stf/newpage_77767.html
+  - title: 読売新聞 厚労省「共育プロジェクト」が不正アクセス、セミナーに申し込んだ6508人分の個人情報が漏えいか
+    url: https://www.yomiuri.co.jp/national/20261203-GYT1T00339/

@@ -1,0 +1,24 @@
+organization: ボートレース多摩川
+services:
+  - 是政式ポイント生活
+industry: エンタメ・スポーツ
+country: JP
+date_announced: 2026-12-02
+affected_count: 61408
+count_note: 64,913アカウント。メールアドレスの重複を除いた人数は61,408名
+cause: third_party
+root_cause: ポイントサイトを運営する委託先の管理サーバーが第三者に不正アクセスされた
+vendor:
+  name: 株式会社クレアンスメアード
+data_types:
+  - メールアドレス
+  - パスワード（保管形式不明）
+summary: ポイントサービス「是政式ポイント生活」のサイトを運営するクレアンスメアードから、12月1日に管理サーバーへの第三者の不正アクセスについて報告を受け、12月2日にサービスを停止したと公表した。12月3日には、64,913アカウント（重複を除き61,408名）のメールアドレスとログインパスワードが外部に取得されたことが判明したと公表した。データの改ざんは確認されていない。原因は調査中で、同じパスワードを他サービスで使っている利用者に変更を呼びかけた。
+sources:
+  - title: ボートレース多摩川 是政式ポイント生活サイトへの不正アクセスおよび情報漏洩に関するお詫びとお知らせ
+    url: https://www.boatrace-tamagawa.com/sp/index.php?page=news-information&news_id=008100
+  - title: セキュリティ対策Lab ボートレース多摩川の「是政式ポイント生活」に不正アクセス、64,913アカウントの個人情報漏洩
+    url: https://rocket-boys.co.jp/security-measures-lab/boatrace-tamagawa-koremasashiki-data-breach-64913/
+checklist:
+  - text: 同じパスワードを使っている他サービスのパスワードを変更する
+  - text: ポイント補償やサービス再開を装う不審なメールに注意する

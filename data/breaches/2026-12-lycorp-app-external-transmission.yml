@@ -1,0 +1,38 @@
+organization: LINEヤフー株式会社
+group: LINEヤフーグループ
+services:
+  - Yahoo!メール
+  - Yahoo! JAPAN
+  - Yahoo!ニュース
+  - Yahoo!天気
+  - Yahoo!マップ
+  - Yahoo!オークション
+  - Yahoo!フリマ
+  - スポーツナビ
+  - スポナビ野球速報
+industry: IT・通信
+country: JP
+date_announced: 2026-12-04
+affected_count: null
+count_note: 件数は不明（過去の記録を確認できないため、共同通信）。送信先は外部の広告効果測定サービスで、受信後最長14日で削除。二次被害は確認されていない
+cause: misconfiguration
+root_cause: アプリの設定不備で、メール件名やログイン用トークンが外部の広告効果測定サービスに送信されていた
+data_types:
+  - メッセージ・チャット履歴
+  - メールアドレス
+  - 電話番号
+  - 会員ID
+  - アカウント名
+summary: 同社のアプリから外部の広告効果測定サービスへ、不要な情報が送信されていたと公表した。社内の自主点検で判明し、いずれも設定の不備で不正アクセスではない。iPhone・iPad版Yahoo!メールでは、ウィジェットから受信メールを開くと件名、送信者の表示名・メールアドレス、受信者のYahoo! JAPAN IDなどが送られていた（2021年2月〜2026年10月）。Yahoo! JAPANなど9アプリでは、外部から遷移した際にID、ニックネーム、シークレットID、メールアドレス、電話番号などを含むログイン用トークンが送られていた（最長2019年10月〜2026年10月）。銀行口座やカード番号は含まれず、送信は停止済み。件数は不明としている。
+sources:
+  - title: LINEヤフー 一部アプリによる情報の外部送信に関するお知らせとお詫び
+    url: https://www.lycorp.co.jp/ja/privacy-security/announcement/021037/
+  - title: 共同通信（Yahoo!ニュース） LINEヤフー情報流出 最長7年、設定不備
+    url: https://news.yahoo.co.jp/articles/9fdbc54bdeed7b3b4604ebbfbcfbb04c0136d2dc
+  - title: 日本経済新聞 LINEヤフー、Yahoo!メールで名前や件名を無断で外部送信
+    url: https://www.nikkei.com/article/DGXZQOUC047A70U6A201C2000000/
+  - title: セキュリティ対策Lab LINEヤフー、Yahoo!メールなど9アプリで最長7年間情報漏洩
+    url: https://rocket-boys.co.jp/security-measures-lab/line-yahoo-app-external-data-transmission-202612/
+checklist:
+  - text: 対象アプリを最新版に更新する
+  - text: Yahoo! JAPAN IDのログイン履歴を確認し、不審なメール・SMSのリンクは開かない

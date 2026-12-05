@@ -1,0 +1,26 @@
+organization: 株式会社ロジック
+services:
+  - 介護記録ソフト「Care-wing（介護の翼）」
+industry: 福祉・介護
+country: JP
+date_occurred: 2026-11-30
+date_announced: 2026-12-02
+affected_count: null
+count_note: 対象となる介護サービス利用者の人数は調査中。全国の導入事業所に影響の有無を個別通知。利用者の家族や事業所職員の情報、病歴・要介護度・介護記録の漏えいは確認されていない
+cause: vulnerability
+root_cause: 第三者が「Care-wing」のシステムの脆弱性を利用して不正アクセスした
+data_types:
+  - 会員ID
+  - 氏名
+  - 性別
+  - 生年月日
+  - 電話番号
+  - 住所
+summary: 介護事業所向けサービス「Care-wing（介護の翼）」のシステムに第三者による不正アクセスがあり、一部の介護サービス利用者の個人情報が外部に漏えいしたと公表した。11月30日に不正アクセスを確認し、スマートフォン向けサービスを停止した。漏えいが確認されたのは利用者ID、氏名、カナ、性別、生年月日、電話番号、FAX番号、施設の部屋番号を含む住所、ICタグの管理用ID。病歴、要介護状態区分、介護記録、家族や職員の情報の漏えいは確認されていない。原因はシステムの脆弱性で、修正版アプリを出して12月2日に利用を再開した。対象人数は調査中で、個人情報保護委員会に報告した。導入先の介護事業者も個別に公表している。
+sources:
+  - title: 株式会社ロジック 不正アクセスによる個人情報漏えいに関するお詫びとお知らせ
+    url: https://logic-is.co.jp/news/detail/441/
+  - title: セキュリティ対策Lab 介護記録ソフト「Care-wing（介護の翼）」にサイバー攻撃、利用者の個人情報漏洩を確認
+    url: https://rocket-boys.co.jp/security-measures-lab/care-wing-logic-data-breach-2026/
+checklist:
+  - text: 介護事業所や行政を名乗る不審な電話・訪問・郵便物に注意する

@@ -1,0 +1,21 @@
+organization: 東京大学
+services:
+  - JHPCN課題管理システム
+industry: 人材・教育
+country: JP
+org_type: university
+prefecture: 東京都
+date_announced: 2026-12-04
+affected_count: 2001
+count_note: 漏えいを確認した470名と、漏えいのおそれがある1,531名の合計（報道による）
+cause: unauthorized_access
+root_cause: 情報基盤センターが運用するJHPCN課題管理システムのWebサーバの設定不備を突かれ不正アクセスされた
+data_types:
+  - 保存データ（写真・文書等）
+  - パスワード（保管形式不明）
+summary: 情報基盤センターが運用する学際大規模情報基盤共同利用・共同研究拠点（JHPCN）の課題管理システムのWebサーバで、設定の不備と外部の第三者による不正アクセスにより情報が漏えい、または漏えいした可能性があると公表した。2011〜2020年度の計算資源利用に係る共同研究課題申込書、課題審査委員、利用者の認証情報について外部への持ち出しまたはその可能性が確認された。報道によると、漏えいを確認したのは470名、漏えいのおそれがあるのは1,531名の計2,001名。
+sources:
+  - title: 東京大学 情報基盤センターが運用するWebサーバにおける情報漏えいについて
+    url: https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00075.html
+  - title: セキュリティ対策Lab 東京大学の共同研究課題管理システムに不正アクセス
+    url: https://rocket-boys.co.jp/security-measures-lab/utokyo-jhpcn-research-management-data-breach-2001-20261204/
