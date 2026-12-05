@@ -1,0 +1,19 @@
+organization: 株式会社パル
+services:
+  - PAL CLOSET
+industry: 小売・EC
+country: JP
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_occurred: 2026-12-01
+date_announced: 2026-12-02
+affected_count: null
+count_note: 件数・項目は調査中（第一報時点）
+cause: unauthorized_access
+root_cause: 公式通販サイトPAL CLOSETへの外部からの不正アクセス（侵入経路の詳細は未公表）
+summary: 3COINSなどを展開するパルは、公式通販サイト「PAL CLOSET」で12月1日に外部からの不正アクセスを確認し、サイトをメンテナンス状態にしたと公表した。一部の顧客情報が漏えいした可能性があり、専門機関と連携して調査している。侵入経路を遮断してセキュリティを強化し、12月2日21時35分に運営を再開した。漏えいの可能性がある情報の項目と件数は調査中としている。
+sources:
+  - title: PAL CLOSET 【重要】当社サイトへの不正アクセスに関するお詫びとお知らせ（第一報）
+    url: https://www.palcloset.jp/display/article/detail/?acd=261202all_004
+  - title: 日本経済新聞 「3COINS」のパル、顧客情報漏洩か 通販サイトに不正アクセス
+    url: https://www.nikkei.com/article/DGXZQOUF031UU0T01C26A2000000/

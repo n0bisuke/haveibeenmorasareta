@@ -1,0 +1,26 @@
+organization: tripla株式会社
+services:
+  - tripla Link
+industry: IT・通信
+country: JP
+date_occurred: 2026-11-21
+date_announced: 2026-12-03
+affected_count: null
+count_note: 影響を受けた宿泊施設は約2,000施設（うち日本国内38施設）。人数・件数は未公表
+cause: unauthorized_access
+root_cause: 海外子会社のチャネルマネージャーで宿泊施設スタッフのセッション情報が悪用され、機能の不備で予約情報を取得された
+attack_methods:
+  - stolen_credentials
+  - broken_access_control
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 利用履歴
+  - クレジットカード情報（番号の一部・有効期限等）
+summary: 連結子会社のPT. tripla BookandLink Indonesiaとtripla Singapore Pte. Ltd.が展開するチャネルマネージャー（国内では「tripla Link」）が不正アクセスを受け、宿泊者の氏名、メールアドレス、電話番号、予約番号、宿泊施設名、宿泊日などの予約情報が漏えいしたと公表した。11月21日以降、海外の宿泊施設スタッフのログイン状態が悪用され、システムの不備で他施設の予約情報も取得された。影響は約2,000施設（国内38施設）。国外の一部予約にはカード番号下4桁等が含まれる。
+sources:
+  - title: tripla 連結子会社が運営するチャネルマネージャーへの不正アクセスの発生及び個人情報漏えいに関するお詫びとお知らせ（適時開示）
+    url: https://www.release.tdnet.info/inbs/140120261203591509.pdf
+  - title: 日本経済新聞 トリプラ、海外子会社の予約管理システムに不正アクセス 個人情報漏洩
+    url: https://www.nikkei.com/article/DGXZQOUC039MB0T01C26A2000000/

@@ -1,0 +1,28 @@
+organization: 公益財団法人日本テニス協会
+services:
+  - JTA-membership
+industry: エンタメ・スポーツ
+country: JP
+org_type: public_org
+prefecture: 東京都
+date_announced: 2026-12-05
+affected_count: 6000
+count_note: 約6,000名（報道による概数）
+cause: unauthorized_access
+root_cause: 登録システムJTA-membershipが第三者に不正操作され、登録者情報が閲覧された
+data_types:
+  - 会員ID
+  - 氏名
+  - 生年月日
+  - 性別
+  - メールアドレス
+  - 電話番号
+summary: 大会主催者の管理者や認定トレーナー、コーチ、審判員などが使う登録システム「JTA-membership」が第三者に不正操作され、登録者約6,000名のJTAメンバーズID、氏名（漢字・カナ）、生年月日、性別、メールアドレス、電話番号が漏えいしたと公表した。12月2日に閲覧された可能性が高いと判明し、同日中に対象機能を停止した。パスワードとクレジットカード情報は漏えいしておらず、不正利用は確認されていない。再発防止として二要素認証を設定した。
+sources:
+  - title: テニス365 日本テニス協会 6000名の情報漏えい
+    url: https://news.tennis365.net/news/today/202612/159659.html
+  - title: Yahoo!ニュース 日本テニス協会 6000名の個人情報漏えい、氏名・電話番号・メールアドレス等が閲覧された可能性
+    url: https://news.yahoo.co.jp/articles/4683ae97280f529eaa638d21eda3b195abfd2a6b
+checklist:
+  - text: JTA-membershipで二要素認証を設定する
+  - text: 協会を装う不審なメール・電話・SMSに注意する

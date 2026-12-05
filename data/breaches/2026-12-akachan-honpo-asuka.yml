@@ -1,0 +1,29 @@
+organization: 株式会社赤ちゃん本舗
+services:
+  - アカチャンホンポ公式アプリ
+  - アカチャンホンポ ECサイト
+industry: 小売・EC
+country: JP
+date_announced: 2026-12-03
+affected_count: null
+count_note: 対象人数は未公表（12月3日時点）
+cause: third_party
+root_cause: 不正ログイン対策に使う株式会社アクルの「ASUKA Account Protection」のデータ分析システムが不正アクセスを受けた
+vendor:
+  name: 株式会社アクル
+data_types:
+  - 会員ID
+  - メールアドレス
+  - 氏名
+  - 電話番号
+  - 郵便番号
+  - 住所
+summary: 公式アプリとECサイトの不正ログイン対策に利用する外部サービス「ASUKA Account Protection」の提供元・株式会社アクルが使うデータ分析システムが第三者の不正アクセスを受け、顧客情報が漏えいしたおそれがあると公表した。対象となる可能性があるのはユーザーID、メールアドレス、氏名、氏名カナ、電話番号、郵便番号、住所、IPアドレス。クレジットカード情報、パスワード、子どもの情報は含まれない。アクルの発表では外部へ持ち出された事実や痕跡は確認されていないが、持ち出しを完全には否定できないとしている。
+sources:
+  - title: 赤ちゃん本舗 不正利用検知サービス提供元（株式会社アクル）への不正アクセスに関するお知らせ
+    url: https://www.akachan.jp/news/article/261203/
+  - title: 日本経済新聞 赤ちゃん本舗、顧客情報漏洩の恐れ 外部サービスへの不正アクセスで
+    url: https://www.nikkei.com/article/DGXZQOUF03BSA0T01C26A2000000/
+checklist:
+  - text: アカチャンホンポを装った不審なメールやSMSのリンクを開かない
+  - text: 不審な連絡で個人情報を入力しない

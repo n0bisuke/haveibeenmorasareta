@@ -1,0 +1,27 @@
+organization: 株式会社ヤマダデンキ
+group: ヤマダホールディングス
+services:
+  - TSUKUMO（ツクモ）通販サイト
+industry: 小売・EC
+country: JP
+date_announced: 2026-12-04
+affected_count: null
+count_note: 対象人数はアクルと確認中（12月4日時点）
+cause: third_party
+root_cause: TSUKUMO通販サイトで利用する業務委託先アクルのサービスが第三者の不正アクセスを受けた
+vendor:
+  name: 株式会社アクル
+data_types:
+  - 会員ID
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 住所
+summary: TSUKUMO（ツクモ）の通販サイトで利用している業務委託先・株式会社アクルのサービスが第三者の不正アクセスを受け、顧客の個人情報の一部が外部に流出した可能性があると公表した。対象はユーザーID、氏名、メールアドレス、電話番号、住所などで、マイナンバーとクレジットカード情報は含まれない。対象人数はアクルと確認中。アクルは侵入口の遮断などの措置を講じ、原因と影響範囲の調査を続けている。現時点で不正利用や二次被害は確認されていない。
+sources:
+  - title: 日本経済新聞 ヤマダデンキ、ECサイト「ツクモ」顧客情報流出か 不正アクセスで
+    url: https://www.nikkei.com/article/DGXZQOUC0497Q0U6A201C2000000/
+  - title: AKIBA PC Hotline! TSUKUMO通販サイト利用者の個人情報が流出した可能性、業務委託先への不正アクセスで
+    url: https://akiba-pc.watch.impress.co.jp/docs/news/news/2162204.html
+checklist:
+  - text: TSUKUMOやヤマダデンキを装った身に覚えのないメール・SMSのURLや添付ファイルを開かない
