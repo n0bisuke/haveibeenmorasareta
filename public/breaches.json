@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T16:47:11.000Z",
-  "count": 1363,
+  "generated_at": "2026-12-07T02:01:30.000Z",
+  "count": 1375,
   "severity_levels": [
     {
       "id": "critical",
@@ -468,6 +468,54 @@
   ],
   "breaches": [
     {
+      "id": "2026-12-sigma-i-entry",
+      "organization": "株式会社シグマ",
+      "services": [
+        "オンラインユーザー登録",
+        "SIGMA Professional Service会員専用ページ"
+      ],
+      "industry": "製造",
+      "country": "JP",
+      "date_occurred": "2026-12-04",
+      "date_announced": "2026-12-06",
+      "affected_count": 79798,
+      "count_note": "79,798件（メールアドレスによる重複を除いた件数）。漏えいが疑われる件数",
+      "cause": "third_party",
+      "root_cause": "ユーザー登録等に利用する外部サービス「i-entry」全体が第三者の不正アクセスを受けた。原因は提供元が調査中",
+      "vendor": {
+        "name": "株式会社スカラコミュニケーションズ"
+      },
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "メールアドレス",
+        "パスワード（保管形式不明）"
+      ],
+      "summary": "国内向けオンラインユーザー登録システム等に利用しているスカラコミュニケーションズの「i-entry」で第三者による不正アクセスが発生し、顧客情報79,798件（メールアドレスの重複を除く）が漏えいした可能性があると公表した。12月4日夜に提供元から、i-entryサービス全体への不正アクセスにより同社のデータベースの顧客情報が不正に取得された形跡があると報告を受けた。不正アクセスは12月4日3時28分から18時11分。対象はユーザー登録システム、SIGMA Professional Service会員専用ページ、お試し企画の応募フォームで、項目は氏名・住所・電話番号・メールアドレス・同サイトのパスワード。オンラインショップは対象外で、決済情報は保有していない。",
+      "sources": [
+        {
+          "title": "シグマ 弊社が利用する外部システムへの不正アクセスおよびお客様情報漏えいの可能性に関するお詫びとお知らせ",
+          "url": "https://www.sigma-global.com/jp/news/2026/12/06/012483/"
+        },
+        {
+          "title": "シグマ 同（第二報：専用お問い合わせ窓口の設置について）",
+          "url": "https://www.sigma-global.com/jp/news/2026/12/07/012484/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "シグマの登録サイトと同じパスワードを使っている他サービスのパスワードを変更する"
+        },
+        {
+          "text": "シグマを装った不審なメール・電話・SMSのURLにアクセスしない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 2,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-jta-membership",
       "organization": "公益財団法人日本テニス協会",
       "services": [
@@ -560,6 +608,52 @@
       ],
       "severity": "medium",
       "disclosure_days": 6,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-bears",
+      "organization": "株式会社ベアーズ",
+      "services": [
+        "家事代行サービス"
+      ],
+      "industry": "生活サービス",
+      "country": "JP",
+      "date_occurred": "2026-12-01",
+      "date_announced": "2026-12-04",
+      "affected_count": 183886,
+      "count_note": "顧客97,572人、従業員86,314人の合計。項目は対象者ごとに異なる",
+      "cause": "unauthorized_access",
+      "root_cause": "基幹システムが第三者の不正アクセスを受け、顧客と従業員の個人情報が不正に取得された",
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "メールアドレス",
+        "生年月日",
+        "口座番号",
+        "従業員情報"
+      ],
+      "summary": "基幹システムへの第三者の不正アクセスにより、12月1日に顧客と従業員の個人情報が不正に取得されていたことが12月3日に判明したと公表した。異常は2日に検知し、アクセス経路の遮断や認証情報の変更を行った。対象は顧客97,572人と従業員86,314人の計183,886人で、氏名、住所、電話番号、メールアドレス、生年月日、口座情報、鍵管理情報、スタッフ用ログイン情報が含まれる（項目は対象者により異なる）。クレジットカード情報は保持していない。個人情報保護委員会へ報告し、警察に届け出た。11月に公表したKARTE経由の漏えいとは別の事案。",
+      "sources": [
+        {
+          "title": "当社システムへの不正アクセスによる個人情報漏洩に関するお詫びとお知らせ｜ベアーズ",
+          "url": "https://www.happy-bears.com/news/detail36041/"
+        },
+        {
+          "title": "家事代行のベアーズ、氏名や住所など18万人分漏洩 不正アクセス｜日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC04CHX0U6A201C2000000/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "ベアーズや関係企業を装った不審なメールのURLや添付ファイルを開かない"
+        },
+        {
+          "text": "鍵を預けている場合は、鍵の扱いについて同社に確認する"
+        }
+      ],
+      "severity": "critical",
+      "disclosure_days": 3,
       "reliability": "high"
     },
     {
@@ -755,6 +849,60 @@
       "reliability": "high"
     },
     {
+      "id": "2026-12-m3-point-club",
+      "organization": "エムスリー株式会社",
+      "services": [
+        "m3.com Point Club"
+      ],
+      "industry": [
+        "IT・通信",
+        "医療"
+      ],
+      "country": "JP",
+      "date_announced": "2026-12-04",
+      "affected_count": 61650,
+      "count_note": "61,650名（オーダー情報と会員情報のメールアドレスから重複を除いて算出）。委託先の調査継続中で変動の可能性あり",
+      "cause": "third_party",
+      "root_cause": "ポイント交換商品の手配・配送を委託するクレアンスメアードのシステムが第三者に不正アクセスされた",
+      "vendor": {
+        "name": "株式会社クレアンスメアード"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "住所",
+        "電話番号",
+        "購入履歴",
+        "会員ID"
+      ],
+      "summary": "医療従事者専門サイト「m3.com」のポイント交換サービス「Point Club」で交換商品の手配・配送を委託しているクレアンスメアードが第三者の不正アクセスを受け、同サービスの利用者61,650名の氏名・メールアドレス・住所・電話番号・オーダー番号・オーダー日時・会員識別コードが漏えいしたと公表した。12月2日に委託先から報告を受け、12月3日から委託先の取扱商品の掲載を停止した。m3.comのログインパスワード等は委託先に提供しておらず対象外で、同社のシステムへの不正アクセスは確認されていない。",
+      "sources": [
+        {
+          "title": "エムスリー 当社の委託先（株式会社クレアンスメアード）への不正アクセスに伴う「m3.com」ポイント交換サービス「Point Club」における個人情報漏えいに関するお詫びとお知らせ",
+          "url": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+        },
+        {
+          "title": "セキュリティ対策Lab エムスリー「m3.com」のポイント交換サービスで6万1650名の個人情報漏洩、委託先クレアンスメアードへの不正アクセスで",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
+        },
+        {
+          "title": "セキュリティ対策Lab クレアンスメアードへの不正アクセス、ポイントサービスの個人情報漏洩が相次ぐ-被害内容のまとめ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "ポイント交換・配送・補償を装った不審なメールやSMS、電話に応じない"
+        },
+        {
+          "text": "Point Clubの交換履歴に心当たりのない注文がないか確認する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-mitsui-sumitomo-kaijo-karte",
       "organization": "三井住友海上火災保険株式会社",
       "group": "MS&ADグループ",
@@ -796,6 +944,47 @@
       "reliability": "mid"
     },
     {
+      "id": "2026-12-nihongas-enecho-point",
+      "organization": "日本ガス株式会社",
+      "group": "日本ガスグループ",
+      "services": [
+        "エネちょポイント",
+        "うぇぶ.ひだまり"
+      ],
+      "industry": "エネルギー・インフラ",
+      "country": "JP",
+      "date_announced": "2026-12-04",
+      "affected_count": 3878,
+      "count_note": "3,887アカウント。メールアドレスの重複を除いた人数は3,878名",
+      "cause": "third_party",
+      "root_cause": "ポイントサービスの運用委託先クレアンスメアードが第三者の不正アクセスを受けた",
+      "vendor": {
+        "name": "株式会社クレアンスメアード"
+      },
+      "data_types": [
+        "メールアドレス",
+        "パスワード（保管形式不明）"
+      ],
+      "summary": "日本ガスグループは、ポイントサービス「エネちょポイント」の運用委託先クレアンスメアードが第三者の不正アクセスを受け、3,887アカウント（重複を除き3,878名）のメールアドレスとログインパスワードが外部に漏えいしたことを確認したと公表した。氏名・住所・電話番号・生年月日・銀行口座情報・クレジットカード情報は含まれない。判明後に「エネちょポイント」のサイトと会員サイト「うぇぶ.ひだまり」を停止し、不正アクセスを受けたネットワークへの外部からの接続を遮断した。発表時点で不正利用は確認されておらず、同じパスワードを他サービスで使っている利用者に変更を呼びかけた。",
+      "sources": [
+        {
+          "title": "日本ガス 「エネちょポイント」の運用委託先（株式会社クレアンスメアード）への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+          "url": "https://www.nihongas.co.jp/news/2026/12/post-480.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "同じメールアドレスとパスワードの組み合わせを使っている他サービスのパスワードを変更する"
+        },
+        {
+          "text": "日本ガスを装ってパスワードを尋ねるメールに応じない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-utokyo-jhpcn",
       "organization": "東京大学",
       "services": [
@@ -828,6 +1017,39 @@
       "severity": "high",
       "disclosure_days": null,
       "reliability": "mid"
+    },
+    {
+      "id": "2026-12-vook-karte",
+      "organization": "株式会社Vook",
+      "services": [
+        "Vook"
+      ],
+      "industry": "IT・通信",
+      "country": "JP",
+      "date_announced": "2026-12-04",
+      "affected_count": null,
+      "count_note": "件数は公表されていない。10月30日公表の不正アクセスとは別の事案",
+      "cause": "third_party",
+      "root_cause": "2024年12月に契約終了したKARTEに残っていたデータが、プレイドへの不正アクセスで漏えいした",
+      "vendor": {
+        "name": "株式会社プレイド"
+      },
+      "data_types": [
+        "メールアドレス",
+        "会員ID",
+        "氏名",
+        "住所"
+      ],
+      "summary": "過去にウェブサイト改善に利用していた株式会社プレイドの「KARTE」が11月13日に第三者の不正アクセスを受け、同サービス上に残っていた自社データの一部が漏えいしたと公表した。2024年12月31日に契約を終了していたが、データが削除されていなかった。11月15日にプレイドから報告を受けた。対象は利用者の一部で、メールアドレス、会員ID、氏名、住所、カメラの機種名（項目は利用者により異なる）。クレジットカード情報、パスワード、要配慮個人情報は含まれない。10月30日と11月12日に公表した不正アクセスとは別の事案としている。",
+      "sources": [
+        {
+          "title": "当社が過去に利用していた外部サービスへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ｜株式会社Vook",
+          "url": "https://vook.co.jp/676"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": null,
+      "reliability": "high"
     },
     {
       "id": "2026-12-yamada-denki-tsukumo-asuka",
@@ -955,6 +1177,38 @@
       "reliability": "mid"
     },
     {
+      "id": "2026-12-forstartups-karte",
+      "organization": "フォースタートアップス株式会社",
+      "services": [
+        "STARTUP DB"
+      ],
+      "industry": "人材・教育",
+      "country": "JP",
+      "date_announced": "2026-12-03",
+      "affected_count": 26878,
+      "count_note": "約26,878件。人材紹介サービスの求職者情報は含まれない",
+      "cause": "third_party",
+      "root_cause": "2024年9月に契約終了したKARTEに残っていたデータが、プレイドへの不正アクセスで流出した",
+      "vendor": {
+        "name": "株式会社プレイド"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "会員ID"
+      ],
+      "summary": "スタートアップ情報プラットフォーム「STARTUP DB」で過去に利用していた株式会社プレイドの「KARTE」が第三者の不正アクセスを受け、同サービス上に残っていたデータの一部が外部に流出したと公表した。KARTEは2024年9月に契約を終了しており、規約上は削除されるはずのデータがプレイドの管理の不備で残存していた。11月17日にプレイドから通知を受けた。対象はSTARTUP DBの過去の利用者らの氏名、メールアドレス、会員IDで約26,878件。人材紹介サービスの求職者情報、クレジットカード情報、ログインパスワードは含まれない。",
+      "sources": [
+        {
+          "title": "「STARTUP DB」で過去に利用していた外部サービス「KARTE」における情報流出に関するお知らせとお詫び（求職者様情報は対象外）｜フォースタートアップス",
+          "url": "https://www.forstartups.com/news/20261203"
+        }
+      ],
+      "severity": "medium",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-fuji-nextera-lab",
       "organization": "株式会社フジ・ネクステラ・ラボ",
       "services": [
@@ -1044,6 +1298,51 @@
       "reliability": "high"
     },
     {
+      "id": "2026-12-iid-marble-asp",
+      "organization": "株式会社イード",
+      "services": [
+        "marble ASP"
+      ],
+      "industry": [
+        "メディア・出版",
+        "小売・EC"
+      ],
+      "country": "JP",
+      "date_announced": "2026-12-03",
+      "affected_count": null,
+      "count_note": "件数は調査中。影響が確認されたのはmarble ASPを利用する企業2社（社名非公表）のECサイト",
+      "cause": "vulnerability",
+      "root_cause": "ECシステム「marble ASP」の一部機能の脆弱性が悪用され、利用企業2社の購入画面のプログラムが改ざんされた",
+      "attack_methods": [
+        "web_skimming"
+      ],
+      "data_types": [
+        "クレジットカード番号"
+      ],
+      "summary": "同社が提供するECシステム「marble ASP」を利用する企業2社のECサイトで、第三者の不正アクセスにより購入画面等の一部のプログラムが改ざんされ、購入画面で入力されたクレジットカード情報と個人情報が外部に送信された可能性があると公表した。11月17日に自社管理サーバーで不審なファイルを発見して判明した。marble ASPの一部機能の脆弱性が悪用されたことを確認しており、侵入経路や流出した情報・件数は調査中。登録済みカードでの決済など購入画面でカード情報を入力しない場合は対象外としている。影響サイトと管理機能を停止し、他の利用企業の環境も点検したが同様の流出の可能性は確認されていない。",
+      "sources": [
+        {
+          "title": "イード 当社提供サービス「marble ASP」への不正アクセスによる個人情報流出の可能性に関するお知らせとお詫び（適時開示）",
+          "url": "https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20261203/g9fc0g/140120261202590768.pdf"
+        },
+        {
+          "title": "ScanNetSecurity イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "クレジットカードの利用明細に身に覚えのない請求がないか確認する"
+        },
+        {
+          "text": "利用企業から個別の案内が届いた場合はカードの再発行を検討する"
+        }
+      ],
+      "severity": "critical",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-mhlw-tomoiku",
       "organization": "厚生労働省",
       "services": [
@@ -1082,6 +1381,50 @@
       "severity": "high",
       "disclosure_days": 6,
       "reliability": "mid"
+    },
+    {
+      "id": "2026-12-shobido-goqsystem",
+      "organization": "粧美堂株式会社",
+      "services": [
+        "粧美堂 ONLINE STORE（公式通販サイト）",
+        "粧美堂 ONLINE STORE（楽天市場店）"
+      ],
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_occurred": "2026-11-10",
+      "date_announced": "2026-12-03",
+      "affected_count": 9774,
+      "count_note": "対象注文件数で、公式通販サイト3,390件と楽天市場店6,384件の合計（人数ではない）",
+      "cause": "third_party",
+      "root_cause": "受注管理を委託するGoQSystemのシステムが、問い合わせフォームの脆弱性を悪用した不正アクセスを受けた",
+      "vendor": {
+        "name": "株式会社GoQSystem"
+      },
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "メールアドレス",
+        "購入履歴"
+      ],
+      "summary": "ECサイトの受注管理に利用する株式会社GoQSystemの受注管理システムが第三者の不正アクセスを受け、「粧美堂 ONLINE STORE」の顧客の個人情報を含む注文データの一部が外部に漏えいしたと報告を受けたと公表した。漏えいしたのは注文者と届け先の氏名、住所、電話番号、メールアドレス、注文内容で、対象注文は楽天市場店が6,384件、公式通販サイトが3,390件。クレジットカード情報は同システムで保有しておらず対象外で、不正利用などの被害は確認されていない。漏えいが確認された顧客には個別に連絡するとしている。",
+      "sources": [
+        {
+          "title": "【重要】外部委託先への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ｜粧美堂 ONLINE STORE（楽天市場）",
+          "url": "https://www.rakuten.co.jp/cocobeaumo/contents/info_261203/"
+        },
+        {
+          "title": "外部委託先のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ｜粧美堂 ONLINE STORE",
+          "url": "https://www.sho-bionlinestore.jp/contents/news/news-349/"
+        },
+        {
+          "title": "粧美堂の公式通販・楽天市場店で個人情報漏洩、対象注文は計9,774件 GoQSystemへの不正アクセスで｜セキュリティ対策Lab",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/shobido-goqsystem-data-breach-2026120/"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 23,
+      "reliability": "high"
     },
     {
       "id": "2026-12-tripla-link",
@@ -1327,6 +1670,44 @@
         }
       ],
       "severity": "high",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-daiken-karte",
+      "organization": "DAIKEN株式会社",
+      "services": [
+        "D-TAIL",
+        "カタログ資料請求",
+        "メールお問合せ"
+      ],
+      "industry": "製造",
+      "country": "JP",
+      "date_announced": "2026-12-02",
+      "affected_count": 14081,
+      "count_note": "漏えいした可能性がある件数で、漏えいが確認された件数ではない",
+      "cause": "third_party",
+      "root_cause": "委託先プレイドの「KARTE」が不正アクセスを受け、連携していた顧客情報が漏えいした可能性がある",
+      "vendor": {
+        "name": "株式会社プレイド"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号"
+      ],
+      "summary": "ホームページの運営に利用する株式会社プレイドの「KARTE」への第三者の不正アクセスにより、顧客の個人情報が外部に漏えいした可能性があると公表した。11月13日にプレイドから報告を受け、11月24日に同社の調査で自社顧客への影響が判明した。対象はカタログ資料請求、メールお問合せ、建築・設計関係者向け会員サイト「D-TAIL」などの登録者で、項目は氏名、メールアドレス、電話番号、件数は14,081件。クレジットカードなどの決済情報は含まれない。KARTEへの連携を停止し、対象者には順次メールで連絡するとしている。",
+      "sources": [
+        {
+          "title": "個人情報の漏えいの可能性に関するお詫びとお知らせ - DAIKEN",
+          "url": "https://www.daiken.jp/importantnotice/detail/20261202004755.html"
+        },
+        {
+          "title": "DAIKEN（旧・大建工業）、KARTEへの不正アクセスで14,081件の個人情報漏洩の恐れ｜セキュリティ対策Lab",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/daiken-karte-data-breach-14081-202612/"
+        }
+      ],
+      "severity": "medium",
       "disclosure_days": null,
       "reliability": "high"
     },
@@ -2186,22 +2567,48 @@
       ],
       "industry": "エンタメ・スポーツ",
       "country": "JP",
-      "status": "investigating",
-      "issue": "https://github.com/n0bisuke/haveibeenmorasareta/issues/53",
+      "date_occurred": "2026-12-01",
       "date_announced": "2026-12-01",
-      "affected_count": null,
-      "count_note": "個人情報への影響の有無を含め確認中",
+      "affected_count": 1791364,
+      "count_note": "Webキャンペーン応募者の最大91,364件（12月2日公表）と、シネマポイントカード会員情報約170万件（12月5日の第2報、概数）の合計で約179万件。重複は未公表",
       "cause": "unauthorized_access",
-      "root_cause": "同社が運営するシステムが不正アクセスを受けた可能性がある（詳細は調査中）",
-      "summary": "映画館チェーン「109シネマズ」を運営する東急レクリエーションは、同社が運営するシステムが不正アクセスを受けた可能性があると公表した。確認後にシステムの一部を停止するなどの対策を講じ、オンラインチケット販売を停止した。復旧は未定で、12月2日は劇場窓口と自動券売機で当日券のみを販売する。顧客の個人情報への影響の有無を含め、詳細は確認中としている。",
+      "root_cause": "109シネマズ公式サイトの映画情報ページが第三者の不正アクセスを受けた。侵入経路は調査中",
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "住所",
+        "生年月日",
+        "性別",
+        "会員ID",
+        "アカウント名",
+        "パスワード（保管形式不明）"
+      ],
+      "summary": "映画館チェーン「109シネマズ」を運営する東急レクリエーションは、同社が運営するシステムが不正アクセスを受けた可能性があると公表した。確認後にシステムの一部を停止するなどの対策を講じ、オンラインチケット販売を停止した。復旧は未定で、12月2日は劇場窓口と自動券売機で当日券のみを販売する。顧客の個人情報への影響の有無を含め、詳細は確認中としている。12月2日、12月1日未明に公式サイトの映画情報ページへの不正アクセスを検知したとして、2014年8月〜2024年2月の一部Webキャンペーン応募者の氏名・メールアドレス・電話番号・住所・職業・年齢・シネマポイント会員番号が最大91,364件漏えいした可能性があると公表した。12月5日の第2報では、シネマポイントカード会員の会員番号・ログインID・氏名・生年月日・性別・住所・電話番号・メールアドレス・パスワード約170万件も漏えいした可能性が高いと公表し、12月9日まで全劇場を休館するとした。クレジットカード情報や決済情報は含まれない。",
       "sources": [
         {
           "title": "ITmedia NEWS 「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止 劇場での当日販売のみに",
           "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003613/"
+        },
+        {
+          "title": "ITmedia NEWS 「109シネマズ」に不正アクセス、個人情報9万件漏えいか チケットWeb販売いまだ停止、窓口か券売機のみに",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/"
+        },
+        {
+          "title": "Impress Watch 109シネマズ、個人情報170万件漏えいの可能性 12月9日まで全劇場休館",
+          "url": "https://www.watch.impress.co.jp/docs/news/2162284.html"
+        },
+        {
+          "title": "日本経済新聞 109シネマズ、個人情報170万件が新たに漏洩か 8〜9日は全館休館",
+          "url": "https://www.nikkei.com/article/DGXZQOUC051V80V01C26A2000000/"
+        },
+        {
+          "title": "共同通信（47NEWS） 109シネマズ全館8、9日休館 新たに170万件漏えいか",
+          "url": "https://www.47news.jp/15335631.html"
         }
       ],
-      "severity": null,
-      "disclosure_days": null,
+      "severity": "high",
+      "disclosure_days": 0,
       "reliability": "mid"
     },
     {
@@ -3443,6 +3850,55 @@
       "reliability": "mid"
     },
     {
+      "id": "2026-11-univ-coop-driving-school",
+      "organization": "生活協同組合連合会大学生協事業連合",
+      "services": [
+        "自動車学校申込手続き"
+      ],
+      "industry": "団体・その他",
+      "country": "JP",
+      "date_announced": "2026-11-27",
+      "affected_count": 8351,
+      "count_note": "8,351名（第2報で確定。第一報ではデータ件数8,633件）。漏えいのおそれ。東北地区の12会員生協の組合員で、2021年4月1日〜2026年11月25日の申込者",
+      "cause": "misconfiguration",
+      "root_cause": "自動車学校の申込で生成されるPDFファイルの保存場所の設定不備で、インターネットから閲覧できる状態だった",
+      "data_types": [
+        "氏名",
+        "性別",
+        "生年月日",
+        "住所",
+        "電話番号",
+        "会員ID",
+        "契約情報"
+      ],
+      "summary": "会員生協から受託しているWebサービスの管理・運用業務で、自動車学校の申込手続きに伴って生成される組合員の個人情報を含むPDFファイルが、保存場所の設定不備によりインターネット上から閲覧できる状態だったと公表した。11月25日に外部からの連絡で判明し、設定を修正した。対象は東北大学生協など東北地区の12会員生協で、2021年4月1日から2026年11月25日までの申込者8,351名（第一報ではデータ件数8,633件）。氏名・フリガナ・性別・生年月日・住所・電話番号・組合員番号・大学名・申込内容が含まれる。12月1日時点で不正利用は確認されておらず、外部取得状況の調査を始め、個人情報保護委員会に報告した。",
+      "sources": [
+        {
+          "title": "大学生協事業連合 会員生協組合員の個人情報を含むファイルが閲覧できる状態となっていたことに関するお知らせとお詫び（第２報）",
+          "url": "https://www.univ.coop/news_nr_im/news_detail_1006.html"
+        },
+        {
+          "title": "大学生協事業連合 会員生協組合員の個人情報を含むファイルが閲覧できる状態となっていたことに関するお知らせとお詫び",
+          "url": "https://www.univ.coop/news_nr_im/news_detail_999.html"
+        },
+        {
+          "title": "セキュリティ対策Lab 大学生協事業連合、東北の12生協・8,351名の個人情報漏洩の恐れ 自動車学校の申込書PDFが外部から閲覧可能に",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/university-coop-driving-school-pdf-data-breach-8351/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "自動車学校や大学生協を装った電話・SMS・受講料の再請求に注意する"
+        },
+        {
+          "text": "不審な請求は以前から使っている公式の連絡先で確認する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
       "id": "2026-11-afc-online-shop",
       "organization": "株式会社エーエフシー",
       "services": [
@@ -3682,6 +4138,60 @@
       ],
       "severity": "high",
       "disclosure_days": 13,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-11-palace-hotel-cendyn",
+      "organization": "株式会社パレスホテル",
+      "services": [
+        "パレスホテル東京",
+        "Zentis Osaka"
+      ],
+      "industry": "旅行",
+      "country": "JP",
+      "date_occurred": "2026-11-20",
+      "date_announced": "2026-11-26",
+      "affected_count": 8255,
+      "count_note": "12月3日の訂正後の予約件数で、パレスホテル東京5,569件（当初最大14,304件）とZentis Osaka 2,686件（当初最大8,163件）の合計。漏えいの可能性の段階",
+      "cause": "third_party",
+      "root_cause": "米Cendyn社の顧客管理システム「eInsight CRM」が11月20〜23日に第三者の不正アクセスを受けた",
+      "vendor": {
+        "name": "Cendyn Group, LLC"
+      },
+      "data_types": [
+        "氏名",
+        "電話番号",
+        "メールアドレス",
+        "住所",
+        "利用履歴",
+        "生年月日",
+        "性別"
+      ],
+      "summary": "パレスホテル東京が利用する米国Cendyn社の顧客管理システム「eInsight CRM」が11月20〜23日に第三者の不正アクセスを受け、予約情報が漏えいした可能性があると11月26日に公表した。12月2日のCendynの追加報告を受け、12月3日に対象を11月24日以降到着予定の予約5,569件（当初最大14,304件）に訂正した。同じく運営するZentis Osakaも2,686件に訂正した。氏名、電話番号、メールアドレス、住所、予約番号、宿泊日、部屋タイプ、料金などで、一部は生年月日、性別、国籍、会社名も含む。カード情報、パスワード、パスポート番号は含まれない。ホテルの予約管理システム本体への不正アクセスはない。",
+      "sources": [
+        {
+          "title": "外部システムへの不正アクセスに関するお知らせ｜パレスホテル東京",
+          "url": "https://www.palacehoteltokyo.com/news20261126/"
+        },
+        {
+          "title": "外部システムへの不正アクセスに関するお知らせ（2026年12月3日追記・修正）｜Zentis Osaka",
+          "url": "https://zentishotels.com/ja/osaka/news-detail/2026120310086/?tripla_booking_widget_open=search"
+        },
+        {
+          "title": "パレスホテル東京、Cendynへの不正アクセスによる個人情報漏洩の恐れを5,569件に訂正｜セキュリティ対策Lab",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "ホテルを装って事前支払いやカード情報の入力を求めるメール・SMS・WhatsAppに応じない"
+        },
+        {
+          "text": "予約番号や宿泊日が正しくても、公式サイトの窓口から直接確認する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 6,
       "reliability": "high"
     },
     {
@@ -7497,6 +8007,49 @@
         },
         {
           "text": "エンや関係企業を装った不審なメールのURL・添付ファイルを開かず、個人情報やパスワードを入力しない"
+        }
+      ],
+      "severity": "medium",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-11-every-karte",
+      "organization": "株式会社エブリー",
+      "services": [
+        "デリッシュキッチン"
+      ],
+      "industry": "IT・通信",
+      "country": "JP",
+      "date_announced": "2026-11-18",
+      "affected_count": 42383,
+      "count_note": "12月4日の第二報で42,383件に確定。項目はユーザーID・年代・性別のみ",
+      "cause": "third_party",
+      "root_cause": "委託先プレイドの「KARTE」が不正アクセスを受け、連携していた利用者のユーザーID・年代・性別が読み取られた",
+      "vendor": {
+        "name": "株式会社プレイド"
+      },
+      "data_types": [
+        "会員ID",
+        "性別"
+      ],
+      "summary": "「デリッシュキッチン」を運営する同社は、利用する株式会社プレイドの「KARTE」が第三者の不正アクセスを受け、同サービスに連携していた利用者の情報が読み取られたと11月18日に公表した。11月15日にプレイドから報告を受けた。12月4日の第二報で、漏えいしたのはアプリ・Webサイトの一部利用者のユーザーID、年代、性別で、件数は42,383件に確定したと公表した。氏名、住所、電話番号、メールアドレス、生年月日、パスワード、クレジットカード情報は含まれず、二次被害は確認されていないとしている。",
+      "sources": [
+        {
+          "title": "当社が利用する外部サービスへの不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ（第二報）｜every, Inc.",
+          "url": "https://corp.every.tv/news/20261204"
+        },
+        {
+          "title": "当社が利用する外部サービスへの不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ｜every, Inc.",
+          "url": "https://corp.every.tv/news/20261118"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "同社はパスワード変更などの対応は不要としている"
+        },
+        {
+          "text": "エブリーやデリッシュキッチンを装った不審なメール・SMSのリンクを開かない"
         }
       ],
       "severity": "medium",
