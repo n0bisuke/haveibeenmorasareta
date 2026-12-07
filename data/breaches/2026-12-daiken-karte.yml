@@ -1,0 +1,24 @@
+organization: DAIKEN株式会社
+services:
+  - D-TAIL
+  - カタログ資料請求
+  - メールお問合せ
+industry: 製造
+country: JP
+date_announced: 2026-12-02
+affected_count: 14081
+count_note: 漏えいした可能性がある件数で、漏えいが確認された件数ではない
+cause: third_party
+root_cause: 委託先プレイドの「KARTE」が不正アクセスを受け、連携していた顧客情報が漏えいした可能性がある
+vendor:
+  name: 株式会社プレイド
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+summary: ホームページの運営に利用する株式会社プレイドの「KARTE」への第三者の不正アクセスにより、顧客の個人情報が外部に漏えいした可能性があると公表した。11月13日にプレイドから報告を受け、11月24日に同社の調査で自社顧客への影響が判明した。対象はカタログ資料請求、メールお問合せ、建築・設計関係者向け会員サイト「D-TAIL」などの登録者で、項目は氏名、メールアドレス、電話番号、件数は14,081件。クレジットカードなどの決済情報は含まれない。KARTEへの連携を停止し、対象者には順次メールで連絡するとしている。
+sources:
+  - title: 個人情報の漏えいの可能性に関するお詫びとお知らせ - DAIKEN
+    url: https://www.daiken.jp/importantnotice/detail/20261202004755.html
+  - title: DAIKEN（旧・大建工業）、KARTEへの不正アクセスで14,081件の個人情報漏洩の恐れ｜セキュリティ対策Lab
+    url: https://rocket-boys.co.jp/security-measures-lab/daiken-karte-data-breach-14081-202612/

@@ -1,0 +1,28 @@
+organization: 粧美堂株式会社
+services:
+  - 粧美堂 ONLINE STORE（公式通販サイト）
+  - 粧美堂 ONLINE STORE（楽天市場店）
+industry: 小売・EC
+country: JP
+date_occurred: 2026-11-10
+date_announced: 2026-12-03
+affected_count: 9774
+count_note: 対象注文件数で、公式通販サイト3,390件と楽天市場店6,384件の合計（人数ではない）
+cause: third_party
+root_cause: 受注管理を委託するGoQSystemのシステムが、問い合わせフォームの脆弱性を悪用した不正アクセスを受けた
+vendor:
+  name: 株式会社GoQSystem
+data_types:
+  - 氏名
+  - 住所
+  - 電話番号
+  - メールアドレス
+  - 購入履歴
+summary: ECサイトの受注管理に利用する株式会社GoQSystemの受注管理システムが第三者の不正アクセスを受け、「粧美堂 ONLINE STORE」の顧客の個人情報を含む注文データの一部が外部に漏えいしたと報告を受けたと公表した。漏えいしたのは注文者と届け先の氏名、住所、電話番号、メールアドレス、注文内容で、対象注文は楽天市場店が6,384件、公式通販サイトが3,390件。クレジットカード情報は同システムで保有しておらず対象外で、不正利用などの被害は確認されていない。漏えいが確認された顧客には個別に連絡するとしている。
+sources:
+  - title: 【重要】外部委託先への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ｜粧美堂 ONLINE STORE（楽天市場）
+    url: https://www.rakuten.co.jp/cocobeaumo/contents/info_261203/
+  - title: 外部委託先のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ｜粧美堂 ONLINE STORE
+    url: https://www.sho-bionlinestore.jp/contents/news/news-349/
+  - title: 粧美堂の公式通販・楽天市場店で個人情報漏洩、対象注文は計9,774件 GoQSystemへの不正アクセスで｜セキュリティ対策Lab
+    url: https://rocket-boys.co.jp/security-measures-lab/shobido-goqsystem-data-breach-2026120/
