@@ -1,0 +1,33 @@
+organization: 株式会社パレスホテル
+services:
+  - パレスホテル東京
+  - Zentis Osaka
+industry: 旅行
+country: JP
+date_occurred: 2026-11-20
+date_announced: 2026-11-26
+affected_count: 8255
+count_note: 12月3日の訂正後の予約件数で、パレスホテル東京5,569件（当初最大14,304件）とZentis Osaka 2,686件（当初最大8,163件）の合計。漏えいの可能性の段階
+cause: third_party
+root_cause: 米Cendyn社の顧客管理システム「eInsight CRM」が11月20〜23日に第三者の不正アクセスを受けた
+vendor:
+  name: Cendyn Group, LLC
+data_types:
+  - 氏名
+  - 電話番号
+  - メールアドレス
+  - 住所
+  - 利用履歴
+  - 生年月日
+  - 性別
+summary: パレスホテル東京が利用する米国Cendyn社の顧客管理システム「eInsight CRM」が11月20〜23日に第三者の不正アクセスを受け、予約情報が漏えいした可能性があると11月26日に公表した。12月2日のCendynの追加報告を受け、12月3日に対象を11月24日以降到着予定の予約5,569件（当初最大14,304件）に訂正した。同じく運営するZentis Osakaも2,686件に訂正した。氏名、電話番号、メールアドレス、住所、予約番号、宿泊日、部屋タイプ、料金などで、一部は生年月日、性別、国籍、会社名も含む。カード情報、パスワード、パスポート番号は含まれない。ホテルの予約管理システム本体への不正アクセスはない。
+sources:
+  - title: 外部システムへの不正アクセスに関するお知らせ｜パレスホテル東京
+    url: https://www.palacehoteltokyo.com/news20261126/
+  - title: 外部システムへの不正アクセスに関するお知らせ（2026年12月3日追記・修正）｜Zentis Osaka
+    url: https://zentishotels.com/ja/osaka/news-detail/2026120310086/?tripla_booking_widget_open=search
+  - title: パレスホテル東京、Cendynへの不正アクセスによる個人情報漏洩の恐れを5,569件に訂正｜セキュリティ対策Lab
+    url: https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/
+checklist:
+  - text: ホテルを装って事前支払いやカード情報の入力を求めるメール・SMS・WhatsAppに応じない
+  - text: 予約番号や宿泊日が正しくても、公式サイトの窓口から直接確認する

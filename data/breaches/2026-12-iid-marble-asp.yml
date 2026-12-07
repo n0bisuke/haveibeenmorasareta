@@ -1,0 +1,25 @@
+organization: 株式会社イード
+services:
+  - marble ASP
+industry:
+  - メディア・出版
+  - 小売・EC
+country: JP
+date_announced: 2026-12-03
+affected_count: null
+count_note: 件数は調査中。影響が確認されたのはmarble ASPを利用する企業2社（社名非公表）のECサイト
+cause: vulnerability
+root_cause: ECシステム「marble ASP」の一部機能の脆弱性が悪用され、利用企業2社の購入画面のプログラムが改ざんされた
+attack_methods:
+  - web_skimming
+data_types:
+  - クレジットカード番号
+summary: 同社が提供するECシステム「marble ASP」を利用する企業2社のECサイトで、第三者の不正アクセスにより購入画面等の一部のプログラムが改ざんされ、購入画面で入力されたクレジットカード情報と個人情報が外部に送信された可能性があると公表した。11月17日に自社管理サーバーで不審なファイルを発見して判明した。marble ASPの一部機能の脆弱性が悪用されたことを確認しており、侵入経路や流出した情報・件数は調査中。登録済みカードでの決済など購入画面でカード情報を入力しない場合は対象外としている。影響サイトと管理機能を停止し、他の利用企業の環境も点検したが同様の流出の可能性は確認されていない。
+sources:
+  - title: イード 当社提供サービス「marble ASP」への不正アクセスによる個人情報流出の可能性に関するお知らせとお詫び（適時開示）
+    url: https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20261203/g9fc0g/140120261202590768.pdf
+  - title: ScanNetSecurity イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性
+    url: https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html
+checklist:
+  - text: クレジットカードの利用明細に身に覚えのない請求がないか確認する
+  - text: 利用企業から個別の案内が届いた場合はカードの再発行を検討する
