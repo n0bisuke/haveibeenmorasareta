@@ -1,0 +1,36 @@
+organization: PWM日本証券株式会社
+services:
+  - PWM IFA-Tools
+  - AccountView
+industry: 金融・保険
+country: JP
+date_occurred: 2026-12-02
+date_announced: 2026-12-07
+affected_count: 42000
+count_note: 最大約42,000口座。うちメールアドレス等まで閲覧の可能性があるのは約12,000口座、住所・取引明細など詳細まで閲覧の可能性があるのは303口座
+cause: third_party
+root_cause: ODKソリューションズ提供の「KIZUNA-X」で、本来認証が必要な一部画面が認証なしで外部から閲覧可能になっていた
+attack_methods:
+  - broken_access_control
+vendor:
+  name: 株式会社ODKソリューションズ
+data_types:
+  - 口座番号
+  - 氏名
+  - 資産・取引情報
+  - メールアドレス
+  - アカウント名
+  - 性別
+  - 生年月日
+  - 住所
+  - 電話番号
+  - 契約情報
+summary: 株式会社ODKソリューションズから提供を受けるIFA向けシステム「PWM IFA-Tools」と口座管理ツール「AccountView」（ODKの「KIZUNA-X」）が第三者の不正アクセスを受け、顧客情報が外部から閲覧可能な状態だったと公表した。12月2日にODKがサーバー高負荷を受けて調査し不正アクセスを検知した。最大約4万2,000口座の口座番号・氏名・買付余力・保有残高、約1万2,000口座のメールアドレス・ユーザID、303口座の生年月日・住所・電話番号・勤務先・出金先口座・年収や資産・取引明細などが閲覧された可能性がある。パスワードとマイナンバーは含まれないとしている。
+sources:
+  - title: PWM日本証券 公式発表 お客様情報の漏えいの可能性に関するお詫びとお知らせ
+    url: https://www.pwm.co.jp/archives/176758
+  - title: ODKソリューションズ 適時開示 当社が提供するシステムへの不正アクセス及びお客様情報の漏えいの可能性に関するお知らせ
+    url: https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20261207/g9q3bu/140120261207592730.pdf
+checklist:
+  - text: PWM日本証券やIFAを装った不審なメール・SMS・電話でパスワードなどを入力・回答しない
+  - text: 二段階認証を設定し、使い回しているパスワードは変更する

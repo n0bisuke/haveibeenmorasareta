@@ -1,0 +1,33 @@
+organization: 株式会社西武・プリンスホテルズワールドワイド
+group: 西武グループ
+services:
+  - SEIBU PRINCE CLUB
+  - Seibu Prince Global Rewards
+industry: [旅行, 交通・モビリティ]
+country: JP
+date_occurred: 2026-11-19
+date_announced: 2026-12-07
+affected_count: 2860000
+count_note: 約286万人。漏えい項目は会員ごとに登録のあるもの
+cause: unauthorized_access
+root_cause: Seibu Prince Global Rewardsアプリの会員誌表示に使う仕組みへ第三者が直接アクセスを繰り返し、会員情報が返されていた
+data_types:
+  - 会員ID
+  - 氏名
+  - 生年月日
+  - 性別
+  - 住所
+  - 電話番号
+  - メールアドレス
+  - ポイント情報
+summary: 株式会社西武ホールディングスと株式会社西武・プリンスホテルズワールドワイドは、Seibu Prince Global Rewardsアプリで会員誌を表示する仕組みに第三者が不正にアクセスし、SEIBU PRINCE CLUBの会員情報約286万人分が外部に漏えいしたと公表した。12月4日に不審なアクセスが判明して機能を停止し、調査で11月19日から12月1日にかけて会員情報の照会が繰り返されていたことを確認した。漏えいしたのはお客さま番号、氏名、生年月日、性別、配偶者有無、住所、電話番号、メールアドレス、ポイント数、PASMO番号、菊華会情報、アプリ決済紐づけカード枚数のうち登録のあるもの。ログインパスワードとクレジットカード番号は含まれないとしている。
+sources:
+  - title: 西武ホールディングス・西武・プリンスホテルズワールドワイド 公式発表 SEIBU PRINCE CLUB 会員情報への不正アクセスに関するお詫びとお知らせ
+    url: https://www.seibuholdings.co.jp//file/20261207_spcweb_jp.pdf
+  - title: SEIBU PRINCE CLUB 不正アクセスによる個人情報漏えいに関するお詫びとお知らせ
+    url: https://club.seibugroup.jp/news-web/important-notice/27661/detail/
+  - title: 読売新聞 西武HD傘下のサイトに不正アクセス、「PRINCE CLUB」会員286万人の個人情報漏えい
+    url: https://www.yomiuri.co.jp/economy/20261207-GYT1T00262/
+checklist:
+  - text: 西武グループを装い個人情報の入力や支払いを求めるメール・SMS・電話に応じない
+  - text: 登録内容やポイントの利用履歴に身に覚えのない変更がないか確認する
