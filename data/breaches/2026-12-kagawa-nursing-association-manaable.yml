@@ -1,0 +1,27 @@
+organization: 公益社団法人香川県看護協会
+services:
+  - 研修管理システム「manaable」
+industry:
+  - 医療
+  - 行政
+country: JP
+org_type: public_org
+prefecture: 香川県
+date_announced: 2026-12-08
+affected_count: 845
+count_note: 2024〜2026年度に香川県が委託した7研修の受講者の延べ人数。協会の研修全体の対象者数は未確認
+cause: third_party
+root_cause: 研修の申込・受講管理に使う委託先manaable社の研修管理システムが第三者の不正アクセスを受けた
+vendor:
+  name: manaable株式会社
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 住所
+summary: 研修の申込・受講管理に利用している委託先manaable株式会社の研修管理システム「manaable」が第三者の不正アクセスを受け、研修受講者の個人情報が漏えいした可能性があると公表した。香川県の発表によると、2024年度から2026年度に県が協会に委託した7つの看護職員向け研修の受講者延べ845人分の氏名、メールアドレス、電話番号、住所などが対象となる。manaable社は43団体の会員・受講者が影響を受けた可能性があるとしている。
+sources:
+  - title: 香川県 公益社団法人香川県看護協会が利用する看護職員向け研修管理システムに係る個人情報漏洩の可能性について（お知らせ）
+    url: https://www.pref.kagawa.lg.jp/imu/iryoujinzai/20261208/news.html
+  - title: KSB瀬戸内海放送（Yahoo!ニュース） 香川県看護協会の研修管理システムに不正アクセス 延べ845人の個人情報が漏えいか
+    url: https://news.yahoo.co.jp/articles/493acd36df5597024075512a1e1c763f8e277fc1

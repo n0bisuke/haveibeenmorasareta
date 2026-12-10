@@ -1,0 +1,25 @@
+organization: 日本電気株式会社
+group: NECグループ
+services:
+  - Notion AI
+industry: IT・通信
+country: JP
+date_announced: 2026-11-27
+affected_count: 311
+count_note: 漏えいした可能性がある個人情報311件。対象は2026年10月5日〜24日に社員がNotion AIに入力したテキストと回答の一部。含まれる項目は顧客・取引先によって異なる
+cause: third_party
+root_cause: 利用するNotionのAI機能の委託先Fireworks AIが不正アクセスを受け、Notion AIとのやり取りが流出した
+vendor:
+  name: Notion Labs, Inc.
+data_types:
+  - 氏名
+  - 住所
+  - メールアドレス
+  - 電話番号
+  - 生年月日
+  - 取引先情報
+  - メッセージ・チャット履歴
+summary: 社内業務で利用している外部クラウドサービス「Notion」について、提供元Notion Labsの委託先が不正アクセスを受け、社員がAI機能「Notion AI」に入力したテキストとその回答の一部が外部に漏えいした可能性があると公表した。対象は2026年10月5日から24日までのやり取りで、添付ファイルの中身は含まれない。顧客や取引先の氏名、住所、メールアドレス、携帯電話番号、生年月日などの個人情報311件が含まれる可能性がある。自社のシステムや顧客向けサービスへの不正アクセスではないとしている。
+sources:
+  - title: NEC 外部クラウドサービス「Notion」の委託先への不正アクセスによる情報漏えいの可能性について
+    url: https://jpn.nec.com/news/info/20261127.html
