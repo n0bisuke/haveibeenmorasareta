@@ -1,0 +1,21 @@
+organization: 株式会社スリーシェイク
+services:
+  - Notion AI
+industry: IT・通信
+country: JP
+date_announced: 2026-11-13
+affected_count: 363
+count_note: 従業員・求人応募者・取引先担当者の約363名分（報道ベース）。顧客の会社名・担当者名・相談内容なども含まれる
+cause: third_party
+root_cause: 利用するNotionのAI機能の委託先Fireworks AIが不正アクセスを受け、Notion AIの入出力履歴が流出した
+vendor:
+  name: Notion Labs, Inc.
+data_types:
+  - 氏名
+  - 従業員情報
+  - 取引先情報
+  - メッセージ・チャット履歴
+summary: 業務で利用するNotionのAI機能について、Notion社の委託先Fireworks AIが第三者による不正アクセスを受け、Notion AIへの入力と出力の履歴が外部に漏えいした可能性があると公表した。11月10日にNotion社から報告を受けた。対象は従業員、求人応募者、取引先担当者の約363名分の情報のほか、顧客の会社名、担当者名、相談や打ち合わせの内容、作業内容や契約条件などの支援内容。Notion社は11月3日までにFireworks社との接続を解除し、同社システム内のデータを削除したとしている。
+sources:
+  - title: ScanNetSecurity スリーシェイクが利用するNotion AIの委託先に不正アクセス
+    url: https://scan.netsecurity.ne.jp/article/2026/11/19/56839.html

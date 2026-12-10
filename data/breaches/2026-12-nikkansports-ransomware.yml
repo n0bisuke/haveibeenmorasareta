@@ -1,0 +1,22 @@
+organization: 株式会社日刊スポーツ新聞社
+services:
+  - 新聞製作システム
+  - テレビ・ラジオ番組表作成システム
+industry: メディア・出版
+country: JP
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_occurred: 2026-12-08
+date_announced: 2026-12-08
+affected_count: null
+count_note: 個人情報の漏えいの有無は公表されていない。原因と影響範囲は調査中
+cause: ransomware
+root_cause: 第三者の不正アクセスによるランサムウェア被害で新聞製作システムに障害が発生したとみられる
+summary: 日刊スポーツホールディングスは、グループ会社の日刊スポーツ新聞東京本社で12月8日に新聞製作システムの障害が発生し、第三者の不正アクセスによるランサムウェア被害が原因とみられると公表した。8日朝にテレビ・ラジオ番組表を作成するシステムが起動せず、新聞の組版システムでも障害を確認した。緊急対策本部を設置して警察に相談し、外部との接続を遮断した。番組表の作成を受託している新聞社約30社の紙面にも影響が出た。個人情報の漏えいの有無は明らかにしておらず、原因と影響範囲を調査している。
+sources:
+  - title: 日刊スポーツ 日刊スポーツに不正アクセス疑い 新聞制作システムに障害、調査継続
+    url: https://www.nikkansports.com/info/news/202612080001790.html
+  - title: テクノエッジ（Yahoo!ニュース） 日刊スポーツの新聞制作システムに障害、ランサムウェア被害の疑い 他紙のテレビ番組表にも影響、復旧の見通し立たず
+    url: https://news.yahoo.co.jp/articles/9d304465cb0a80a331db1bebb41e09df580a7f57
+  - title: 朝日新聞 日刊スポーツのシステム障害、30社に影響 ランサムウェア被害か
+    url: https://www.asahi.com/articles/ASVD94K0KVD9UTIL02RM.html
