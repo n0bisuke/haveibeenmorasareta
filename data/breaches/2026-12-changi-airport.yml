@@ -1,0 +1,20 @@
+organization: Changi Airport Group (Singapore) Pte. Ltd.（チャンギ空港グループ）
+services:
+  - チャンギ空港
+industry: 交通・モビリティ
+country: SG
+date_announced: 2026-12-10
+affected_count: 1700000
+count_note: 約170万人（初期調査の結果）。日本の利用者への影響は未確認
+cause: unauthorized_access
+root_cause: 支援システムを置くクラウド上のコンピューティング環境の一つが不正アクセスを受けた
+data_types:
+  - パスポート番号
+summary: シンガポールのチャンギ空港を運営するチャンギ空港グループは、クラウド上のコンピューティング環境の一つが不正アクセスを受け、フライト予約に関連する個人情報が持ち出されたと公表した。12月6日に検知した。初期調査で、約170万人の旅客のパスポート情報を含む個人データが流出したことを確認した。影響を受けた環境は支援システムを置くもので、空港の重要システムやクレジットカード・銀行の情報は影響を受けておらず、運航は通常どおり続いている。外部の専門家と調査を続けており、なりすましやフィッシングへの注意を呼びかけている。
+sources:
+  - title: Changi Airport Group 公式発表 Cybersecurity incident at Changi Airport
+    url: https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html
+  - title: The Straits Times Passport data of 1.7m passengers exposed in cyberattack on Changi Airport Group
+    url: https://www.straitstimes.com/singapore/changi-airport-group-probing-cyberattack-passport-info-of-1-7m-passengers-exposed
+checklist:
+  - text: 航空会社・空港・政府機関を名乗る心当たりのないメール、電話、メッセージに応じない

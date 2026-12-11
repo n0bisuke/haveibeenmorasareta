@@ -1,0 +1,32 @@
+organization: 公益社団法人和歌山県看護協会
+services:
+  - 研修管理システム「manaable」
+industry:
+  - 医療
+  - 行政
+country: JP
+org_type: public_org
+prefecture: 和歌山県
+date_occurred: 2026-11-25
+date_announced: 2026-12-08
+affected_count: 8000
+count_note: 約8,000件（概数）
+cause: third_party
+root_cause: 研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた
+vendor:
+  name: manaable株式会社
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 生年月日
+  - 性別
+  - 住所
+summary: 協会が利用する研修管理システム「manaable」（manaable株式会社）が11月25〜27日に第三者の不正アクセスを受け、看護職員の個人情報約8,000件が漏えいした可能性があると和歌山県が12月8日に発表した。対象は氏名（ふりがな）、メールアドレス、電話番号、生年月日、性別、住所で、パスワード、支払い情報、会員番号などは含まれない。協会とmanaable社をかたる不審なメールへの注意を呼びかけている。
+sources:
+  - title: 和歌山県 発表資料 看護職員向け研修管理システムへの不正アクセスに伴う個人情報漏えいの可能性について
+    url: https://www.pref.wakayama.lg.jp/chiji/press/08/d00223416_d/fil/1208_6.pdf
+  - title: 読売新聞オンライン（Yahoo!ニュース） 看護職員の個人情報8000件が漏えいか…研修管理システムに不正アクセス
+    url: https://news.yahoo.co.jp/articles/2b659ba75295c8ad675554971ec545188fef49e7
+checklist:
+  - text: 看護協会やmanaable株式会社を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない

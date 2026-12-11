@@ -1,0 +1,30 @@
+organization: 公益社団法人兵庫県看護協会
+services:
+  - 研修管理システム「manaable」
+industry:
+  - 医療
+  - 行政
+country: JP
+org_type: public_org
+prefecture: 兵庫県
+date_occurred: 2026-11-25
+date_announced: 2026-12-04
+affected_count: 261
+count_note: 兵庫県の委託業務に係る研修受講者261人（12月8日時点で把握している人数）。協会の研修全体の対象者数は未確認
+cause: third_party
+root_cause: 研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた
+vendor:
+  name: manaable株式会社
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 生年月日
+  - 性別
+  - 住所
+summary: 協会が利用する研修管理システム「manaable」（manaable株式会社）が第三者の不正アクセスを受け、保管されている個人情報が漏えいした可能性があると、12月4日から協会とmanaable社のホームページで情報提供した。兵庫県は12月9日、県の委託業務に係る研修受講者261人の氏名（ふりがな）、メールアドレス、電話番号、生年月日、性別、住所も漏えいした可能性があると発表した。不正利用は確認されていない。
+sources:
+  - title: 兵庫県 記者発表 看護職員向け研修管理システムに係る個人情報漏えいの可能性
+    url: https://web.pref.hyogo.lg.jp/kf15/press/20261208.html
+checklist:
+  - text: 看護協会やmanaable株式会社を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない

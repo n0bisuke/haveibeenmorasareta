@@ -1,0 +1,23 @@
+organization: 東京海上日動火災保険株式会社
+services:
+  - Tokio Cyber Port
+  - 東京海上日動マイページ
+industry: 金融・保険
+country: JP
+date_announced: 2026-12-10
+affected_count: 15000
+count_note: 最大約1万5千件（漏えいの可能性がある会員情報の件数。メールアドレス以外の項目も調査中）
+cause: unknown
+root_cause: 情報提供サイトの会員情報が外部に漏えいした可能性が高いが、原因と経路は特定できていない
+data_types:
+  - メールアドレス
+summary: 運営するサイバーセキュリティ情報提供サイト「Tokio Cyber Port」の会員のメールアドレスが最大約1万5千件外部に漏えいした可能性があると公表した。12月8日に契約者向け「東京海上日動マイページ」で第三者によるとみられる多数のID・パスワード再発行申請があり、申請に使われたメールアドレスの多くが同サイトの会員と一致したことから判明した。原因と経路は調査中で、メールアドレス以外の会員情報も確認を進めている。マイページへの不正ログインなどは確認していない。サイトを一時閉鎖し、マイページの再発行機能も停止した。
+sources:
+  - title: 東京海上日動火災保険 公式発表「Tokio Cyber Port」における会員情報の漏えいの可能性について
+    url: https://www.tokiomarine-nichido.co.jp/company/release/pdf/261210_01.pdf
+  - title: 日本経済新聞 東京海上日動、サイト登録者1.5万人分のメアド漏洩か
+    url: https://www.nikkei.com/article/DGXZQOUB10BWD0Q6A211C2000000/
+  - title: ニッキンONLINE 東京海上日動、約1万5000件情報漏えい サイバーセキュリティー情報サイトから
+    url: https://www.nikkinonline.com/article/447326
+checklist:
+  - text: 心当たりのない「ID・パスワード再発行のご連絡」メールのURLを開かない

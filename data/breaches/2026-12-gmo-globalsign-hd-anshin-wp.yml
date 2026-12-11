@@ -1,0 +1,28 @@
+organization: GMOグローバルサイン・ホールディングス株式会社
+group: GMOインターネットグループ
+services:
+  - WADAX byGMO「あんしんWPサーバー」
+industry: IT・通信
+country: JP
+date_occurred: 2026-12-03
+date_announced: 2026-12-10
+affected_count: 712
+count_note: 不正アクセスを受けたサーバー4台の契約数（12月9日時点）。漏えいを確認したのは管理者権限を奪われた1台の収容データ。ほかのサーバーも調査中
+cause: unauthorized_access
+root_cause: レンタルサーバーに不正アクセスされ、1台で管理者権限を奪われた（侵入経路は未公表）
+data_types:
+  - メールアドレス
+  - 保存データ（写真・文書等）
+  - メッセージ・チャット履歴
+  - パスワード（保管形式不明）
+summary: レンタルサーバー「WADAX byGMO」の「あんしんWPサーバー」が不正アクセスを受け、4台のサーバー・712契約（12月9日時点）が対象になったと公表した。管理者権限を奪われた1台（wps104）に収容されていたサイトのコンテンツ、メールの内容、メールアドレス、データベース、WordPressの設定ファイル（データベース接続情報を含む）とバックアップの漏えいを確認した。4台の利用者のメール・FTPなどのパスワードも漏えいの可能性がある。12月7日以降「サーバー障害」と案内していた。取得情報を悪用したとみられるカード会社をかたる不審なメールも確認している。
+sources:
+  - title: GMOグローバルサイン・ホールディングス 公式発表「WADAX byGMO」の「あんしんWPサーバー」への不正アクセスによるお客さま情報の漏えいにつきまして（第1報）
+    url: https://www.gmogshd.com/news/news-17676
+  - title: INTERNET Watch GMOグローバルサインHD、「WADAX byGMO」の「あんしんWPサーバー」で不正アクセス、一部サーバーの設定ファイルなど含むデータが漏えい
+    url: https://internet.watch.impress.co.jp/docs/news/2163869.html
+  - title: 日本経済新聞 GMO系でまた情報漏洩、顧客712件のメアドなど サーバー管理に不備
+    url: https://www.nikkei.com/article/DGXZQOUC109180Q6A211C2000000/
+checklist:
+  - text: WordPressの管理画面・メールアカウント・データベース・FTPのパスワードを変更する
+  - text: カード会社などをかたる不審なメールのリンクを開かない
