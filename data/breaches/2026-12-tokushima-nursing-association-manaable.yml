@@ -1,0 +1,32 @@
+organization: 公益社団法人徳島県看護協会
+services:
+  - 研修管理システム「manaable」
+industry:
+  - 医療
+  - 行政
+country: JP
+org_type: public_org
+prefecture: 徳島県
+date_occurred: 2026-11-25
+date_announced: 2026-12-10
+affected_count: 5800
+count_note: NHKの報道で5,800人余り。うち徳島県の委託・補助事業（180事業）に係るものは約1,500件
+cause: third_party
+root_cause: 研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた
+vendor:
+  name: manaable株式会社
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 生年月日
+  - 性別
+  - 住所
+summary: 協会が研修受講管理に利用する研修管理システム「manaable」（manaable株式会社）が第三者の不正アクセスを受け、令和5年10月から令和8年11月にmanaableで研修会等に申し込んだ人の氏名（ふりがな）、メールアドレス、電話番号、生年月日、性別、住所が漏えいした可能性があると徳島県が公表した。県の委託・補助180事業に係るものは約1,500件で、NHKは協会全体で5,800人余りと報じた。不正利用は確認されていない。
+sources:
+  - title: 徳島県 発表（注意喚起）看護職員向け研修管理システムに係る個人情報漏えいの可能性について
+    url: https://www.pref.tokushima.lg.jp/ippannokata/kenko/iryo/7318487/
+  - title: NHK 県看護協会利用のシステム 5800人余情報漏えいか 徳島
+    url: https://news.web.nhk/newsweb/na/nd-20261210de89615
+checklist:
+  - text: 看護協会やmanaable株式会社を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない

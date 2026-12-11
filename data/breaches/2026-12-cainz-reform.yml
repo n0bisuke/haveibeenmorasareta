@@ -1,0 +1,25 @@
+organization: 株式会社カインズ
+services:
+  - CAINZ Reform
+industry: 小売・EC
+country: JP
+date_occurred: 2026-12-05
+date_announced: 2026-12-10
+affected_count: 17127
+count_note: 最大17,127件（うちメールアドレス7,174件）
+cause: unauthorized_access
+root_cause: リフォームサイト「CAINZ Reform」が12月5〜7日に不正アクセスを受けた（経路・原因は調査中）
+data_types:
+  - メールアドレス
+  - 会員ID
+  - 郵便番号
+  - 契約情報
+  - 保存データ（写真・文書等）
+summary: リフォームサイト「CAINZ Reform」が12月5日から7日にかけて不正アクセスを受け、顧客情報最大17,127件が漏えいした可能性があると公表した。対象は2025年3月9日から2026年12月5日までに成約し、施工事例の紹介に承諾した顧客で、メールアドレス（7,174件）、会員番号、郵便番号、実施店舗、工事種別、施工事例の写真、工事予定日、受注金額など。氏名・住所・電話番号やカード情報の漏えいは確認していない。サイトは12月7日から停止している。
+sources:
+  - title: 日本経済新聞 カインズ、「リフォーム」サイトに不正アクセス 顧客情報漏洩か
+    url: https://www.nikkei.com/article/DGXZQOCC104GY0Q6A211C2000000/
+  - title: 上毛新聞 カインズ顧客情報、1万7000件漏えい恐れ アドレスや受注金額
+    url: https://www.jomo-news.co.jp/articles/-/1084633
+  - title: セキュリティ対策Lab カインズのリフォームサイトにサイバー攻撃、17,127件の顧客情報漏洩の恐れ
+    url: https://rocket-boys.co.jp/security-measures-lab/cainz-reform-cyberattack-data-breach-17127-20261210/

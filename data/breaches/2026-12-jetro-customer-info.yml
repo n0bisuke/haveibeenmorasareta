@@ -1,0 +1,24 @@
+organization: 独立行政法人日本貿易振興機構
+services:
+  - お客様情報の登録・確認・変更ページ
+industry: 行政
+country: JP
+org_type: public_agency
+prefecture: 東京都
+date_occurred: 2026-11-15
+date_announced: 2026-12-10
+affected_count: 16215
+count_note: 不正に閲覧された形跡がある人数。登録内容は人により異なる
+cause: unauthorized_access
+root_cause: 「お客様情報の登録・確認・変更ページ」が11月15日に第三者の不正アクセスを受けた（原因は調査中）
+data_types:
+  - 氏名
+  - メールアドレス
+  - 取引先情報
+  - 電話番号
+summary: 「お客様情報の登録・確認・変更ページ」に11月15日に第三者による不正アクセスがあり、16,215人分の個人情報が不正に閲覧された形跡を確認したと公表した。項目は氏名、メールアドレス、会社名、会社住所、支店名、所属・役職、会社電話番号、携帯電話番号で、登録内容は人により異なる。不審なアクセスの検知以降、同ページの利用を停止し、専門家と原因調査を進めている。対象者には個別に連絡する。10月に公表した公式サイトやe-Venueへの不正アクセスとは別の公表である。
+sources:
+  - title: ジェトロ お知らせ お客様情報の登録・確認・変更ページへの不正アクセスによる個人情報漏えいについて
+    url: https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html
+  - title: セキュリティ対策Lab ジェトロ（JETRO）にサイバー攻撃、16,215人分の個人情報が不正閲覧された形跡
+    url: https://rocket-boys.co.jp/security-measures-lab/jetro-customer-information-unauthorized-access-16215-20261210/
