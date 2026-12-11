@@ -1,0 +1,19 @@
+organization: 株式会社テレビ朝日
+group: テレビ朝日グループ
+industry: メディア・出版
+country: JP
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_announced: 2026-12-10
+affected_count: null
+count_note: 漏えいの恐れがある個人情報の項目・件数は調査中
+cause: unauthorized_access
+root_cause: 社内の業務システムが第三者の不正アクセスを受けた。原因と影響範囲は調査中
+summary: テレビ朝日は、12月8日に社内の業務システムへの第三者による不正アクセスを確認し、同社が保有する個人情報を含む情報の一部が漏えいした恐れがあると公表した。判明後、外部からの通信の遮断や関係するシステムの停止を行い、外部専門機関の協力を得て原因と影響範囲を調べている。放送への影響は確認されていない。個人情報保護委員会などに報告した。同社を装った不審な電話やメール、SMSに注意するよう呼びかけている。
+sources:
+  - title: テレビ朝日 公式発表 当社システムへの不正アクセスに関するお知らせ
+    url: https://company.tv-asahi.co.jp/contents/press/0127/files/YdTbwa0uey.pdf
+  - title: 日本経済新聞 テレビ朝日、業務システムに不正アクセス 個人情報流出の恐れ
+    url: https://www.nikkei.com/article/DGXZQOUC10BH20Q6A211C2000000/
+checklist:
+  - text: テレビ朝日を装った不審な電話やメール、SMSの電話番号・URLに連絡したり情報を入力したりしない
