@@ -1,0 +1,35 @@
+organization: ウォンテッドリー株式会社
+services:
+  - Wantedly
+  - Wantedly Hire
+  - Wantedly People
+  - Engagement Suite
+  - Mendy
+industry: [人材・教育, IT・通信]
+country: JP
+date_occurred: 2026-12-13
+date_announced: 2026-12-13
+affected_count: 21802
+count_note: 日経報道による延べ件数（利用者情報1万8262件、Wantedly Hireの企業担当者情報3540件）。項目別の件数で人数は未公表。調査継続中
+cause: unauthorized_access
+root_cause: サービスの一部機能の不備を突かれてサーバーに侵入され、システムの認証情報を盗まれてクラウド環境とデータにアクセスされた
+data_types:
+  - 氏名
+  - メールアドレス
+  - 生年月日
+  - 従業員情報
+  - 電話番号
+  - アカウント名
+summary: 12月13日に第三者の不正アクセスを確認し、Wantedly、Wantedly Hire、Wantedly Peopleなど全サービスを停止したと公表した。第2報によると、攻撃者は13日10時6分〜42分に一部機能の不備を突いてサーバーに侵入して認証情報を盗み、クラウド環境のデータにアクセスした。盗んだ認証情報で同社のGitHubへのアクセスも確認した。取得を確認したのは利用者の氏名5472件、メールアドレス5491件、生年月日1033件、勤務先・役職6156件、学歴・職歴、SNSアカウントのリンク、応募先企業など、Wantedly Hireの企業担当者のユーザー名3540件（うちメールアドレス2395件、電話番号129件）。クレジットカード番号は含まれていない。
+sources:
+  - title: ウォンテッドリー 公式発表 弊社サービスへの不正アクセスに関するお知らせとお詫び（第2報）
+    url: https://wantedlyinc.com/
+  - title: INTERNET Watch ウォンテッドリー、不正アクセスを受け全サービス停止。約5500件のユーザー氏名などの情報流出確認
+    url: https://internet.watch.impress.co.jp/docs/news/2164410.html
+  - title: 日本経済新聞 ウォンテッドリー、利用者情報など約2万件漏洩 全サービス一時停止
+    url: https://www.nikkei.com/article/DGXZQOUC141JM0U6A211C2000000/
+checklist:
+  - text: Wantedlyに改めてログインして新しいパスワードを設定し、同じパスワードを使っている他サービスも変更する
+    url: https://help.wantedly.com/hc/ja/articles/65350076545177
+    link_title: 不正アクセスに関するよくあるご質問
+  - text: ウォンテッドリーを名乗る不審なメール・SMSでパスワードを入力しない

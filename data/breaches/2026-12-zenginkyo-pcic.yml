@@ -24,5 +24,7 @@ sources:
     url: https://www.zenginkyo.or.jp/news/2026/n121001/
   - title: 日本経済新聞 全国銀行協会、12万人の個人情報漏洩恐れ 借り入れ情報8000人分も
     url: https://www.nikkei.com/article/DGXZQOUB10BRQ0Q6A211C2000000/
+  - title: 日本経済新聞 全銀協、12万人の情報漏洩疑いを謝罪 悪用「現時点で確認されず」
+    url: https://www.nikkei.com/article/DGXZQOUB10COR0Q6A211C2000000/
 checklist:
   - text: 全銀協・個信センターや金融機関を装った不審なメール、SMS、電話、郵便物に応じない
