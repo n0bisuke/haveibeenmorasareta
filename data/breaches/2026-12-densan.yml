@@ -1,0 +1,27 @@
+organization: 株式会社デンサン
+services:
+  - データ伝送業務（集金代行）
+  - 医療機関向けシステム
+industry: IT・通信
+country: JP
+date_occurred: 2026-12-11
+date_announced: 2026-12-14
+affected_count: 348331
+count_note: 現時点で確認できた範囲。データ伝送業務348,329件（最大9万1千人分）と医療機関向けシステム2件（2人分）。漏えいまたはそのおそれ
+cause: unauthorized_access
+root_cause: サーバーが第三者の不正アクセスを受け、保存されていた一部の個人情報が流出した。侵入経路は報道で未確認
+data_types:
+  - 氏名
+  - 口座番号
+summary: 宮崎市の情報処理会社デンサンは、運用するシステムが第三者の不正アクセスを受け、顧客から預かった個人情報を含む情報が漏えいした、またはそのおそれがあると公表した。12月11日午前にサーバーの不審な動きを確認し、同日中に不正アクセスと判明した。集金業務を代行する「データ伝送業務」で348,329件（最大9万1千人分）、医療機関向けシステムで2件（2人分）が対象で、金融機関名・支店名・口座番号・名義などが含まれる。現時点で不正利用は確認されていない。
+sources:
+  - title: デンサン 公式発表 不正アクセスによる個人情報等の漏えいに関するお詫びとご報告
+    url: https://www.densan-soft.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%AD%89%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/
+  - title: 宮崎日日新聞 集金代行データ漏えいか 不正アクセス デンサン
+    url: https://www.the-miyanichi.co.jp/today/kennaiippan/1340732.html
+  - title: NHK 「デンサン」に不正アクセス 個人情報34万件超漏えいか
+    url: https://news.web.nhk/newsweb/na/nd-20261214de91494
+  - title: MRT宮崎放送 デンサン 不正アクセス受け 顧客の個人情報を含む約35万件の情報が漏洩
+    url: https://newsdig.tbs.co.jp/articles/mrt/3156145
+checklist:
+  - text: 口座振替や集金代行を装った不審なメール・電話・SMSで口座情報や暗証番号を伝えない

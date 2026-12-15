@@ -1,0 +1,32 @@
+organization: Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会
+services:
+  - "TechGALA Japan 2026: BEYOND"
+industry: 団体・その他
+country: JP
+org_type: public_org
+prefecture: 愛知県
+date_occurred: 2026-12-08
+date_announced: 2026-12-11
+affected_count: 3823
+count_note: 最大3,823件。2026年6月12日〜12月9日の新規登録者と、8月18日〜12月9日のチケット申込者
+cause: third_party
+root_cause: 運営委託先が使うチケット管理システム「eventos」の管理画面が不正ログインされ、登録者情報を取得された
+vendor:
+  name: bravesoft株式会社
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 住所
+  - 生年月日
+  - 従業員情報
+  - 会員ID
+  - 購入履歴
+summary: "中部経済連合会、名古屋大学、愛知県、名古屋市、浜松市で構成する実行委員会は、スタートアップイベント「TechGALA Japan 2026: BEYOND」の運営委託先インフォバーンが利用するチケット管理システム「eventos」（bravesoft提供）が不正アクセスを受け、最大3,823件の個人情報が漏えいした可能性があると公表した。新規登録時の氏名・メールアドレス・企業・団体名と、チケット申込時の電話番号、住所、生年月日、勤務先、部署・役職、出身国・地域、会員ID、チケットの購入・決済履歴、アンケート回答などが対象。クレジットカード番号とパスワードは含まれない。12月10日にbravesoftから連絡があった。不正利用は確認されていない。"
+sources:
+  - title: 名古屋市 不正アクセスにより個人情報が漏えいした可能性のある事案について
+    url: https://www.city.nagoya.jp/houdou/3003942/3003951/3006638.html
+  - title: TechGALA 【お詫び】チケット登録サイト「eventos」への不正アクセスによる個人情報漏えいの可能性について
+    url: https://techgala.jp/news01/
+checklist:
+  - text: TechGALAや実行委員会、名古屋市をかたる不審なメール・電話・SMSのリンクを開かず、個人情報を伝えない

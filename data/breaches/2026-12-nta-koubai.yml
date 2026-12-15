@@ -1,0 +1,31 @@
+organization: 国税庁
+services:
+  - 公売ホームページ 電子入札システム
+industry: 行政
+country: JP
+org_type: national_gov
+prefecture: 東京都
+date_occurred: 2026-12-09
+date_announced: 2026-12-11
+affected_count: 232
+count_note: 公売の入札参加者5人の氏名・住所・生年月日・電話番号など、227人分のメールアドレスの合計
+cause: unauthorized_access
+root_cause: 公売ホームページから電子入札システムに侵入された。侵入の手口は公表されていない
+data_types:
+  - 氏名
+  - 住所
+  - 生年月日
+  - 電話番号
+  - メールアドレス
+summary: 国税庁は、国税の滞納処分で差し押さえた財産を売却する公売の「電子入札システム」が不正アクセスを受け、入札参加者の個人情報232件が漏えいしたと公表した。うち5人分は氏名、住所、生年月日、電話番号など、227人分はメールアドレス。12月9日に国税庁ホームページや公売ホームページに不正アクセスがあり、同日午後11時ごろから国税庁、e-Tax、公売など6サイトの公開を停止した。6サイトは12日夜に再開したが、電子入札システムは停止を続けている。漏えいした情報の悪用は確認されていない。2026年10月のe-Taxの事案とは別。
+sources:
+  - title: 国税庁 不審な通信に伴う国税庁等ホームページの停止と再開のお知らせ
+    url: https://www.nta.go.jp/files/000047321.pdf
+  - title: 日本経済新聞 国税庁システムに不正アクセス、入札者の情報漏洩
+    url: https://www.nikkei.com/article/DGXZQOUD11BGU0R11C26A2000000/
+  - title: FNNプライムオンライン 国税庁オークションサイトに不正アクセス 232人の個人情報漏えい
+    url: https://www.fnn.jp/articles/-/1170235
+  - title: ITmedia NEWS 国税庁サイトが3日ぶり再開 「不審な通信」で一時停止、「電子入札システム」は停止続く
+    url: https://www.itmedia.co.jp/news/article/2612/14/2000003984/
+checklist:
+  - text: 国税庁や税務署を装った不審なメールのリンクを開かない

@@ -1,0 +1,29 @@
+organization: 総務省
+services:
+  - ミクロデータ利用電子申出窓口（e-Micro）
+industry: 行政
+country: JP
+org_type: national_gov
+prefecture: 東京都
+date_occurred: 2026-11-18
+date_announced: 2026-12-11
+affected_count: 2274
+count_note: アカウント情報2,274件。うち2件は申出情報（住所、生年月日、電話番号）も漏えい
+cause: vulnerability
+vuln_target: web_app
+attack_methods:
+  - known_vulnerability
+root_cause: 2026年11月18日〜22日、e-Microで使う認証ソフトウェアの脆弱性を悪用されて不正アクセスを受けた
+data_types:
+  - 氏名
+  - メールアドレス
+  - 従業員情報
+  - 住所
+  - 生年月日
+  - 電話番号
+summary: 総務省統計局は、統計法に基づく調査票情報の利用申出を受け付けるシステム「ミクロデータ利用電子申出窓口（e-Micro）」が不正アクセスを受け、登録情報が外部に漏えいしたと公表した。11月18日から22日にかけて第三者が認証ソフトウェアの脆弱性を悪用して不正アクセスし、利用登録時のアカウント情報（氏名、メールアドレス、所属先）2,274件と、うち2件は申出情報（住所、生年月日、電話番号）も漏えいした。運用管理機関の統計センターが12月1日に形跡を検知し、同日サービスを停止した。ログイン用パスワードと調査票情報は漏えいしていない。
+sources:
+  - title: 総務省 ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい
+    url: https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html
+  - title: 総務省統計局 報道資料（PDF）
+    url: https://www.soumu.go.jp/main_content/001105835.pdf

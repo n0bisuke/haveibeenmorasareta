@@ -1,0 +1,28 @@
+organization: Healing Paper Inc.（ヒーリングペーパー）
+services:
+  - カンナムオンニ（日本向けサービス名：Unni）
+industry:
+  - 美容・健康
+  - IT・通信
+country: KR
+date_occurred: 2026-07-02
+date_announced: 2026-12-11
+affected_count: 420000
+count_note: 日本の利用者約42万人。国内外の利用者を合わせた漏えい対象は約172万人と報じられている。2026年9月に公表した約22万人（日本の利用者約4万8千人）の漏えいとは別の事案
+cause: unauthorized_access
+root_cause: 2026年7月2日〜6日、相談履歴を照会する連携機能（API）が外部から不正アクセスを受けた
+data_types:
+  - 氏名
+  - 電話番号
+  - メールアドレス
+  - 生年月日
+  - 性別
+  - 健康・医療情報
+summary: 韓国の美容医療プラットフォーム「カンナムオンニ」（日本向けサービス名：Unni）を運営する同社は、外部からの不正アクセスにより、日本の利用者約42万人の個人情報が2026年7月に漏えいしていたと公表した。漏えいした情報は利用者によって異なり、氏名、電話番号、メールアドレス、生年月日、性別のほか、施術・手術の有無や希望する施術・手術に関する情報も含まれる。同社は9月にも別の不正アクセスで約22万人（日本の利用者約4万8千人）の漏えいを公表しており、韓国の個人情報保護委員会によるその調査に協力する過程で今回の事案を把握した。
+sources:
+  - title: 朝日新聞 韓国の美容医療サイト、日本の利用者情報42万人分が流出 施術歴も
+    url: https://www.asahi.com/articles/ASVDD3JTFVDDUTIL00TM.html
+  - title: セキュリティ対策Lab 美容医療アプリ「カンナムオンニ（Unni）」、日本の利用者約42万人を含む約172万人の個人情報漏洩が新たに判明
+    url: https://rocket-boys.co.jp/security-measures-lab/gangnam-unni-july-data-breach-japan-420000/
+checklist:
+  - text: 美容クリニックや運営会社を装った不審なメール、SMS、電話に応じず、リンクを開かない

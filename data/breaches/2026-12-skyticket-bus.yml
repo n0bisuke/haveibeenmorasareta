@@ -1,0 +1,22 @@
+organization: 株式会社アドベンチャー
+services:
+  - skyticket
+industry: 旅行
+country: JP
+date_occurred: 2026-12-05
+date_announced: 2026-12-14
+affected_count: 35760
+count_note: バス予約の予約者と同乗者あわせて約35,760人（2万8,336予約）。返金先の口座情報153件、返金保証プラン1,070件、領収書5件を含む
+cause: unauthorized_access
+root_cause: バス予約のマイページが12月5〜7日に第三者に不正に閲覧された
+data_types:
+  - 氏名
+  - 性別
+  - メールアドレス
+  - 電話番号
+  - 会員ID
+  - 口座番号
+summary: 旅行予約サイト「skyticket」を運営するアドベンチャーは、バス予約のマイページが12月5〜7日に不正に閲覧され、予約者と同乗者あわせて約35,760人（2万8,336予約）の氏名（カナ）、性別、年齢、メールアドレス、電話番号、会員ID、予約内容などが流出したと12月14日に公表した。返金先の口座情報153件なども含まれる。クレジットカード情報、パスワード、生年月日は含まれない。同社は10月に公表した不正アクセスとは原因も経路も異なる別の事案と説明している。
+sources:
+  - title: セキュリティ対策Lab スカイチケットで不正アクセスが相次ぐ、バス予約者ら約3万5,760人の個人情報が流出 10月公表分とは別事案
+    url: https://rocket-boys.co.jp/security-measures-lab/skyticket-bus-unauthorized-access-35760/
