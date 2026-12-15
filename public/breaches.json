@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T13:36:55.000Z",
-  "count": 1431,
+  "generated_at": "2026-12-15T22:37:00.000Z",
+  "count": 1472,
   "severity_levels": [
     {
       "id": "critical",
@@ -468,6 +468,981 @@
   ],
   "breaches": [
     {
+      "id": "2026-12-crossplus-online-store",
+      "organization": "クロスプラス株式会社",
+      "services": [
+        "クロスプラスオンラインストア"
+      ],
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-15",
+      "affected_count": 89040,
+      "count_note": "漏えいの可能性がある人数（関係会社の従業員等を含む）。うちマイページを閲覧されたのは94人",
+      "cause": "vulnerability",
+      "root_cause": "システムの脆弱性で顧客宛てメールを閲覧され、その情報でパスワード再発行を不正に行われマイページに不正ログインされた",
+      "vuln_target": "web_app",
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "メールアドレス",
+        "生年月日",
+        "購入履歴",
+        "クレジットカード情報（番号の一部・有効期限等）"
+      ],
+      "summary": "「クロスプラスオンラインストア」で、システムの脆弱性を悪用した不正アクセスにより顧客情報89,040人分が漏えいした可能性があると公表した。脆弱性により顧客宛てメールの内容が閲覧され、その情報でパスワード再発行が不正に行われて一部顧客のマイページに不正ログインされた。期間は12月8日1時頃から9日10時頃。内訳は住所・氏名・電話番号・メールアドレス・生年月日・注文履歴等が94人、住所・氏名・電話番号・メールアドレスが673人、氏名・メールアドレスが1,321人、メールアドレスのみが86,952人。マイページでは登録カードの名義・有効期限・下4桁も閲覧された。",
+      "sources": [
+        {
+          "title": "クロスプラス 公式発表 当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（適時開示）",
+          "url": "https://www.release.tdnet.info/inbs/140120261215597049.pdf"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "クロスプラスを装った不審なメール・SMS・電話に注意し、URLや添付ファイルを開かない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 7,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-golfdo",
+      "organization": "株式会社ゴルフ・ドゥ",
+      "services": [
+        "ゴルフドゥ！オンラインショップ"
+      ],
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_announced": "2026-12-15",
+      "affected_count": 29750,
+      "count_note": "重複を除いた人数。マイページからの問い合わせ29,740人（氏名）と商品詳細画面からの問い合わせ14,230人（氏名・よみがな・メールアドレス）",
+      "cause": "vulnerability",
+      "root_cause": "オンラインショップの問い合わせ機能に使われているプログラムの脆弱性を突かれた",
+      "vuln_target": "web_app",
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "問い合わせ内容"
+      ],
+      "summary": "「ゴルフドゥ！オンラインショップ」で、問い合わせ機能に使われているプログラムの脆弱性を突いた不正アクセスがあり、29,750人分の個人情報が漏えいしたと公表した。12月14日に顧客から身に覚えのないパスワード再設定メールが届いたとの連絡を受けて調査し判明した。マイページからの問い合わせ情報（氏名）29,740人と、商品詳細画面からの問い合わせ情報（氏名・よみがな・メールアドレス）14,230人が対象で、問い合わせ本文に住所や電話番号が書かれていればそれも対象になる。パスワードやクレジットカード情報は含まれない。同日中にプログラムを修正した。",
+      "sources": [
+        {
+          "title": "ゴルフ・ドゥ 公式発表 不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（適時開示）",
+          "url": "https://www.release.tdnet.info/inbs/140120261215597326.pdf"
+        },
+        {
+          "title": "日経会社情報DIGITAL ゴルフ・ドゥ 開示資料",
+          "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261215597326/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "身に覚えのないパスワード再設定メールや不審なメールのURL・添付ファイルを開かない"
+        }
+      ],
+      "severity": "medium",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-kose-decorte-pbc",
+      "organization": "株式会社コーセー",
+      "services": [
+        "DECORTÉ Personal Beauty Concierge（コスメデコルテ パーソナルビューティ コンシェルジュ）"
+      ],
+      "industry": "美容・健康",
+      "country": "JP",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-15",
+      "affected_count": 5700,
+      "count_note": "報道による約5,700件（メールアドレス・氏名・住所などの登録情報）。肌解析画像3,644件（約3,000人分）、肌解析結果3,662件も漏えい。調査中の項目あり",
+      "cause": "vulnerability",
+      "root_cause": "オンラインカウンセリングのシステムで、本来管理者のみが行える操作が外部から行われた（認証制御の不備）",
+      "vuln_target": "web_app",
+      "attack_methods": [
+        "broken_access_control"
+      ],
+      "data_types": [
+        "メールアドレス",
+        "氏名",
+        "住所",
+        "保存データ（写真・文書等）"
+      ],
+      "summary": "オンラインカウンセリングサービス「DECORTÉ Personal Beauty Concierge」のシステムが外部から不正アクセスを受け、利用者のメールアドレスなどの登録情報に加え、肌解析画像と肌解析結果が漏えいしたと公表した。12月9日に本来管理者のみが行える操作が外部から行われていたことを確認し、前夜8日の不正アクセスが判明した。報道によると顔写真などの肌解析画像3,644件、肌年齢などの解析結果3,662件、氏名や住所などの登録情報約5,700件。12月10〜11日には漏えいしたメールアドレスを使ってパスワード再設定の案内メールが送られた。パスワードとクレジットカード情報は漏えいしていない。サービスは停止中。",
+      "sources": [
+        {
+          "title": "コーセー 公式発表 オンラインカウンセリングサービス「DECORTÉ Personal Beauty Concierge」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+          "url": "https://koseholdings.co.jp/ja/kose/urgent/10373/"
+        },
+        {
+          "title": "テレビ朝日（Yahoo!ニュース） コーセーに不正アクセス 顔写真3644件漏えい 肌年齢などの解析結果も",
+          "url": "https://news.yahoo.co.jp/articles/151ba87afef135b8d0f924d42ba243509d38e0cc"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "コーセーを装ったメールやSMSのURL・添付ファイルを開かず、コスメデコルテ公式オンラインブティックへ直接アクセスする"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 7,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-trendmicro-partner-portal",
+      "organization": "トレンドマイクロ株式会社",
+      "services": [
+        "パートナーポータル"
+      ],
+      "industry": "IT・通信",
+      "country": "JP",
+      "date_announced": "2026-12-15",
+      "affected_count": null,
+      "count_note": "件数は公表されていない",
+      "cause": "vulnerability",
+      "root_cause": ".NET Frameworkの脆弱性「NemesIIS」（CVE-2026-142748）を悪用され、IISサーバー1台から情報が漏えい",
+      "vuln_target": "web_app",
+      "attack_methods": [
+        "known_vulnerability",
+        "remote_code_execution"
+      ],
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "アカウント名",
+        "取引先情報",
+        "パスワード（保管形式不明）"
+      ],
+      "summary": "Microsoft IISで動作する.NET Frameworkの脆弱性「NemesIIS」を悪用した攻撃を受け、パートナーポータルに関する一部顧客の情報が漏えいしたと公表した。脆弱性の公表直後から世界規模で攻撃が始まり、同社はグループ全体で影響を受ける可能性のある5万台超の資産を特定して防御策を講じたが、IISサーバー1台から情報が漏えいした。漏えいしたのは氏名、会社名、メールアドレス、ユーザー名、パートナーポータルのログイン用パスワード。パスワードはすべてリセット済みで、不正ログインは確認されておらず、製品・サービスや契約への影響はないとしている。対象者には個別に連絡している。",
+      "sources": [
+        {
+          "title": "トレンドマイクロ 公式発表 【重要】お客さま情報の漏洩に関するお知らせ",
+          "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+        },
+        {
+          "title": "Security NEXT トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で",
+          "url": "https://www.security-next.com/194244"
+        },
+        {
+          "title": "INTERNET Watch（dメニューニュース） トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表",
+          "url": "https://topics.smt.docomo.ne.jp/article/internet_watch/business/internet_watch-2165089"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "パートナーポータルと同じパスワードを他のサービスで使っている場合は変更する"
+        },
+        {
+          "text": "トレンドマイクロを装った不審なメールに注意する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-athene",
+      "organization": "Athene Holding Ltd.",
+      "industry": "金融・保険",
+      "country": "US",
+      "status": "investigating",
+      "issue": "https://github.com/n0bisuke/haveibeenmorasareta/issues/53",
+      "date_occurred": "2026-12-09",
+      "date_announced": "2026-12-14",
+      "affected_count": null,
+      "count_note": "「相当数の個人」の個人情報に不正アクセスがあったとみられる。件数・項目は未公表",
+      "cause": "unauthorized_access",
+      "root_cause": "一部の情報システムで不審なアクセスを検知（侵入経路は未公表）",
+      "summary": "米投資会社アポロ・グローバル・マネジメント傘下の保険会社アテネ・ホールディングは、12月9日に一部の情報システムで不審なアクセスを検知したと12月14日に開示した。開示資料では相当数の個人の個人情報に不正アクセスがあったとみられるとしている。一部システムを停止し、外部のサイバーセキュリティ専門家を起用して調査するとともに、捜査当局と規制当局に報告した。顧客や会社の資金が失われた形跡はないとしている。",
+      "sources": [
+        {
+          "title": "日本経済新聞 米保険アテネにサイバー攻撃、個人情報に不正アクセス",
+          "url": "https://www.nikkei.com/article/DGXZQOGN14BIQ0U6A211C2000000/"
+        },
+        {
+          "title": "The Wall Street Journal Apollo Global's Athene Says Customer Data Accessed in Hack",
+          "url": "https://www.wsj.com/finance/apollo-globals-athene-says-customer-data-accessed-in-hack-f4db3c8c"
+        }
+      ],
+      "severity": null,
+      "disclosure_days": 5,
+      "reliability": "mid"
+    },
+    {
+      "id": "2026-12-densan",
+      "organization": "株式会社デンサン",
+      "services": [
+        "データ伝送業務（集金代行）",
+        "医療機関向けシステム"
+      ],
+      "industry": "IT・通信",
+      "country": "JP",
+      "date_occurred": "2026-12-11",
+      "date_announced": "2026-12-14",
+      "affected_count": 348331,
+      "count_note": "現時点で確認できた範囲。データ伝送業務348,329件（最大9万1千人分）と医療機関向けシステム2件（2人分）。漏えいまたはそのおそれ",
+      "cause": "unauthorized_access",
+      "root_cause": "サーバーが第三者の不正アクセスを受け、保存されていた一部の個人情報が流出した。侵入経路は報道で未確認",
+      "data_types": [
+        "氏名",
+        "口座番号"
+      ],
+      "summary": "宮崎市の情報処理会社デンサンは、運用するシステムが第三者の不正アクセスを受け、顧客から預かった個人情報を含む情報が漏えいした、またはそのおそれがあると公表した。12月11日午前にサーバーの不審な動きを確認し、同日中に不正アクセスと判明した。集金業務を代行する「データ伝送業務」で348,329件（最大9万1千人分）、医療機関向けシステムで2件（2人分）が対象で、金融機関名・支店名・口座番号・名義などが含まれる。現時点で不正利用は確認されていない。",
+      "sources": [
+        {
+          "title": "デンサン 公式発表 不正アクセスによる個人情報等の漏えいに関するお詫びとご報告",
+          "url": "https://www.densan-soft.co.jp/news/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%AD%89%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/"
+        },
+        {
+          "title": "宮崎日日新聞 集金代行データ漏えいか 不正アクセス デンサン",
+          "url": "https://www.the-miyanichi.co.jp/today/kennaiippan/1340732.html"
+        },
+        {
+          "title": "NHK 「デンサン」に不正アクセス 個人情報34万件超漏えいか",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261214de91494"
+        },
+        {
+          "title": "MRT宮崎放送 デンサン 不正アクセス受け 顧客の個人情報を含む約35万件の情報が漏洩",
+          "url": "https://newsdig.tbs.co.jp/articles/mrt/3156145"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "口座振替や集金代行を装った不審なメール・電話・SMSで口座情報や暗証番号を伝えない"
+        }
+      ],
+      "severity": "critical",
+      "disclosure_days": 3,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-hitomile-kakuyasu",
+      "organization": "株式会社ひとまいる",
+      "services": [
+        "カクヤスネットショッピング by ひとまいる"
+      ],
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_occurred": "2026-12-11",
+      "date_announced": "2026-12-14",
+      "affected_count": 1291116,
+      "count_note": "アカウント数",
+      "cause": "vulnerability",
+      "root_cause": "ECサイトの顧客情報を管理するシステムのプログラムの不備を悪用された（7月のセキュリティテストでは未発見）",
+      "vuln_target": "web_app",
+      "data_types": [
+        "氏名",
+        "生年月日",
+        "性別",
+        "住所",
+        "電話番号",
+        "メールアドレス",
+        "取引先情報",
+        "契約情報"
+      ],
+      "summary": "ECサイト「カクヤスネットショッピング by ひとまいる」で、顧客情報を管理するシステムのプログラムの不備を第三者に悪用され、1,291,116アカウント分の個人情報が流出したと公表した。不正アクセスは12月11日20時40分から22時47分にかけて行われ、22時27分に検知して遮断した。漏えいしたのは氏名、生年月日、性別、住所、電話番号、メールアドレス、法人アカウントの会社名と法人向け請求書払いに関する情報。パスワード、クレジットカード情報、口座情報は漏えいしていない。7月の外部専門企業によるセキュリティテストでは、この不備は見つからなかったという。",
+      "sources": [
+        {
+          "title": "ひとまいる 公式発表 【重要なお知らせ】当社ECサイトへの不正アクセスによる個人情報漏洩に関して",
+          "url": "https://www.hitomile.co.jp/topics/20261214_notice.html"
+        },
+        {
+          "title": "ITmedia NEWS 「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい",
+          "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004023/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "ひとまいる、カクヤス、配送業者を装った不審なメール・SMS・電話・偽の配送通知に注意する"
+        },
+        {
+          "text": "他のサービスと同じパスワードを使っている場合は、推測されにくい別のパスワードに変更する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 3,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-hokkaido-marathon-app",
+      "organization": "北海道マラソン組織委員会",
+      "services": [
+        "北海道マラソンアプリ"
+      ],
+      "industry": "エンタメ・スポーツ",
+      "country": "JP",
+      "org_type": "public_org",
+      "prefecture": "北海道",
+      "date_occurred": "2026-12-09",
+      "date_announced": "2026-12-14",
+      "affected_count": null,
+      "count_note": "アプリの登録者は約4万人。流出件数は確認中",
+      "cause": "third_party",
+      "root_cause": "アプリに使うイベント運営サービス「eventos」の管理システムに不正ログインされ、会員情報を閲覧できる状態になった",
+      "vendor": {
+        "name": "bravesoft株式会社"
+      },
+      "data_types": [
+        "氏名",
+        "性別",
+        "メールアドレス"
+      ],
+      "summary": "bravesoftが提供するイベント運営サービス「eventos」で運用する「北海道マラソンアプリ」に登録された個人情報が漏えいしたと公表した。eventosの管理システムに12月7日深夜以降、外部から不正アクセスがあり、不正にログインした第三者が会員情報を閲覧できる状態になっていた。bravesoftの調査で、北海道マラソンアプリからの漏えいは12月9日午前6時ごろに発生したと確認された。アプリの登録者は約4万人で、流出件数は確認中。氏名、居住地域、年代、性別、メールアドレス等が含まれ、クレジットカードやパスワードは含まれない。",
+      "sources": [
+        {
+          "title": "北海道マラソン 公式発表 「北海道マラソンアプリ」提供事業者への不正アクセスによる個人情報の漏えいについて",
+          "url": "https://hokkaido-marathon.com/info/13943/"
+        },
+        {
+          "title": "北海道放送（TBS NEWS DIG） 北海道マラソン公式アプリで個人情報漏えい 第三者が閲覧可能状態に",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3157727?display=1"
+        }
+      ],
+      "severity": "medium",
+      "disclosure_days": 5,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-lacoste-japan",
+      "organization": "ラコステ ジャパン株式会社",
+      "services": [
+        "ラコステ公式オンラインストア"
+      ],
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-14",
+      "affected_count": 26701,
+      "count_note": "2011年5月9日〜2026年11月1日の購入者。うち19,612名はクレジットカード情報の一部を含む。対象データの約99％は2011〜2013年の注文",
+      "cause": "unauthorized_access",
+      "root_cause": "公式オンラインストアが第三者の不正アクセスを受けた。委託先を含むデータ管理が不十分で過去の購買データが長期間残存していた",
+      "data_types": [
+        "氏名",
+        "性別",
+        "生年月日",
+        "住所",
+        "電話番号",
+        "メールアドレス",
+        "会員ID",
+        "購入履歴",
+        "クレジットカード情報（番号の一部・有効期限等）",
+        "クレジットカードのセキュリティコード"
+      ],
+      "summary": "「ラコステ公式オンラインストア」が第三者の不正アクセスを受け、過去の購入者26,701名分の個人情報が外部に閲覧・取得されたと公表した。12月8日に判明し、通信遮断とシステムの機能停止を行った。対象は2011年5月9日〜2026年11月1日の購入者（会員登録の有無を問わない）で、項目は氏名、性別、生年月日、住所、電話番号、メールアドレス、会員ID、購入商品。うち19,612名はカードブランド名、カード番号下4桁、名義人名などを含む。カード番号全桁・有効期限・ログインパスワードは漏えいしていないが、2025〜2026年の注文8件はセキュリティコードの漏えいを確認した。委託先を含むデータ管理が不十分で情報が長期間残存していたとしている。",
+      "sources": [
+        {
+          "title": "ラコステ 公式発表 弊社公式オンラインストアへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+          "url": "https://www.lacoste.jp/important-annoucement"
+        },
+        {
+          "title": "日本経済新聞 ラコステに不正アクセス、約2万6000人分の顧客情報が流出",
+          "url": "https://www.nikkei.com/article/DGXZQOUC14A240U6A211C2000000/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "ラコステやカード会社を装った不審なメール・SMSのリンクを開かない"
+        },
+        {
+          "text": "カードの利用明細を確認し、身に覚えのない請求があればカード会社に連絡する"
+        }
+      ],
+      "severity": "critical",
+      "disclosure_days": 6,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-mitsui-fudosan-realty",
+      "organization": "三井不動産リアルティ株式会社",
+      "group": "三井不動産グループ",
+      "services": [
+        "三井のリハウス 不動産査定システム"
+      ],
+      "industry": "不動産",
+      "country": "JP",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-14",
+      "affected_count": 733,
+      "count_note": "査定を依頼した顧客の情報。査定の参考資料（成約・売出事例、登記情報、他社の会社・担当者情報、従業員の氏名）の件数は調査中",
+      "cause": "unauthorized_access",
+      "root_cause": "不動産査定システムが第三者の不正アクセスを受け、保存されていた一部のファイルを外部に取得された",
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "メールアドレス",
+        "資産・取引情報",
+        "取引先情報",
+        "従業員情報"
+      ],
+      "summary": "「三井のリハウス」の不動産査定システムが第三者の不正アクセスを受け、システム内に保存されていた一部のファイルが外部に漏えいしたと公表した。同社とグループ会社（札幌・東北・中国・九州）に不動産の査定を依頼した顧客の氏名、住所、電話番号、メールアドレス、査定情報（物件の所在地、マンション名、査定価格）など733件が対象。査定に使った周辺の成約・売出事例、登記情報、他社の会社情報・担当者情報、従業員の氏名も漏えいしたが件数は調査中。12月8日に不正アクセスを確認しサーバーを停止した。カード情報、口座情報、マイナンバーは含まれない。",
+      "sources": [
+        {
+          "title": "三井不動産リアルティ 公式発表 「三井のリハウス」不動産査定システムへの不正アクセスによる情報漏洩について",
+          "url": "https://www.mf-realty.jp/news/2026/re_pdf/20261214_01.pdf"
+        },
+        {
+          "title": "NHKニュース 三井のリハウス 査定情報など733件が漏えい",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261215de91933"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 6,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-ntv-business-system",
+      "organization": "日本テレビ放送網株式会社",
+      "industry": "メディア・出版",
+      "country": "JP",
+      "date_occurred": "2026-12-09",
+      "date_announced": "2026-12-14",
+      "affected_count": 52,
+      "count_note": "当該業務システムのユーザー数",
+      "cause": "unauthorized_access",
+      "root_cause": "一部の業務システムが第三者の不正アクセスを受けた。原因は調査中",
+      "data_types": [
+        "アカウント名"
+      ],
+      "summary": "一部の業務システムで12月9日に第三者による不正アクセスを確認し、当該システムのユーザー52名のユーザー名やID等の個人情報が漏洩したと公表した。覚知後ただちに当該システムを外部および関係するシステムから隔離・遮断し、外部専門機関の協力を得て原因と影響範囲を調査している。対象ユーザーには個別に連絡し、個人情報保護委員会等へ報告した。当該システムに視聴者から預かったデータは含まれておらず、放送への影響はないとしている。",
+      "sources": [
+        {
+          "title": "日本テレビ 公式発表 当社システムへの不正アクセスについて",
+          "url": "https://info.ntv.co.jp/pressrelease/20261214.html"
+        },
+        {
+          "title": "日本経済新聞 日本テレビ、52人の個人情報漏洩 業務システムに不正アクセス",
+          "url": "https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/"
+        }
+      ],
+      "severity": "low",
+      "disclosure_days": 5,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-skyticket-bus",
+      "organization": "株式会社アドベンチャー",
+      "services": [
+        "skyticket"
+      ],
+      "industry": "旅行",
+      "country": "JP",
+      "date_occurred": "2026-12-05",
+      "date_announced": "2026-12-14",
+      "affected_count": 35760,
+      "count_note": "バス予約の予約者と同乗者あわせて約35,760人（2万8,336予約）。返金先の口座情報153件、返金保証プラン1,070件、領収書5件を含む",
+      "cause": "unauthorized_access",
+      "root_cause": "バス予約のマイページが12月5〜7日に第三者に不正に閲覧された",
+      "data_types": [
+        "氏名",
+        "性別",
+        "メールアドレス",
+        "電話番号",
+        "会員ID",
+        "口座番号"
+      ],
+      "summary": "旅行予約サイト「skyticket」を運営するアドベンチャーは、バス予約のマイページが12月5〜7日に不正に閲覧され、予約者と同乗者あわせて約35,760人（2万8,336予約）の氏名（カナ）、性別、年齢、メールアドレス、電話番号、会員ID、予約内容などが流出したと12月14日に公表した。返金先の口座情報153件なども含まれる。クレジットカード情報、パスワード、生年月日は含まれない。同社は10月に公表した不正アクセスとは原因も経路も異なる別の事案と説明している。",
+      "sources": [
+        {
+          "title": "セキュリティ対策Lab スカイチケットで不正アクセスが相次ぐ、バス予約者ら約3万5,760人の個人情報が流出 10月公表分とは別事案",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/skyticket-bus-unauthorized-access-35760/"
+        }
+      ],
+      "severity": "critical",
+      "disclosure_days": 9,
+      "reliability": "mid"
+    },
+    {
+      "id": "2026-12-sonpo-boshunin-system",
+      "organization": "一般社団法人日本損害保険協会",
+      "services": [
+        "募集人・資格情報システム"
+      ],
+      "industry": "金融・保険",
+      "country": "JP",
+      "org_type": "public_org",
+      "prefecture": "東京都",
+      "date_occurred": "2026-12-09",
+      "date_announced": "2026-12-14",
+      "affected_count": 20879,
+      "count_note": "保険会社18社のユーザ情報最大20,868件（登録件数で人数とは一致しない）と募集人情報11件の合計",
+      "cause": "unauthorized_access",
+      "root_cause": "事前に入手されたとみられる募集人アカウントで不正ログインされ、システムの脆弱性を悪用して保険会社向け管理サイトに侵入された",
+      "attack_methods": [
+        "stolen_credentials"
+      ],
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "アカウント名",
+        "生年月日",
+        "性別",
+        "従業員情報"
+      ],
+      "summary": "協会と損害保険会社41社が運営する「募集人・資格情報システム」が第三者の不正アクセスを受け、保険会社18社のユーザ情報（ユーザID、氏名、メールアドレス等）最大20,868件が取得され、募集人11件の情報（募集人ID、氏名、生年月日、性別、メールアドレス等）が閲覧されたおそれがあると公表した。12月9日に複数の募集人アカウントによる不正ログインを確認した。第三者は事前に入手したとみられるアカウントでログインし、システムの脆弱性を悪用して保険会社社員向けの管理サイトに遷移した。本システムは保険契約者の情報を保有していない。同日18時30分頃からサービスを停止している。",
+      "sources": [
+        {
+          "title": "日本損害保険協会 公式発表 募集人・資格情報システムへの不正アクセスに伴う情報漏えい等の発生およびシステムの一時停止について",
+          "url": "https://www.sonpo.or.jp/news/release/2026/261214_01.html"
+        },
+        {
+          "title": "ニッキン 損保協、募集人システムに不正アクセス 2万件以上の情報流出",
+          "url": "https://www.nikkinonline.com/article/447855"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "損保協会や保険会社を装った不審なメールのリンクを開かず、ID・パスワードを入力しない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 5,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-tokyo-sushitech-eventos",
+      "organization": "東京都",
+      "services": [
+        "SusHi Tech Tokyo 2026"
+      ],
+      "industry": "行政",
+      "country": "JP",
+      "org_type": "local_gov",
+      "prefecture": "東京都",
+      "date_announced": "2026-12-14",
+      "affected_count": 36672,
+      "count_note": "SusHi Tech Tokyo 2026の参加登録者",
+      "cause": "third_party",
+      "root_cause": "イベントで利用したチケット登録サイト「eventos」が不正アクセスを受けた",
+      "vendor": {
+        "name": "bravesoft株式会社"
+      },
+      "data_types": [
+        "氏名",
+        "生年月日",
+        "メールアドレス",
+        "従業員情報"
+      ],
+      "summary": "東京都は、2026年4月に実施した「SusHi Tech Tokyo 2026」で利用したチケット登録サイト「eventos」（bravesoft提供）が不正アクセスを受け、参加登録者の氏名、生年月日、メールアドレス、国籍・都市、所属・役職の漏えいを36,672件確認したと公表した。クレジットカード番号とパスワードは含まれていないことを同社が確認しており、現時点で不正利用は確認されていない。都は対象者に個別に連絡し、受託事業者に原因と再発防止策の詳細な報告を求めている。",
+      "sources": [
+        {
+          "title": "東京都 報道発表 チケット登録サイトへの不正アクセスによる個人情報の漏えいについて",
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121416"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "SusHi Tech Tokyoや東京都、イベント主催者を装った不審な電話・メールのリンクを開かず、個人情報を伝えない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-valor-hd",
+      "organization": "株式会社バローホールディングス",
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-14",
+      "affected_count": 140536,
+      "count_note": "延べ件数。2026年7月27日以降の在籍者54,211件、2022年1月22日〜2026年8月15日の退職者33,916件、2015年9月時点の在籍者・同月以前の退職者52,409件の合計（重複を除いた人数は未公表）",
+      "cause": "third_party",
+      "root_cause": "システム管理の委託先が不正アクセスを受けて管理者情報を窃取され、それを悪用してクラウド環境に侵入された",
+      "attack_methods": [
+        "stolen_credentials"
+      ],
+      "data_types": [
+        "氏名",
+        "住所",
+        "生年月日",
+        "電話番号",
+        "従業員情報",
+        "口座番号"
+      ],
+      "summary": "システム管理の一部を委託している会社の環境が不正アクセスを受けて管理者情報が窃取され、これを悪用して12月8日未明から22時頃にかけて同社のクラウド環境に不正アクセスされ、グループ従業員・退職者の個人情報延べ140,536件が漏えいしたと公表した。対象はバロー、中部薬品などグループ15社。2026年7月以降の在籍者と2022年以降の退職者は氏名・住所・生年月日、2015年9月時点の在籍者と同月以前の退職者52,409件はさらに電話番号、家族の氏名・生年月日、給与情報、給与振込口座、雇用保険番号、健康保険番号、年金番号を含む。委託先の連絡を受け12月9日に侵入経路を遮断した。不正利用は確認されていない。",
+      "sources": [
+        {
+          "title": "バローホールディングス 公式発表 当社クラウド環境への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+          "url": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf"
+        },
+        {
+          "title": "セキュリティ対策Lab バローHDにサイバー攻撃、14万536件の個人情報漏洩 給与振込先や家族情報、年金番号も流出",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/valor-holdings-employee-data-breach-140536-20261214/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "人事・給与担当、年金事務所、健康保険組合、金融機関などを装った不審な電話・郵便・メール・SMSに個人情報や口座情報を答えない"
+        }
+      ],
+      "severity": "critical",
+      "disclosure_days": 6,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-yodobashi-camera",
+      "organization": "株式会社ヨドバシカメラ",
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_occurred": "2026-11-18",
+      "date_announced": "2026-12-14",
+      "affected_count": 10432119,
+      "count_note": "2026年11月18日〜12月6日の不正アクセスで流出したメールアドレスの件数",
+      "cause": "unauthorized_access",
+      "root_cause": "外部サービスとの連携に使うシステムが第三者の不正アクセスを受けた",
+      "data_types": [
+        "メールアドレス"
+      ],
+      "summary": "外部サービスとの連携に使用しているシステムが第三者の不正アクセスを受け、一部の顧客のメールアドレス10,432,119件が外部に流出したと公表した。12月10日に不正アクセスが判明して当該システムを停止し、調査で11月18日から12月6日にかけて不正アクセスがあったことを確認した。氏名、住所、電話番号などメールアドレス以外の個人情報、パスワード、クレジットカード情報の流出はないとしている。原因となった外部連携機能は停止し、メールニュースの配信を一時停止した。正規メールを判別できるBIMIの導入を進めている。",
+      "sources": [
+        {
+          "title": "ヨドバシカメラ 公式発表 【重要】当社システムへの不正アクセスによるメールアドレス流出のお詫びとお知らせ",
+          "url": "https://global.yodobashi/announcement/2382/"
+        },
+        {
+          "title": "Impress Watch ヨドバシカメラ、不正アクセスでメールアドレス1043万件漏えい",
+          "url": "https://www.watch.impress.co.jp/docs/news/2164608.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "ヨドバシカメラなど実在の企業を装ったメールのリンクや添付ファイルを開かず、カード番号やパスワードを入力しない"
+        }
+      ],
+      "severity": "medium",
+      "disclosure_days": 26,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-echigo-kawaguchi-onsen-activalues",
+      "organization": "えちご川口温泉リゾート",
+      "services": [
+        "貸切風呂事前予約フォーム",
+        "湯めごもり（岩盤浴・ナノミストサウナ）事前予約フォーム"
+      ],
+      "industry": "旅行",
+      "country": "JP",
+      "date_occurred": "2026-12-05",
+      "date_announced": "2026-12-13",
+      "affected_count": 475,
+      "count_note": "長岡市の発表による件数（貸切風呂385件、貸切岩盤浴・サウナ90件）。第三者に実際に閲覧・取得されたかは調査中",
+      "cause": "third_party",
+      "root_cause": "予約受付に使うアクティバリューズのシステムで、申込内容を表示する機能のアクセス制限に不備があり不正アクセスされた",
+      "attack_methods": [
+        "broken_access_control"
+      ],
+      "vendor": {
+        "name": "株式会社アクティバリューズ"
+      },
+      "data_types": [
+        "氏名",
+        "電話番号",
+        "メールアドレス",
+        "問い合わせ内容"
+      ],
+      "summary": "長岡市の指定管理施設「えちご川口温泉リゾート」は、予約受付に利用する外部システムの運営会社アクティバリューズで12月5日に第三者の不正アクセスが確認され、予約フォームに入力された個人情報が漏えいしたおそれがあると公表した。システムの不備で申込内容が第三者から閲覧できる状態だった。対象は貸切風呂と湯めごもり（岩盤浴・ナノミストサウナ）の事前予約フォームの利用者で、項目は氏名、電話番号、メールアドレス、フォームへの回答内容。長岡市によると475件で、同社のシステムでは12月7日時点で210社629施設に影響が出た。カード情報は取得・保存しない仕組みとしている。",
+      "sources": [
+        {
+          "title": "えちご川口温泉リゾート 公式発表 【お詫びとお知らせ】当施設が利用する外部システムへの不正アクセスに伴う個人情報漏えいのおそれについて",
+          "url": "https://www.kawaguchi-onsen.com/news-1/%E5%BD%93%E6%96%BD%E8%A8%AD%E3%81%8C%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E5%A4%96%E9%83%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E3%81%8A%E3%81%9D%E3%82%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
+        },
+        {
+          "title": "にいがた経済新聞 えちご川口温泉の予約フォーム475件、漏えいの可能性 長岡市が発表",
+          "url": "https://www.niikei.jp/2087366/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "施設や予約サイトを装った不審なメール・SMS・電話でカード番号やパスワードを求められても応じない"
+        }
+      ],
+      "severity": "medium",
+      "disclosure_days": 8,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-wantedly",
+      "organization": "ウォンテッドリー株式会社",
+      "services": [
+        "Wantedly",
+        "Wantedly Hire",
+        "Wantedly People",
+        "Engagement Suite",
+        "Mendy"
+      ],
+      "industry": [
+        "人材・教育",
+        "IT・通信"
+      ],
+      "country": "JP",
+      "date_occurred": "2026-12-13",
+      "date_announced": "2026-12-13",
+      "affected_count": 21802,
+      "count_note": "日経報道による延べ件数（利用者情報1万8262件、Wantedly Hireの企業担当者情報3540件）。項目別の件数で人数は未公表。調査継続中",
+      "cause": "unauthorized_access",
+      "root_cause": "サービスの一部機能の不備を突かれてサーバーに侵入され、システムの認証情報を盗まれてクラウド環境とデータにアクセスされた",
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "生年月日",
+        "従業員情報",
+        "電話番号",
+        "アカウント名"
+      ],
+      "summary": "12月13日に第三者の不正アクセスを確認し、Wantedly、Wantedly Hire、Wantedly Peopleなど全サービスを停止したと公表した。第2報によると、攻撃者は13日10時6分〜42分に一部機能の不備を突いてサーバーに侵入して認証情報を盗み、クラウド環境のデータにアクセスした。盗んだ認証情報で同社のGitHubへのアクセスも確認した。取得を確認したのは利用者の氏名5472件、メールアドレス5491件、生年月日1033件、勤務先・役職6156件、学歴・職歴、SNSアカウントのリンク、応募先企業など、Wantedly Hireの企業担当者のユーザー名3540件（うちメールアドレス2395件、電話番号129件）。クレジットカード番号は含まれていない。",
+      "sources": [
+        {
+          "title": "ウォンテッドリー 公式発表 弊社サービスへの不正アクセスに関するお知らせとお詫び（第2報）",
+          "url": "https://wantedlyinc.com/"
+        },
+        {
+          "title": "INTERNET Watch ウォンテッドリー、不正アクセスを受け全サービス停止。約5500件のユーザー氏名などの情報流出確認",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2164410.html"
+        },
+        {
+          "title": "日本経済新聞 ウォンテッドリー、利用者情報など約2万件漏洩 全サービス一時停止",
+          "url": "https://www.nikkei.com/article/DGXZQOUC141JM0U6A211C2000000/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "Wantedlyに改めてログインして新しいパスワードを設定し、同じパスワードを使っている他サービスも変更する",
+          "url": "https://help.wantedly.com/hc/ja/articles/65350076545177",
+          "link_title": "不正アクセスに関するよくあるご質問"
+        },
+        {
+          "text": "ウォンテッドリーを名乗る不審なメール・SMSでパスワードを入力しない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 0,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-bravesoft-eventos",
+      "organization": "bravesoft株式会社",
+      "services": [
+        "eventos"
+      ],
+      "industry": "IT・通信",
+      "country": "JP",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-11",
+      "affected_count": 1980000,
+      "count_note": "約198万件（12月11日時点で確認できた件数）。利用企業74社のイベント登録会員と利用企業の担当者の情報。影響範囲は調査中",
+      "cause": "unauthorized_access",
+      "root_cause": "管理画面へのパスワード総当たり攻撃で管理用アカウントに不正ログインされ、表示された接続用の鍵で利用企業の会員情報を取得された",
+      "attack_methods": [
+        "brute_force",
+        "exposed_secret"
+      ],
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "住所",
+        "生年月日",
+        "性別",
+        "従業員情報",
+        "会員ID",
+        "購入履歴",
+        "問い合わせ内容"
+      ],
+      "summary": "イベント運営サービス「eventos」を提供する同社は、管理画面に第三者が不正ログインし、利用企業74社のイベント登録会員と利用企業の担当者の個人情報約198万件が流出したおそれがあると公表した。12月6日にログイン回数制限の回避方法が調べられ、7日深夜からの総当たり攻撃で8日0時35分に管理用アカウント1件に不正ログインされた。第三者は管理画面で利用企業がサービス連携に使う接続用の鍵を閲覧し、それを使って9日朝まで会員情報を取得した。項目は氏名、メールアドレス、電話番号、住所、生年月日、性別、勤務先・部署・役職、会員ID、チケットの購入・決済履歴、アンケート回答など。クレジットカード番号とパスワードは含まれない。一部の利用企業でデータの書き換え操作も確認した。",
+      "sources": [
+        {
+          "title": "bravesoft 当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び）",
+          "url": "https://bravesoft.co.jp/news/20261211/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "eventosを使ったイベントの主催企業やbravesoftを装った不審なメール、電話、SMSのリンクを開かず、個人情報を伝えない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 3,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-gangnam-unni-july",
+      "organization": "Healing Paper Inc.（ヒーリングペーパー）",
+      "services": [
+        "カンナムオンニ（日本向けサービス名：Unni）"
+      ],
+      "industry": [
+        "美容・健康",
+        "IT・通信"
+      ],
+      "country": "KR",
+      "date_occurred": "2026-07-02",
+      "date_announced": "2026-12-11",
+      "affected_count": 420000,
+      "count_note": "日本の利用者約42万人。国内外の利用者を合わせた漏えい対象は約172万人と報じられている。2026年9月に公表した約22万人（日本の利用者約4万8千人）の漏えいとは別の事案",
+      "cause": "unauthorized_access",
+      "root_cause": "2026年7月2日〜6日、相談履歴を照会する連携機能（API）が外部から不正アクセスを受けた",
+      "data_types": [
+        "氏名",
+        "電話番号",
+        "メールアドレス",
+        "生年月日",
+        "性別",
+        "健康・医療情報"
+      ],
+      "summary": "韓国の美容医療プラットフォーム「カンナムオンニ」（日本向けサービス名：Unni）を運営する同社は、外部からの不正アクセスにより、日本の利用者約42万人の個人情報が2026年7月に漏えいしていたと公表した。漏えいした情報は利用者によって異なり、氏名、電話番号、メールアドレス、生年月日、性別のほか、施術・手術の有無や希望する施術・手術に関する情報も含まれる。同社は9月にも別の不正アクセスで約22万人（日本の利用者約4万8千人）の漏えいを公表しており、韓国の個人情報保護委員会によるその調査に協力する過程で今回の事案を把握した。",
+      "sources": [
+        {
+          "title": "朝日新聞 韓国の美容医療サイト、日本の利用者情報42万人分が流出 施術歴も",
+          "url": "https://www.asahi.com/articles/ASVDD3JTFVDDUTIL00TM.html"
+        },
+        {
+          "title": "セキュリティ対策Lab 美容医療アプリ「カンナムオンニ（Unni）」、日本の利用者約42万人を含む約172万人の個人情報漏洩が新たに判明",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/gangnam-unni-july-data-breach-japan-420000/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "美容クリニックや運営会社を装った不審なメール、SMS、電話に応じず、リンクを開かない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 162,
+      "reliability": "mid"
+    },
+    {
+      "id": "2026-12-jvca",
+      "organization": "一般社団法人日本ベンチャーキャピタル協会",
+      "industry": [
+        "金融・保険",
+        "団体・その他"
+      ],
+      "country": "JP",
+      "org_type": "public_org",
+      "prefecture": "東京都",
+      "date_occurred": "2026-12-03",
+      "date_announced": "2026-12-11",
+      "affected_count": null,
+      "count_note": "件数は公表されていない",
+      "cause": "unauthorized_access",
+      "root_cause": "会員サイトのサーバーに不審なプログラムを設置され、業務システムとの連携用の認証情報を閲覧された",
+      "data_types": [
+        "氏名",
+        "電話番号",
+        "取引先情報"
+      ],
+      "summary": "日本ベンチャーキャピタル協会（JVCA）は、会員向けサイトが12月3日未明に外部から攻撃を受け、業務システムから情報の一部が流出したと公表した。12月7日に会員サイトのサーバー内で不審なプログラムが見つかり、これを通じて業務システムとの連携に使う認証情報が閲覧されていたことが判明した。流出したのは会員企業情報（会員企業からの申告情報を含む）、協会主催研修の受講生と講師の情報、勉強会の参加者情報、役員情報で、報道ではイベント参加者の氏名や電話番号、会員企業のアンケート回答が含まれる。口座情報やクレジットカード情報は預かっていない。件数は公表していない。",
+      "sources": [
+        {
+          "title": "日本ベンチャーキャピタル協会 当協会会員サイトへの不正アクセスによる情報流出に関するお詫びとお知らせ",
+          "url": "https://jvca.jp/news/46780.html"
+        },
+        {
+          "title": "日本経済新聞 VC団体のJVCA、会員の企業情報が漏洩 不正アクセスで",
+          "url": "https://www.nikkei.com/article/DGXZQOUC118DS0R11C26A2000000/"
+        }
+      ],
+      "severity": "medium",
+      "disclosure_days": 8,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-mic-e-micro",
+      "organization": "総務省",
+      "services": [
+        "ミクロデータ利用電子申出窓口（e-Micro）"
+      ],
+      "industry": "行政",
+      "country": "JP",
+      "org_type": "national_gov",
+      "prefecture": "東京都",
+      "date_occurred": "2026-11-18",
+      "date_announced": "2026-12-11",
+      "affected_count": 2274,
+      "count_note": "アカウント情報2,274件。うち2件は申出情報（住所、生年月日、電話番号）も漏えい",
+      "cause": "vulnerability",
+      "vuln_target": "web_app",
+      "attack_methods": [
+        "known_vulnerability"
+      ],
+      "root_cause": "2026年11月18日〜22日、e-Microで使う認証ソフトウェアの脆弱性を悪用されて不正アクセスを受けた",
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "従業員情報",
+        "住所",
+        "生年月日",
+        "電話番号"
+      ],
+      "summary": "総務省統計局は、統計法に基づく調査票情報の利用申出を受け付けるシステム「ミクロデータ利用電子申出窓口（e-Micro）」が不正アクセスを受け、登録情報が外部に漏えいしたと公表した。11月18日から22日にかけて第三者が認証ソフトウェアの脆弱性を悪用して不正アクセスし、利用登録時のアカウント情報（氏名、メールアドレス、所属先）2,274件と、うち2件は申出情報（住所、生年月日、電話番号）も漏えいした。運用管理機関の統計センターが12月1日に形跡を検知し、同日サービスを停止した。ログイン用パスワードと調査票情報は漏えいしていない。",
+      "sources": [
+        {
+          "title": "総務省 ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい",
+          "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html"
+        },
+        {
+          "title": "総務省統計局 報道資料（PDF）",
+          "url": "https://www.soumu.go.jp/main_content/001105835.pdf"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 23,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-nara-nursing-association-manaable",
+      "organization": "公益社団法人奈良県看護協会",
+      "services": [
+        "研修管理システム「manaable」"
+      ],
+      "industry": [
+        "医療",
+        "行政"
+      ],
+      "country": "JP",
+      "org_type": "public_org",
+      "prefecture": "奈良県",
+      "date_occurred": "2026-11-25",
+      "date_announced": "2026-12-11",
+      "affected_count": 1600,
+      "count_note": "奈良県が協会に委託した研修に関わる対象者約1,600人。協会の研修全体の対象者数は未確認",
+      "cause": "third_party",
+      "root_cause": "研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた",
+      "vendor": {
+        "name": "manaable株式会社"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "生年月日",
+        "性別",
+        "住所"
+      ],
+      "summary": "県が看護職員向け研修を委託している協会が受講管理に利用する研修管理システム「manaable（マナブル）」（manaable株式会社）が不正アクセスを受け、協会の研修申込者の氏名（ふりがな）、メールアドレス、電話番号、生年月日、性別、住所が漏えいした可能性があると奈良県が12月11日に公表した。県委託研修に関わる対象者は約1,600人。12月4日に協会から県へ報告があった。実際の漏えいの有無は調査中で、対象者にはmanaable社が個別にメールで連絡している。",
+      "sources": [
+        {
+          "title": "奈良県 報道発表資料 看護職員向け研修管理システムに係る個人情報漏えいの可能性について",
+          "url": "https://www.pref.nara.lg.jp/n082/press/p006026.html"
+        },
+        {
+          "title": "奈良テレビ放送（Yahoo!ニュース） 県の看護職員向け研修 受講者の個人情報流出か",
+          "url": "https://news.yahoo.co.jp/articles/46899080f6febf62b858016d900aa760559e2b6d"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "看護協会やmanaable株式会社、県を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 16,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-nishimatsuya-app",
       "organization": "株式会社西松屋チェーン",
       "services": [
@@ -483,6 +1458,7 @@
       "cause": "unauthorized_access",
       "root_cause": "外部ベンダーが構築した「西松屋アプリ」のアプリシステムが12月7〜8日に第三者の不正アクセスを受けた",
       "data_types": [
+        "生年月日",
         "会員ID",
         "メールアドレス",
         "アカウント名",
@@ -506,9 +1482,180 @@
           "text": "西松屋を装った不審なメールのリンクや添付ファイルを開かない（同社からパスワードやカード情報を尋ねることはないとしている）"
         }
       ],
-      "severity": "medium",
+      "severity": "high",
       "disclosure_days": 4,
       "reliability": "high"
+    },
+    {
+      "id": "2026-12-nta-koubai",
+      "organization": "国税庁",
+      "services": [
+        "公売ホームページ 電子入札システム"
+      ],
+      "industry": "行政",
+      "country": "JP",
+      "org_type": "national_gov",
+      "prefecture": "東京都",
+      "date_occurred": "2026-12-09",
+      "date_announced": "2026-12-11",
+      "affected_count": 232,
+      "count_note": "公売の入札参加者5人の氏名・住所・生年月日・電話番号など、227人分のメールアドレスの合計",
+      "cause": "unauthorized_access",
+      "root_cause": "公売ホームページから電子入札システムに侵入された。侵入の手口は公表されていない",
+      "data_types": [
+        "氏名",
+        "住所",
+        "生年月日",
+        "電話番号",
+        "メールアドレス"
+      ],
+      "summary": "国税庁は、国税の滞納処分で差し押さえた財産を売却する公売の「電子入札システム」が不正アクセスを受け、入札参加者の個人情報232件が漏えいしたと公表した。うち5人分は氏名、住所、生年月日、電話番号など、227人分はメールアドレス。12月9日に国税庁ホームページや公売ホームページに不正アクセスがあり、同日午後11時ごろから国税庁、e-Tax、公売など6サイトの公開を停止した。6サイトは12日夜に再開したが、電子入札システムは停止を続けている。漏えいした情報の悪用は確認されていない。2026年10月のe-Taxの事案とは別。",
+      "sources": [
+        {
+          "title": "国税庁 不審な通信に伴う国税庁等ホームページの停止と再開のお知らせ",
+          "url": "https://www.nta.go.jp/files/000047321.pdf"
+        },
+        {
+          "title": "日本経済新聞 国税庁システムに不正アクセス、入札者の情報漏洩",
+          "url": "https://www.nikkei.com/article/DGXZQOUD11BGU0R11C26A2000000/"
+        },
+        {
+          "title": "FNNプライムオンライン 国税庁オークションサイトに不正アクセス 232人の個人情報漏えい",
+          "url": "https://www.fnn.jp/articles/-/1170235"
+        },
+        {
+          "title": "ITmedia NEWS 国税庁サイトが3日ぶり再開 「不審な通信」で一時停止、「電子入札システム」は停止続く",
+          "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003984/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "国税庁や税務署を装った不審なメールのリンクを開かない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 2,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-preferred-networks",
+      "organization": "株式会社Preferred Networks",
+      "services": [
+        "Preferred Computing Platform（PFCP）",
+        "プリロカ"
+      ],
+      "industry": "IT・通信",
+      "country": "JP",
+      "status": "investigating",
+      "issue": "https://github.com/n0bisuke/haveibeenmorasareta/issues/53",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-11",
+      "affected_count": null,
+      "count_note": "漏えいしたお客様情報の件数・項目は調査中",
+      "cause": "unauthorized_access",
+      "root_cause": "侵入経路となった開発者向けシステムのアカウントを第三者に不正取得され、システムに不正アクセスされた",
+      "attack_methods": [
+        "stolen_credentials"
+      ],
+      "summary": "同社が管理・運用する一部のシステムが第三者の不正アクセスを受け、お客様情報を含むソースコードおよびファイルの一部が漏えいした、または漏えいした可能性があると公表した。12月8日に開発者向けシステムのアカウントが不正取得され、9日に不正アクセスが始まり、10日23時頃から情報が取得された。11日朝に異常検知のアラートを認識し、システムを緊急停止した。商用サービスの運営環境への侵入が確認されたのは法人向けクラウド「Preferred Computing Platform」と「プリロカ」で、両サービスを停止している。漏えいしたお客様情報の詳細は調査中で、不正利用やカード決済への影響は確認されていない。",
+      "sources": [
+        {
+          "title": "Preferred Networks 公式発表 当社システムへの不正アクセスに関するお知らせ（第1報）",
+          "url": "https://www.preferred.jp/ja/news/pr20261211"
+        },
+        {
+          "title": "Preferred Networks 公式発表 当社システムへの不正アクセスに関するお知らせ（第2報）",
+          "url": "https://www.preferred.jp/ja/news/pr20261214"
+        },
+        {
+          "title": "ITmedia AI＋ PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/"
+        }
+      ],
+      "severity": null,
+      "disclosure_days": 3,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-sado-kisen",
+      "organization": "佐渡汽船株式会社",
+      "services": [
+        "インターネット予約（会員登録）"
+      ],
+      "industry": "交通・モビリティ",
+      "country": "JP",
+      "date_announced": "2026-12-11",
+      "affected_count": null,
+      "count_note": "件数は未公表",
+      "cause": "unauthorized_access",
+      "root_cause": "同社サーバーの一部が第三者の不正アクセスを受けた",
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "郵便番号"
+      ],
+      "summary": "同社のサーバーの一部が第三者の不正アクセスを受け、12月11日に会員登録している顧客の個人情報が外部に漏えいしたおそれがあることが判明したと公表した。対象はインターネット予約などで会員登録した顧客で、項目は氏名、メールアドレス、電話番号、郵便番号。不正アクセスを受けたサーバーを外部から遮断し、関連する認証情報の変更を進めている。個人情報保護委員会へ報告した。現時点で情報の悪用は確認されていない。",
+      "sources": [
+        {
+          "title": "佐渡汽船 公式発表 不正アクセスによる個人情報漏えいの可能性と当社の対応について",
+          "url": "https://www.sadokisen.co.jp/news/20261211-2/"
+        },
+        {
+          "title": "47NEWS 佐渡汽船、不正アクセスによる顧客情報漏えいの可能性 氏名",
+          "url": "https://www.47news.jp/15378601.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "佐渡汽船を名乗る不審なメール・SMS・電話のリンクを開かず、個人情報を伝えない"
+        }
+      ],
+      "severity": "medium",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-sendai-bank-documents",
+      "organization": "株式会社仙台銀行",
+      "group": "じもとホールディングス",
+      "industry": "金融・保険",
+      "country": "JP",
+      "org_type": "regional_bank",
+      "prefecture": "宮城県",
+      "date_announced": "2026-12-11",
+      "affected_count": 6520,
+      "count_note": "件数を特定できた6,520件（うち佐沼支店の振込依頼書6,216件）。2013年5月以前の取引で件数を特定できない書類は含まない",
+      "cause": "lost_device",
+      "root_cause": "保存期限内の書類の保管箱が廃棄対象に混入して誤廃棄された可能性が高い。統廃合店舗では廃棄記録を残さず廃棄した可能性",
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "生年月日",
+        "性別",
+        "口座番号",
+        "資産・取引情報"
+      ],
+      "summary": "仙台銀行は、振込依頼書、住所変更届、融資完済書類のほか、行内で作成した融資稟議書など、顧客情報が記載された1998年11月から2021年3月までの書類6,520件を紛失したと公表した。佐沼支店、国分町支店、名取支店、三本木支店、中田町支店の5店舗に関係し、記載情報は氏名（社名）、住所、電話番号、生年月日、性別、口座番号、印影、借入内容など。佐沼支店の振込依頼書は保存期限内の書類を誤廃棄した可能性が高く、統廃合店舗では期限経過書類を廃棄記録を残さず廃棄した可能性が高いとした。不正利用は確認されておらず、外部流出の可能性は極めて低いとしている。",
+      "sources": [
+        {
+          "title": "仙台銀行 お客さま情報が記載された書類の紛失について",
+          "url": "https://www.sendaibank.co.jp/cms/view.php?no=20261211063001"
+        },
+        {
+          "title": "セキュリティ対策Lab 仙台銀行、6,520件以上の顧客情報を含む書類を紛失",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/sendai-bank-customer-document-loss-6520-2026/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "仙台銀行や警察、弁護士などを名乗って口座番号や暗証番号を尋ねる電話・メール・SMSに応じない"
+        }
+      ],
+      "severity": "critical",
+      "disclosure_days": null,
+      "reliability": "mid"
     },
     {
       "id": "2026-12-sendai-city-nursing-training-manaable",
@@ -545,6 +1692,140 @@
         {
           "title": "仙台市 発表 看護職員向け研修事業における個人情報漏えいの可能性について",
           "url": "https://www.city.sendai.jp/kenkosesaku-zoshin/kisyahappyo/20261211.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "看護協会やmanaable株式会社を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 16,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-showa-womens-u",
+      "organization": "学校法人昭和女子大学",
+      "industry": "人材・教育",
+      "country": "JP",
+      "org_type": "university",
+      "prefecture": "東京都",
+      "status": "investigating",
+      "issue": "https://github.com/n0bisuke/haveibeenmorasareta/issues/53",
+      "date_occurred": "2026-12-09",
+      "date_announced": "2026-12-11",
+      "affected_count": null,
+      "count_note": "外部流出の有無・範囲は調査中",
+      "cause": "ransomware",
+      "root_cause": "学園の情報システム基盤がランサムウェアとみられる被害を受けた（侵入経路は未公表）",
+      "summary": "2026年12月9日に学園の情報システムに障害が発生し、調査で情報システム基盤がランサムウェアによるものとみられる被害を受けていることが判明したと公表した。被害を受けたサーバーから個人情報等が外部に漏えいした可能性がある。影響範囲はDNSサーバー、学内情報システム基盤と、その上で動く認証システム、ファイルシステム、業務システム、教育用ICTサービス等。文部科学省と警察に報告・相談し、外部流出の有無を調査している。公式ホームページ、学内ポータル、メールシステムは復旧した。",
+      "sources": [
+        {
+          "title": "学校法人昭和女子大学 公式発表 本学園の情報システム障害について（第1報）",
+          "url": "https://office.swu.ac.jp/news/nid00012097.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "昭和女子大学や教職員を装った不審なメールや電話に注意する"
+        }
+      ],
+      "severity": null,
+      "disclosure_days": 2,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-techgala-eventos",
+      "organization": "Central Japan Startup Ecosystem Consortium グローバルイベント実行委員会",
+      "services": [
+        "TechGALA Japan 2026: BEYOND"
+      ],
+      "industry": "団体・その他",
+      "country": "JP",
+      "org_type": "public_org",
+      "prefecture": "愛知県",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-11",
+      "affected_count": 3823,
+      "count_note": "最大3,823件。2026年6月12日〜12月9日の新規登録者と、8月18日〜12月9日のチケット申込者",
+      "cause": "third_party",
+      "root_cause": "運営委託先が使うチケット管理システム「eventos」の管理画面が不正ログインされ、登録者情報を取得された",
+      "vendor": {
+        "name": "bravesoft株式会社"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "住所",
+        "生年月日",
+        "従業員情報",
+        "会員ID",
+        "購入履歴"
+      ],
+      "summary": "中部経済連合会、名古屋大学、愛知県、名古屋市、浜松市で構成する実行委員会は、スタートアップイベント「TechGALA Japan 2026: BEYOND」の運営委託先インフォバーンが利用するチケット管理システム「eventos」（bravesoft提供）が不正アクセスを受け、最大3,823件の個人情報が漏えいした可能性があると公表した。新規登録時の氏名・メールアドレス・企業・団体名と、チケット申込時の電話番号、住所、生年月日、勤務先、部署・役職、出身国・地域、会員ID、チケットの購入・決済履歴、アンケート回答などが対象。クレジットカード番号とパスワードは含まれない。12月10日にbravesoftから連絡があった。不正利用は確認されていない。",
+      "sources": [
+        {
+          "title": "名古屋市 不正アクセスにより個人情報が漏えいした可能性のある事案について",
+          "url": "https://www.city.nagoya.jp/houdou/3003942/3003951/3006638.html"
+        },
+        {
+          "title": "TechGALA 【お詫び】チケット登録サイト「eventos」への不正アクセスによる個人情報漏えいの可能性について",
+          "url": "https://techgala.jp/news01/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "TechGALAや実行委員会、名古屋市をかたる不審なメール・電話・SMSのリンクを開かず、個人情報を伝えない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 3,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-yamagata-nursing-association-manaable",
+      "organization": "公益社団法人山形県看護協会",
+      "services": [
+        "研修管理システム「manaable」"
+      ],
+      "industry": [
+        "医療",
+        "行政"
+      ],
+      "country": "JP",
+      "org_type": "public_org",
+      "prefecture": "山形県",
+      "date_occurred": "2026-11-25",
+      "date_announced": "2026-12-11",
+      "affected_count": 3633,
+      "count_note": "山形県が協会に委託した看護職員向け研修の登録者の延べ人数。協会の研修全体の対象者数は未確認",
+      "cause": "third_party",
+      "root_cause": "研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた",
+      "vendor": {
+        "name": "manaable株式会社"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "生年月日",
+        "性別",
+        "住所"
+      ],
+      "summary": "県が看護職員向け研修を委託している協会が研修受講者の管理に利用するmanaable株式会社の研修管理システムが不正アクセスを受け、登録者延べ3,633人分の氏名（ふりがな）、生年月日、性別、住所、メールアドレス、電話番号が漏えいした可能性があると山形県が12月11日に公表した。現時点で個人情報漏えい等の被害は確認されていない。県は協会に迅速な対応と報告を指導し、協会を通じてmanaable社に事案の詳細を確認している。",
+      "sources": [
+        {
+          "title": "山形県 看護職員向け研修事業における個人情報漏えいの可能性について",
+          "url": "https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangosyokukensyusystem-fuseiaccess.html"
+        },
+        {
+          "title": "山形県 報道発表資料 看護職員向け研修事業における個人情報漏えいのおそれについて",
+          "url": "https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangokensyusystem-fuseiaccess.html"
+        },
+        {
+          "title": "TUYテレビユー山形 県委託看護職員研修の管理システムに不正アクセス 個人情報延べ3633人分が漏えいした可能性（山形）",
+          "url": "https://newsdig.tbs.co.jp/articles/tuy/3152407"
         }
       ],
       "checklist": [
@@ -655,6 +1936,52 @@
       "reliability": "high"
     },
     {
+      "id": "2026-12-aoba-bbt",
+      "organization": "株式会社Aoba-BBT",
+      "services": [
+        "AirCampus",
+        "AirSearch",
+        "BBTオンライン英会話"
+      ],
+      "industry": "人材・教育",
+      "country": "JP",
+      "date_occurred": "2026-12-09",
+      "date_announced": "2026-12-10",
+      "affected_count": null,
+      "count_note": "流出の対象範囲・人数はアクセスログの全件調査中で未確定",
+      "cause": "unauthorized_access",
+      "root_cause": "サービス提供に使うクラウド上のサーバー環境に第三者が不正アクセスし、社内システムの認証情報等を持ち出した",
+      "data_types": [
+        "アカウント名",
+        "氏名",
+        "メールアドレス",
+        "従業員情報",
+        "パスワード（保管形式不明）"
+      ],
+      "summary": "サービス提供に使うクラウド上のサーバー環境が12月9日深夜から10日朝にかけて第三者の不正アクセスを受け、学習システム「AirCampus」関連のデータベース（以前のシステムのデータを含む）から一部顧客の個人情報が流出したと公表した。項目はログインID、氏名、メールアドレスで、一部の顧客は会社名と以前のシステムのパスワードも含む。従業員の氏名、所属部署、メールアドレスと、社内システムの管理用認証情報も持ち出された。対象範囲と人数は調査中。ランサムウェア感染は確認されていない。グループ会社が運営する子供向けオンライン英会話「ハッチリンクジュニア」にも同じ攻撃元からの不正アクセスがあった。",
+      "sources": [
+        {
+          "title": "Aoba-BBT 公式発表 当社システムへの不正アクセスに関するお知らせとお詫び（第一報）",
+          "url": "https://aoba-bbt.com/news/topics/6368/"
+        },
+        {
+          "title": "Aoba-BBT 公式発表 当社システムへの不正アクセスに関するお知らせとお詫び（第三報）",
+          "url": "https://aoba-bbt.com/news/topics/6378/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "Aoba-BBTのサービスと同じパスワードを他のサービスで使っている場合は変更する"
+        },
+        {
+          "text": "Aoba-BBTを名乗る心当たりのないメールの添付ファイルやリンクを開かない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 1,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-cainz-reform",
       "organization": "株式会社カインズ",
       "services": [
@@ -728,6 +2055,44 @@
       ],
       "severity": "critical",
       "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-fit-easy",
+      "organization": "フィットイージー株式会社",
+      "services": [
+        "FIT-EASY"
+      ],
+      "industry": "美容・健康",
+      "country": "JP",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-10",
+      "affected_count": 43183,
+      "count_note": "漏えいのおそれがある会員数",
+      "cause": "unauthorized_access",
+      "root_cause": "会員管理に使う顧客管理システムのアクセス制限を回避されて不正アクセスを受けた",
+      "data_types": [
+        "氏名",
+        "生年月日",
+        "性別",
+        "住所",
+        "電話番号",
+        "メールアドレス"
+      ],
+      "summary": "フィットネスクラブ「FIT-EASY」を運営する同社は、会員管理に利用している顧客管理システムが第三者の不正アクセスを受け、会員43,183件の氏名、生年月日、性別、住所、電話番号、メールアドレスが外部に漏えいしたおそれがあると公表した。12月8日18時ごろに不正アクセスを検知し、同日22時ごろにアクセス制限の設定を修正して遮断した。原因はシステムのアクセス制限が回避されたこと。クレジットカード番号や銀行口座番号などの決済情報、顔写真データ、本人確認書類、ログイン用パスワードは含まれない。二次被害の報告は受けていない。",
+      "sources": [
+        {
+          "title": "フィットイージー 不正アクセスによる個人情報漏えいのおそれに関するお知らせ（適時開示）",
+          "url": "https://ssl4.eir-parts.net/doc/212A/tdnet/2928175/00.pdf"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "FIT-EASYを装った不審なメール、SMS、電話に注意する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 2,
       "reliability": "high"
     },
     {
@@ -1052,6 +2417,52 @@
       "reliability": "high"
     },
     {
+      "id": "2026-12-nagoya-city-nursing-training-manaable",
+      "organization": "名古屋市",
+      "services": [
+        "研修管理システム「manaable」"
+      ],
+      "industry": [
+        "行政",
+        "医療"
+      ],
+      "country": "JP",
+      "org_type": "local_gov",
+      "prefecture": "愛知県",
+      "date_occurred": "2026-11-25",
+      "date_announced": "2026-12-10",
+      "affected_count": 2464,
+      "count_note": "市が愛知県看護協会に委託した5研修の受講申込者に係る情報2,464件",
+      "cause": "third_party",
+      "root_cause": "委託先の愛知県看護協会が使うmanaable社の研修管理システムが、一部機能の脆弱性を悪用され不正アクセスを受けた",
+      "vendor": {
+        "name": "manaable株式会社"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "生年月日",
+        "性別",
+        "住所"
+      ],
+      "summary": "市が公益社団法人愛知県看護協会に委託している看護職員認知症対応力向上研修や医療的ケア児保育支援事業に係る研修など5研修で、協会が申込・受講管理に使う研修管理システム「manaable（マナブル）」（manaable株式会社）が一部機能の脆弱性を悪用した不正アクセスを受け、受講申込者の氏名、ふりがな、メールアドレス、電話番号、生年月日、性別、住所の情報2,464件が漏えいした可能性があると公表した。パスワード、支払い情報は含まれない。脆弱性は対策済みという。",
+      "sources": [
+        {
+          "title": "名古屋市 報道発表 不正アクセスにより個人情報が漏えいした可能性のある事案について",
+          "url": "https://www.city.nagoya.jp/houdou/3003942/3003951/3006597.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "看護協会やmanaable株式会社、市を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 15,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-okinawa-pref-nursing-training-manaable",
       "organization": "沖縄県",
       "services": [
@@ -1079,15 +2490,11 @@
         "電話番号",
         "メールアドレス"
       ],
-      "summary": "県の委託先事業者が使う研修管理システム「manaable（マナブル）」が11月25〜27日に不正アクセスを受け、保健医療介護部と生活福祉部が実施した研修など7事業の受講者の氏名、住所、電話番号、メールアドレスなど約2,400件が漏えいした可能性があると公表した。12月10日時点で二次被害は確認されていない。報道によると、10月以降、委託先からの個人情報漏えいのおそれの報告が県庁内の8部署で確認されている。",
+      "summary": "県の委託先事業者が使う研修管理システム「manaable（マナブル）」が11月25〜27日に不正アクセスを受け、保健医療介護部と生活福祉部が実施した研修など7事業の受講者の氏名、住所、電話番号、メールアドレスなど約2,400件が漏えいした可能性があると公表した。12月10日時点で二次被害は確認されていない。報道によると委託先は県看護協会で、喀痰吸引等指導者講習も含まれる。",
       "sources": [
         {
-          "title": "琉球新報 県事業、情報漏えいか 看護研修受講者ら2400件",
+          "title": "琉球新報 看護研修の受講者らの個人情報流出か　沖縄県事業2400件",
           "url": "https://ryukyushimpo.jp/national/entry-5634704.html"
-        },
-        {
-          "title": "RBC琉球放送（Yahoo!ニュース） 県庁内からの個人情報漏えいおそれ、10月以降県庁8部署で確認",
-          "url": "https://news.yahoo.co.jp/articles/3558cb08259bbda575380a52d980f976a2097940"
         }
       ],
       "checklist": [
@@ -1115,7 +2522,7 @@
       "date_occurred": "2026-11-25",
       "date_announced": "2026-12-10",
       "affected_count": 14000,
-      "count_note": "約1万4千件（報道、概数）",
+      "count_note": "約1万4千件（受講者ID数、概数）",
       "cause": "third_party",
       "root_cause": "研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた",
       "vendor": {
@@ -1125,10 +2532,16 @@
         "氏名",
         "メールアドレス",
         "生年月日",
-        "住所"
+        "住所",
+        "電話番号",
+        "性別"
       ],
       "summary": "協会が利用する研修管理システム「manaable（マナブル）」が不正アクセスを受け、受講者の氏名やメールアドレス、生年月日、住所など個人情報約1万4千件が漏えいした恐れがあると滋賀県が12月10日に発表した。現時点で不正利用は確認されていないという。manaableは各地の看護協会などが研修の申込・受講管理に使うシステムで、運営会社は11月25〜27日に不正アクセスを受けたと12月2日に公表している。",
       "sources": [
+        {
+          "title": "滋賀県 看護職員等向け研修事業における受講者等個人情報の漏えいのおそれについて（研修管理システムへの不正アクセス）",
+          "url": "https://www.pref.shiga.lg.jp/ef00/press-release/35717.html"
+        },
         {
           "title": "京都新聞（dメニューニュース） 看護職員の研修システムに不正アクセス 個人情報1万4千件が漏えいか",
           "url": "https://topics.smt.docomo.ne.jp/amp/article/kyoto_np/region/kyoto_np-20261210172925"
@@ -1345,6 +2758,10 @@
         {
           "title": "日本経済新聞 全国銀行協会、12万人の個人情報漏洩恐れ 借り入れ情報8000人分も",
           "url": "https://www.nikkei.com/article/DGXZQOUB10BRQ0Q6A211C2000000/"
+        },
+        {
+          "title": "日本経済新聞 全銀協、12万人の情報漏洩疑いを謝罪 悪用「現時点で確認されず」",
+          "url": "https://www.nikkei.com/article/DGXZQOUB10COR0Q6A211C2000000/"
         }
       ],
       "checklist": [
@@ -1354,6 +2771,53 @@
       ],
       "severity": "critical",
       "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-aobagasou-gazaihanbai",
+      "organization": "株式会社ユニグラフィック",
+      "services": [
+        "画材販売jp",
+        "青葉画荘"
+      ],
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_occurred": "2026-12-08",
+      "date_announced": "2026-12-09",
+      "affected_count": 110000,
+      "count_note": "最大約11万件（会員・注文者・届け先）。12月14日の第2報",
+      "cause": "unauthorized_access",
+      "root_cause": "ECサイトのサーバーが外部から不正アクセスを受け、不正なファイルを置かれた（侵入経路は未公表）",
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "メールアドレス",
+        "生年月日",
+        "購入履歴",
+        "パスワード（ハッシュ化・暗号化済み）"
+      ],
+      "summary": "青葉画荘が運営するECサイト「画材販売jp」のサーバーが外部から不正アクセスを受け、顧客情報が流出した可能性があると12月9日に公表した。12月8日23時55分頃に委託先のサーバー業者が不審なファイルを発見した。12月14日の第2報で、会員・注文者・届け先の最大約11万件が対象で、氏名、住所、電話番号、メールアドレス、生年月日、注文内容・金額、届け先情報、一部の顧客は暗号化されたパスワードと旧サイトで登録した秘密の質問と答えが含まれるとした。カード番号とセキュリティコードは含まれない。サイトは停止中で、12月21日の再開時に全会員のパスワードを無効化する。",
+      "sources": [
+        {
+          "title": "青葉画荘 公式発表 【画材販売jp】不正アクセスに関するお詫びとご報告（第二報）",
+          "url": "https://www.aobagasou.com/post/%E3%80%90%E7%94%BB%E6%9D%90%E8%B2%A9%E5%A3%B2jp%E3%80%91%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A%EF%BC%88%E7%AC%AC%E4%BA%8C%E5%A0%B1%EF%BC%89"
+        },
+        {
+          "title": "セキュリティ対策Lab 青葉画荘の通販サイト「画材販売jp」に不正アクセス、最大約11万件の個人情報漏洩の恐れ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/aobagasou-gazaihanbai-data-breach-110000-second-report/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "画材販売jpと同じパスワードや秘密の質問と答えを他のサービスで使っている場合は、先にそちらを変更する"
+        },
+        {
+          "text": "サイト再開後、初回ログイン時に新しいパスワードを設定する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 1,
       "reliability": "high"
     },
     {
@@ -1495,6 +2959,50 @@
       ],
       "severity": "high",
       "disclosure_days": 6,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-nissen-online",
+      "organization": "株式会社ニッセン",
+      "services": [
+        "ニッセンオンライン",
+        "ニッセンアプリ"
+      ],
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_occurred": "2026-11-26",
+      "date_announced": "2026-12-09",
+      "affected_count": null,
+      "count_note": "対象件数は調査中",
+      "cause": "unauthorized_access",
+      "root_cause": "通販サイト内の一部機能を悪用され、第三者に顧客情報を取得された",
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "生年月日",
+        "メールアドレス",
+        "クレジットカード情報（番号の一部・有効期限等）",
+        "会員ID"
+      ],
+      "summary": "通販サイト「ニッセンオンライン」が第三者の不正アクセスを受け、一部顧客の個人情報が外部に漏えいしたと公表した。サイト内の一部機能を悪用されたことが原因。対象は2026年11月26日から12月8日にログイン状態でサイトを閲覧した一部顧客で、項目は氏名、住所、電話番号、生年月日、メールアドレス、クレジットカード番号の一部と有効期限・名義、内部管理用の訪問者ID、アプリの一部認証トークンなど。12月7〜8日には商品Q＆Aの自動通知メールやアプリのプッシュ通知を受信した一部顧客に不審な通知が配信された。対象件数は調査中で、特定でき次第メールで連絡する。",
+      "sources": [
+        {
+          "title": "ニッセン 公式発表 弊社サイトへの不正アクセスによる情報漏えいおよび不審なメール・通知配信に関するお詫びとお知らせ（第一報）",
+          "url": "https://www.nissen.co.jp/oshirase/261208/"
+        },
+        {
+          "title": "Security NEXT ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出",
+          "url": "https://www.security-next.com/194015"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "ニッセンを装った不審なメールやプッシュ通知のリンクを開かず、カード会社の利用明細を確認する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 13,
       "reliability": "high"
     },
     {
@@ -1710,6 +3218,47 @@
       "reliability": "high"
     },
     {
+      "id": "2026-12-llbean-bazaarvoice",
+      "organization": "L.L.Bean, Inc.（日本支社）",
+      "services": [
+        "L.L.Bean公式オンラインストア"
+      ],
+      "industry": "小売・EC",
+      "country": "JP",
+      "date_occurred": "2026-10-15",
+      "date_announced": "2026-12-08",
+      "affected_count": 126224,
+      "count_note": "2018年3〜7月に商品レビューを投稿した、または投稿依頼メールを受信した顧客の一部",
+      "cause": "third_party",
+      "root_cause": "商品レビューサービスを提供するBazaarvoiceのAWS環境が、第三者の連携用アクセスを悪用した不正アクセスを受けた",
+      "vendor": {
+        "name": "Bazaarvoice, Inc."
+      },
+      "data_types": [
+        "メールアドレス",
+        "利用履歴"
+      ],
+      "summary": "公式オンラインストアで利用している外部の商品レビューサービス「Bazaarvoice」で第三者の不正アクセスが発生し、顧客情報126,224件が外部に漏洩したと公表した。対象は2018年3月から7月に商品レビューを投稿した、または投稿依頼メールを受信した顧客の一部で、項目はメールアドレスとレビュー投稿のWeb商品コード。氏名、住所、電話番号、パスワード、クレジットカード情報、ニックネーム、レビュー内容は含まれない。報道によると、Bazaarvoiceは10月15〜22日にデータを持ち出され、11月24日に把握した。同社は12月12日に攻撃者がデータを公開したと報告している。",
+      "sources": [
+        {
+          "title": "L.L.Bean 公式発表 商品レビューサービス「Bazaarvoice」への不正アクセスに伴うお客様情報漏洩に関するお知らせとお詫び",
+          "url": "https://www.llbean.co.jp/news/info-20261207.html"
+        },
+        {
+          "title": "セキュリティ対策Lab L.L.Beanで12万6,224件の個人情報漏洩、委託先Bazaarvoiceにサイバー攻撃",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/llbean-bazaarvoice-data-breach-126224-2026/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "L.L.BeanやBazaarvoiceを名乗る不審なメールのURLや添付ファイルを開かない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 54,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-miyagi-nursing-association-manaable",
       "organization": "公益社団法人宮城県看護協会",
       "services": [
@@ -1848,6 +3397,56 @@
       "reliability": "mid"
     },
     {
+      "id": "2026-12-niigata-pref-heartmatch",
+      "organization": "新潟県",
+      "services": [
+        "ハートマッチにいがた"
+      ],
+      "industry": "行政",
+      "country": "JP",
+      "org_type": "local_gov",
+      "prefecture": "新潟県",
+      "date_occurred": "2026-12-07",
+      "date_announced": "2026-12-08",
+      "affected_count": 6529,
+      "count_note": "退会者を含む会員データ。うち1人はプロフィール写真の画像も漏えいのおそれ（12月15日の第2報）",
+      "cause": "third_party",
+      "root_cause": "システム保守管理事業者のシステムサーバーが不正アクセスを受けた（原因は調査中）",
+      "vendor": {
+        "name": "株式会社愛媛電算"
+      },
+      "data_types": [
+        "氏名",
+        "生年月日",
+        "性別",
+        "住所",
+        "メールアドレス",
+        "電話番号",
+        "会員ID",
+        "入会・退会年月日",
+        "保存データ（写真・文書等）"
+      ],
+      "summary": "県が運営する婚活マッチングシステム「ハートマッチにいがた」で、システム保守管理事業者の愛媛電算のサーバーが12月7日に不正アクセスを受け、退会者を含む会員データ6,529件が漏えいしたと公表した。氏名、生年月日、性別、住所、メールアドレス、電話番号、身長、最終学歴、職業、家族構成、婚歴、勤務先、年収などの登録情報が対象。12月15日の第2報で、管理者が管理する入会申込受付番号、ID、入会・退会日などの項目も追加し、会員1人のプロフィール写真が閲覧され漏えいしたおそれがあると訂正した。身分証明書の画像やログインパスワードの漏えいは確認されていない。",
+      "sources": [
+        {
+          "title": "新潟県 公式発表 県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第1報）",
+          "url": "https://www.pref.niigata.lg.jp/sec/kodomokatei/0873307.html"
+        },
+        {
+          "title": "新潟県 公式発表 県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第2報）",
+          "url": "https://www.pref.niigata.lg.jp/sec/kodomokatei/0812151.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "不審なメールや電話に注意し、心当たりのない連絡には応じない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 1,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-nikkansports-ransomware",
       "organization": "株式会社日刊スポーツ新聞社",
       "services": [
@@ -1877,6 +3476,10 @@
         {
           "title": "朝日新聞 日刊スポーツのシステム障害、30社に影響 ランサムウェア被害か",
           "url": "https://www.asahi.com/articles/ASVD94K0KVD9UTIL02RM.html"
+        },
+        {
+          "title": "日刊スポーツ 日刊スポーツに不正アクセス疑い 新聞制作システムに障害、調査継続（12月12日）",
+          "url": "https://www.nikkansports.com/info/news/202612080001718.html"
         }
       ],
       "severity": null,
@@ -1899,7 +3502,7 @@
       "date_occurred": "2026-11-25",
       "date_announced": "2026-12-08",
       "affected_count": 8000,
-      "count_note": "約8,000件（概数）",
+      "count_note": "約8,000件（概数）。メールアドレスを含む約5,000件と、含まない約3,000件",
       "cause": "third_party",
       "root_cause": "研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた",
       "vendor": {
@@ -2160,7 +3763,7 @@
         "電話番号",
         "契約情報"
       ],
-      "summary": "株式会社ODKソリューションズから提供を受けるIFA向けシステム「PWM IFA-Tools」と口座管理ツール「AccountView」（ODKの「KIZUNA-X」）が第三者の不正アクセスを受け、顧客情報が外部から閲覧可能な状態だったと公表した。12月2日にODKがサーバー高負荷を受けて調査し不正アクセスを検知した。最大約4万2,000口座の口座番号・氏名・買付余力・保有残高、約1万2,000口座のメールアドレス・ユーザID、303口座の生年月日・住所・電話番号・勤務先・出金先口座・年収や資産・取引明細などが閲覧された可能性がある。パスワードとマイナンバーは含まれないとしている。",
+      "summary": "株式会社ODKソリューションズから提供を受けるIFA向けシステム「PWM IFA-Tools」と口座管理ツール「AccountView」（ODKの「KIZUNA-X」）が第三者の不正アクセスを受け、顧客情報が外部から閲覧可能な状態だったと公表した。12月2日にODKがサーバー高負荷を受けて調査し不正アクセスを検知した。最大約4万2,000口座の口座番号・氏名・買付余力・保有残高、約1万2,000口座のメールアドレス・ユーザID、303口座の生年月日・住所・電話番号・勤務先・出金先口座・年収や資産・取引明細などが閲覧された可能性がある。パスワードとマイナンバーは含まれないとしている。ODKソリューションズは12月14日の第2報で、第三者による閲覧を確認したと公表し、影響を受けた口座の総数を45,602口座（稼働42,187、閉鎖3,415）と確定した。原因は社員向けの一部機能と代理ログイン機能で認証状態・利用権限の確認が不十分だったこととしている。",
       "sources": [
         {
           "title": "PWM日本証券 公式発表 お客様情報の漏えいの可能性に関するお詫びとお知らせ",
@@ -2169,6 +3772,10 @@
         {
           "title": "ODKソリューションズ 適時開示 当社が提供するシステムへの不正アクセス及びお客様情報の漏えいの可能性に関するお知らせ",
           "url": "https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20261207/g9q3bu/140120261207592730.pdf"
+        },
+        {
+          "title": "ODKソリューションズ 適時開示（開示事項の経過）当社が提供するシステムへの不正アクセス及びお客様情報の漏えいに関するお知らせ（第２報）",
+          "url": "https://tdnet-pdf.kabutan.jp/20261214/140120261214596095.pdf"
         }
       ],
       "checklist": [
@@ -2404,6 +4011,55 @@
       "severity": "high",
       "disclosure_days": 2,
       "reliability": "high"
+    },
+    {
+      "id": "2026-12-jpna-manaable",
+      "organization": "一般社団法人日本精神科看護協会",
+      "services": [
+        "研修管理システム「manaable」"
+      ],
+      "industry": [
+        "医療"
+      ],
+      "country": "JP",
+      "org_type": "public_org",
+      "prefecture": "東京都",
+      "date_occurred": "2026-11-25",
+      "date_announced": "2026-12-05",
+      "affected_count": 100,
+      "count_note": "神奈川県が協会に委託した研修の申込者約100人分（神奈川県の発表）。協会全体の対象者数は未公表",
+      "cause": "third_party",
+      "root_cause": "研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた",
+      "vendor": {
+        "name": "manaable株式会社"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "生年月日",
+        "性別",
+        "住所"
+      ],
+      "summary": "協会が研修の申込・受講管理に利用するmanaable株式会社の研修プラットフォーム「manaable」が第三者の不正アクセスを受け、会員・受講者の氏名（ふりがな）、メールアドレス、電話番号、生年月日、性別、住所の一部が漏えいした可能性があると12月5日に公表した。協会の会員システムからmanaableへ会員情報を連携しているため、自身で登録していない会員も対象となる可能性がある。パスワード、支払い情報、会員番号は含まれない。神奈川県は、県が協会に委託した研修の申込者約100人分が対象になったと12月7日に発表した。",
+      "sources": [
+        {
+          "title": "一般社団法人日本精神科看護協会 当協会の委託先（manaable株式会社）における個人情報漏えいの可能性について",
+          "url": "https://jpna.jp/cms/wp-content/uploads/2026/12/JPNA_20261205_ver2.pdf"
+        },
+        {
+          "title": "日本精神科看護協会 研修申込サイト（manaable） 重要：manaableにおける個人情報漏えいの可能性について",
+          "url": "https://jpna.manaable.com/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "看護協会やmanaable株式会社を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 10,
+      "reliability": "mid"
     },
     {
       "id": "2026-12-jta-membership",
@@ -2704,10 +4360,18 @@
       "vendor": {
         "name": "manaable株式会社"
       },
-      "summary": "県が看護職員向けの研修を委託している協会が利用する外部サービスの研修管理システム「manaable」（manaable株式会社）が不正アクセスを受け、個人情報等が漏えいした可能性があると岐阜県が12月4日に公表した。協会も運営会社から不正アクセスの連絡を受けたとホームページで知らせている。対象人数は公表されていない。",
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "生年月日",
+        "性別",
+        "住所"
+      ],
+      "summary": "県が看護職員向けの研修を委託している協会が利用する外部サービスの研修管理システム「manaable」（manaable株式会社）が不正アクセスを受け、個人情報等が漏えいした可能性があると岐阜県が12月4日に公表した。協会も運営会社から不正アクセスの連絡を受けたとホームページで知らせている。対象は氏名（ふりがな）、メールアドレス、電話番号、生年月日、性別、住所で、対象人数は公表されていない。",
       "sources": [
         {
-          "title": "岐阜県 発表資料（令和8年12月4日） 看護職員向け研修の委託先における個人情報漏えいの可能性",
+          "title": "岐阜県 発表資料（令和8年12月4日） manaable株式会社で発生した不正アクセスに伴う個人情報等の漏えいの可能性について",
           "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/525747.pdf"
         },
         {
@@ -2720,7 +4384,7 @@
           "text": "看護協会やmanaable株式会社を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない"
         }
       ],
-      "severity": null,
+      "severity": "high",
       "disclosure_days": 9,
       "reliability": "high"
     },
@@ -3543,6 +5207,60 @@
       "reliability": "mid"
     },
     {
+      "id": "2026-12-okayama-nursing-association-manaable",
+      "organization": "公益社団法人岡山県看護協会",
+      "services": [
+        "研修管理システム「manaable」"
+      ],
+      "industry": [
+        "医療",
+        "行政"
+      ],
+      "country": "JP",
+      "org_type": "public_org",
+      "prefecture": "岡山県",
+      "date_occurred": "2026-11-25",
+      "date_announced": "2026-12-03",
+      "affected_count": null,
+      "count_note": "対象人数は未公表（岡山県は12月5日時点で確認中としている）",
+      "cause": "third_party",
+      "root_cause": "研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた",
+      "vendor": {
+        "name": "manaable株式会社"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "生年月日",
+        "性別",
+        "住所"
+      ],
+      "summary": "協会が研修の申込・受講管理に利用するmanaable株式会社の研修プラットフォーム「manaable（マナブル）」が第三者の不正アクセスを受け、会員・受講者の氏名（ふりがな）、メールアドレス、電話番号、生年月日、性別、住所の一部が漏えいした可能性があると12月3日に公表した。協会がmanaableに登録した会員情報も対象となる可能性がある。パスワード、支払い情報、会員番号は含まれない。県も12月5日に、県委託研修の受講者への注意喚起を公表した。対象人数は確認中としている。",
+      "sources": [
+        {
+          "title": "公益社団法人岡山県看護協会 研修管理システム「manaable（マナブル）」への不正アクセスに関するお知らせ",
+          "url": "https://www.nurse.okayama.okayama.jp/smarts/index/435/"
+        },
+        {
+          "title": "岡山県 （注意喚起）看護職員向け研修管理システムに係る個人情報漏洩の可能性について",
+          "url": "https://www.pref.okayama.lg.jp/page/1069436.html"
+        },
+        {
+          "title": "山陽新聞（47NEWS） 県看護協会利用システムに不正アクセス 研修受講者の個人情報流出か",
+          "url": "https://www.47news.jp/15334612.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "看護協会やmanaable株式会社を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 8,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-shobido-goqsystem",
       "organization": "粧美堂株式会社",
       "services": [
@@ -3608,7 +5326,7 @@
       "vendor": {
         "name": "manaable株式会社"
       },
-      "summary": "協会が利用する研修管理システム「manaable（マナブル）」の運営会社manaable株式会社から、第三者による不正アクセスがあったとの連絡を受けたと12月3日に公表し、12月5日に第2報を掲載した。会員・研修受講者の個人情報が漏えいした可能性がある。manaable社は全国43団体の会員・受講者が影響を受けた可能性があるとしている。対象人数は公表されていない。",
+      "summary": "協会が利用する研修管理システム「manaable（マナブル）」の運営会社manaable株式会社から、第三者による不正アクセスがあったとの連絡を受けたと12月3日に公表し、12月8日の第3報で問い合わせ窓口を案内した。会員・研修受講者の個人情報が漏えいした可能性がある。manaable社は全国43団体の会員・受講者が影響を受けた可能性があるとしている。対象人数は公表されていない。",
       "sources": [
         {
           "title": "公益社団法人鳥取県看護協会 公式 重要なお知らせ",
@@ -4692,6 +6410,49 @@
       "severity": "high",
       "disclosure_days": 72,
       "reliability": "mid"
+    },
+    {
+      "id": "2026-12-mori-hospitality-ark-hills-club",
+      "organization": "株式会社森ビルホスピタリティ",
+      "services": [
+        "アークヒルズクラブ会員専用ページ"
+      ],
+      "industry": "生活サービス",
+      "country": "JP",
+      "date_occurred": "2026-11-27",
+      "date_announced": "2026-12-01",
+      "affected_count": 1200,
+      "count_note": "最大1,200名（11月27日時点で会員専用IDが発行されている会員）。漏洩の可能性",
+      "cause": "unauthorized_access",
+      "root_cause": "アークヒルズクラブのウェブサイトの会員専用ページが第三者の不正アクセスを受けた。詳細は調査中",
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "パスワード（保管形式不明）",
+        "会員ID"
+      ],
+      "summary": "アークヒルズクラブがウェブサイトで提供する会員専用ページが第三者の不正アクセスを受け、会員の氏名、メールアドレス、パスワード、会員番号が外部に漏洩した可能性があることが11月27日に判明したと公表した。対象は同日時点で会員専用IDが発行されている会員の最大1,200名分。不正アクセスを受けたシステムには他の情報は含まれず、別に会員情報を管理するシステムへの不正アクセスは確認されていない。安全性を確認できるまでウェブサイトを停止し、個人情報保護委員会に速報した。",
+      "sources": [
+        {
+          "title": "森ビルホスピタリティ 公式発表 アークヒルズクラブウェブサイト会員専用ページへの不正アクセスによる個人情報漏洩の可能性に関するお詫びとお知らせ",
+          "url": "https://www.mori-hospitality.com/ja/InfoAppendItems/file_preview/41/20261201"
+        },
+        {
+          "title": "ScanNetSecurity 森ビルホスピタリティ、アークヒルズクラブ会員専用ページへの不正アクセスで最大1200名の情報漏えい懸念",
+          "url": "https://s.netsecurity.ne.jp/article/2026/12/14/57030.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "アークヒルズクラブと同じパスワードを他のサービスで使っている場合は変更する"
+        },
+        {
+          "text": "送信元を確認し、不審なURLへのアクセスや添付ファイルの開封をしない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 4,
+      "reliability": "high"
     },
     {
       "id": "2026-12-niigata-college-of-nursing",
@@ -10019,6 +11780,50 @@
       "severity": "high",
       "disclosure_days": 3,
       "reliability": "high"
+    },
+    {
+      "id": "2026-11-yamadaya-goqsystem",
+      "organization": "株式会社やまだ屋",
+      "services": [
+        "やまだ屋オンラインショップ"
+      ],
+      "industry": "食品",
+      "country": "JP",
+      "date_occurred": "2026-11-10",
+      "date_announced": "2026-11-19",
+      "affected_count": 1300,
+      "count_note": "中国新聞の報道による約1300件。公式のお知らせに件数の記載はない",
+      "cause": "third_party",
+      "root_cause": "受注管理を委託するGoQSystemのシステムが、問い合わせフォームの脆弱性を悪用した不正アクセスを受けた",
+      "vendor": {
+        "name": "株式会社GoQSystem"
+      },
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "メールアドレス",
+        "購入履歴"
+      ],
+      "summary": "もみじまんじゅうなどを製造する広島県廿日市市のやまだ屋は、オンラインショップで利用する受注管理システム「GoQSystem」が11月10〜11日に第三者の不正アクセスを受け、注文データの一部が外部に持ち出されたと公表した。注文者とお届け先の氏名、住所、電話番号、メールアドレス、注文内容などが対象で、クレジットカード情報はGoQSystemに保存されておらず含まれない。報道によると件数は約1300件で、対象の客への連絡を終えたという。",
+      "sources": [
+        {
+          "title": "中国新聞 やまだ屋、個人情報が流出 外部システムに不正アクセス",
+          "url": "https://www.chugoku-np.co.jp/articles/-/939493"
+        },
+        {
+          "title": "MediaDogs やまだ屋のオンラインショップで顧客情報約1300件が流出 受注管理システム「GoQSystem」に不正アクセス",
+          "url": "https://mediadogs.jp/2026/12/14/yamadaya-goqsystem-data-breach/"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "やまだ屋や配送業者、GoQSystemを名乗る不審なメール・SMS・電話のリンクを開かず、カード番号やパスワードを伝えない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 9,
+      "reliability": "mid"
     },
     {
       "id": "2026-11-agileware",
@@ -43078,7 +44883,7 @@
         "パスワード（ハッシュ化・暗号化済み）",
         "連携サービスID"
       ],
-      "summary": "タイムズカーWebシステムへの外部からの不正アクセスを2026年9月25日に検知し、翌26日までに経路を遮断。会員・退会者・入会未完了者の約660万アカウントの情報が漏えいした。クレジットカード情報は漏えいしていない。9月29日の第3報で、本人確認書類の画像（運転免許証、公共料金の請求書などの現住所確認書類、学生証、家族確認書類）が漏えいしたアカウントは約160万件と確認し、対象の会員へのメールでの個別案内を始めた。10月16日の第4報では、本人確認書類の画像の保有ルールを見直し、現会員の画像は登録確認後すぐに削除し、退会者の画像は保有しないこととして、保有中の画像を2026年10月末までに削除するとした。会員ごとの漏えい情報の詳しい案内は10月23日に延期した。10月23日の第5報でフォレンジック調査の結果を公表し、Webシステムに存在した脆弱性が悪用されたと判断した。漏えいを確認したのはタイムズカーで6,628,007件、本人確認書類の画像は外部送信を確認した1,464,800件で、新たにタイムズクラブでも154,991件の漏えいを確認した。画像が送信された人に1人3,000円相当の見舞金を支払い、特別損失55億円を計上する。",
+      "summary": "タイムズカーWebシステムへの外部からの不正アクセスを2026年9月25日に検知し、翌26日までに経路を遮断。会員・退会者・入会未完了者の約660万アカウントの情報が漏えいした。クレジットカード情報は漏えいしていない。9月29日の第3報で、本人確認書類の画像（運転免許証、公共料金の請求書などの現住所確認書類、学生証、家族確認書類）が漏えいしたアカウントは約160万件と確認し、対象の会員へのメールでの個別案内を始めた。10月16日の第4報では、本人確認書類の画像の保有ルールを見直し、現会員の画像は登録確認後すぐに削除し、退会者の画像は保有しないこととして、保有中の画像を2026年10月末までに削除するとした。会員ごとの漏えい情報の詳しい案内は10月23日に延期した。10月23日の第5報でフォレンジック調査の結果を公表し、Webシステムに存在した脆弱性が悪用されたと判断した。漏えいを確認したのはタイムズカーで6,628,007件、本人確認書類の画像は外部送信を確認した1,464,800件で、新たにタイムズクラブでも154,991件の漏えいを確認した。画像が送信された人に1人3,000円相当の見舞金を支払い、特別損失55億円を計上する。12月15日、西川光一社長が2027年1月28日付で引責辞任すると発表し、脆弱性診断や監視体制の強化などの再発防止策も公表した。",
       "sources": [
         {
           "title": "パーク24 公式発表（第1報）",
@@ -43111,6 +44916,10 @@
         {
           "title": "ITmedia NEWS",
           "url": "https://www.itmedia.co.jp/news/article/2609/28/2000001808/"
+        },
+        {
+          "title": "時事通信 パーク２４、西川社長が引責辞任＝後任に実貴氏、２３年ぶり交代―会員情報漏えい",
+          "url": "https://sp.m.jiji.com/article/show/3933007?free=1"
         }
       ],
       "severity": "critical",
