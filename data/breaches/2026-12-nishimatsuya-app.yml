@@ -11,6 +11,7 @@ count_note: 最大約214万件（退会者を含む全会員の一部）
 cause: unauthorized_access
 root_cause: 外部ベンダーが構築した「西松屋アプリ」のアプリシステムが12月7〜8日に第三者の不正アクセスを受けた
 data_types:
+  - 生年月日
   - 会員ID
   - メールアドレス
   - アカウント名
