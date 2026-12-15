@@ -1,0 +1,25 @@
+organization: 北海道マラソン組織委員会
+services:
+  - 北海道マラソンアプリ
+industry: エンタメ・スポーツ
+country: JP
+org_type: public_org
+prefecture: 北海道
+date_occurred: 2026-12-09
+date_announced: 2026-12-14
+affected_count: null
+count_note: アプリの登録者は約4万人。流出件数は確認中
+cause: third_party
+root_cause: アプリに使うイベント運営サービス「eventos」の管理システムに不正ログインされ、会員情報を閲覧できる状態になった
+vendor:
+  name: bravesoft株式会社
+data_types:
+  - 氏名
+  - 性別
+  - メールアドレス
+summary: bravesoftが提供するイベント運営サービス「eventos」で運用する「北海道マラソンアプリ」に登録された個人情報が漏えいしたと公表した。eventosの管理システムに12月7日深夜以降、外部から不正アクセスがあり、不正にログインした第三者が会員情報を閲覧できる状態になっていた。bravesoftの調査で、北海道マラソンアプリからの漏えいは12月9日午前6時ごろに発生したと確認された。アプリの登録者は約4万人で、流出件数は確認中。氏名、居住地域、年代、性別、メールアドレス等が含まれ、クレジットカードやパスワードは含まれない。
+sources:
+  - title: 北海道マラソン 公式発表 「北海道マラソンアプリ」提供事業者への不正アクセスによる個人情報の漏えいについて
+    url: https://hokkaido-marathon.com/info/13943/
+  - title: 北海道放送（TBS NEWS DIG） 北海道マラソン公式アプリで個人情報漏えい 第三者が閲覧可能状態に
+    url: https://newsdig.tbs.co.jp/articles/-/3157727?display=1

@@ -1,0 +1,31 @@
+organization: トレンドマイクロ株式会社
+services:
+  - パートナーポータル
+industry: IT・通信
+country: JP
+date_announced: 2026-12-15
+affected_count: null
+count_note: 件数は公表されていない
+cause: vulnerability
+root_cause: .NET Frameworkの脆弱性「NemesIIS」（CVE-2026-142748）を悪用され、IISサーバー1台から情報が漏えい
+vuln_target: web_app
+attack_methods:
+  - known_vulnerability
+  - remote_code_execution
+data_types:
+  - 氏名
+  - メールアドレス
+  - アカウント名
+  - 取引先情報
+  - パスワード（保管形式不明）
+summary: Microsoft IISで動作する.NET Frameworkの脆弱性「NemesIIS」を悪用した攻撃を受け、パートナーポータルに関する一部顧客の情報が漏えいしたと公表した。脆弱性の公表直後から世界規模で攻撃が始まり、同社はグループ全体で影響を受ける可能性のある5万台超の資産を特定して防御策を講じたが、IISサーバー1台から情報が漏えいした。漏えいしたのは氏名、会社名、メールアドレス、ユーザー名、パートナーポータルのログイン用パスワード。パスワードはすべてリセット済みで、不正ログインは確認されておらず、製品・サービスや契約への影響はないとしている。対象者には個別に連絡している。
+sources:
+  - title: トレンドマイクロ 公式発表 【重要】お客さま情報の漏洩に関するお知らせ
+    url: https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html
+  - title: Security NEXT トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で
+    url: https://www.security-next.com/194244
+  - title: INTERNET Watch（dメニューニュース） トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表
+    url: https://topics.smt.docomo.ne.jp/article/internet_watch/business/internet_watch-2165089
+checklist:
+  - text: パートナーポータルと同じパスワードを他のサービスで使っている場合は変更する
+  - text: トレンドマイクロを装った不審なメールに注意する

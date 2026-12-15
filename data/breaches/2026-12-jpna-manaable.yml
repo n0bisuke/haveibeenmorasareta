@@ -1,0 +1,31 @@
+organization: 一般社団法人日本精神科看護協会
+services:
+  - 研修管理システム「manaable」
+industry:
+  - 医療
+country: JP
+org_type: public_org
+prefecture: 東京都
+date_occurred: 2026-11-25
+date_announced: 2026-12-05
+affected_count: 100
+count_note: 神奈川県が協会に委託した研修の申込者約100人分（神奈川県の発表）。協会全体の対象者数は未公表
+cause: third_party
+root_cause: 研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた
+vendor:
+  name: manaable株式会社
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 生年月日
+  - 性別
+  - 住所
+summary: 協会が研修の申込・受講管理に利用するmanaable株式会社の研修プラットフォーム「manaable」が第三者の不正アクセスを受け、会員・受講者の氏名（ふりがな）、メールアドレス、電話番号、生年月日、性別、住所の一部が漏えいした可能性があると12月5日に公表した。協会の会員システムからmanaableへ会員情報を連携しているため、自身で登録していない会員も対象となる可能性がある。パスワード、支払い情報、会員番号は含まれない。神奈川県は、県が協会に委託した研修の申込者約100人分が対象になったと12月7日に発表した。
+sources:
+  - title: 一般社団法人日本精神科看護協会 当協会の委託先（manaable株式会社）における個人情報漏えいの可能性について
+    url: https://jpna.jp/cms/wp-content/uploads/2026/12/JPNA_20261205_ver2.pdf
+  - title: 日本精神科看護協会 研修申込サイト（manaable） 重要：manaableにおける個人情報漏えいの可能性について
+    url: https://jpna.manaable.com/
+checklist:
+  - text: 看護協会やmanaable株式会社を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない

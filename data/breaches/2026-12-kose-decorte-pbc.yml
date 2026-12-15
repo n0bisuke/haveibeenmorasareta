@@ -1,0 +1,27 @@
+organization: 株式会社コーセー
+services:
+  - DECORTÉ Personal Beauty Concierge（コスメデコルテ パーソナルビューティ コンシェルジュ）
+industry: 美容・健康
+country: JP
+date_occurred: 2026-12-08
+date_announced: 2026-12-15
+affected_count: 5700
+count_note: 報道による約5,700件（メールアドレス・氏名・住所などの登録情報）。肌解析画像3,644件（約3,000人分）、肌解析結果3,662件も漏えい。調査中の項目あり
+cause: vulnerability
+root_cause: オンラインカウンセリングのシステムで、本来管理者のみが行える操作が外部から行われた（認証制御の不備）
+vuln_target: web_app
+attack_methods:
+  - broken_access_control
+data_types:
+  - メールアドレス
+  - 氏名
+  - 住所
+  - 保存データ（写真・文書等）
+summary: オンラインカウンセリングサービス「DECORTÉ Personal Beauty Concierge」のシステムが外部から不正アクセスを受け、利用者のメールアドレスなどの登録情報に加え、肌解析画像と肌解析結果が漏えいしたと公表した。12月9日に本来管理者のみが行える操作が外部から行われていたことを確認し、前夜8日の不正アクセスが判明した。報道によると顔写真などの肌解析画像3,644件、肌年齢などの解析結果3,662件、氏名や住所などの登録情報約5,700件。12月10〜11日には漏えいしたメールアドレスを使ってパスワード再設定の案内メールが送られた。パスワードとクレジットカード情報は漏えいしていない。サービスは停止中。
+sources:
+  - title: コーセー 公式発表 オンラインカウンセリングサービス「DECORTÉ Personal Beauty Concierge」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ
+    url: https://koseholdings.co.jp/ja/kose/urgent/10373/
+  - title: テレビ朝日（Yahoo!ニュース） コーセーに不正アクセス 顔写真3644件漏えい 肌年齢などの解析結果も
+    url: https://news.yahoo.co.jp/articles/151ba87afef135b8d0f924d42ba243509d38e0cc
+checklist:
+  - text: コーセーを装ったメールやSMSのURL・添付ファイルを開かず、コスメデコルテ公式オンラインブティックへ直接アクセスする

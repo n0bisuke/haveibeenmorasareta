@@ -1,0 +1,17 @@
+organization: 日本テレビ放送網株式会社
+industry: メディア・出版
+country: JP
+date_occurred: 2026-12-09
+date_announced: 2026-12-14
+affected_count: 52
+count_note: 当該業務システムのユーザー数
+cause: unauthorized_access
+root_cause: 一部の業務システムが第三者の不正アクセスを受けた。原因は調査中
+data_types:
+  - アカウント名
+summary: 一部の業務システムで12月9日に第三者による不正アクセスを確認し、当該システムのユーザー52名のユーザー名やID等の個人情報が漏洩したと公表した。覚知後ただちに当該システムを外部および関係するシステムから隔離・遮断し、外部専門機関の協力を得て原因と影響範囲を調査している。対象ユーザーには個別に連絡し、個人情報保護委員会等へ報告した。当該システムに視聴者から預かったデータは含まれておらず、放送への影響はないとしている。
+sources:
+  - title: 日本テレビ 公式発表 当社システムへの不正アクセスについて
+    url: https://info.ntv.co.jp/pressrelease/20261214.html
+  - title: 日本経済新聞 日本テレビ、52人の個人情報漏洩 業務システムに不正アクセス
+    url: https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/

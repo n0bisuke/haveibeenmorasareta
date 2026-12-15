@@ -1,0 +1,30 @@
+organization: 名古屋市
+services:
+  - 研修管理システム「manaable」
+industry:
+  - 行政
+  - 医療
+country: JP
+org_type: local_gov
+prefecture: 愛知県
+date_occurred: 2026-11-25
+date_announced: 2026-12-10
+affected_count: 2464
+count_note: 市が愛知県看護協会に委託した5研修の受講申込者に係る情報2,464件
+cause: third_party
+root_cause: 委託先の愛知県看護協会が使うmanaable社の研修管理システムが、一部機能の脆弱性を悪用され不正アクセスを受けた
+vendor:
+  name: manaable株式会社
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 生年月日
+  - 性別
+  - 住所
+summary: 市が公益社団法人愛知県看護協会に委託している看護職員認知症対応力向上研修や医療的ケア児保育支援事業に係る研修など5研修で、協会が申込・受講管理に使う研修管理システム「manaable（マナブル）」（manaable株式会社）が一部機能の脆弱性を悪用した不正アクセスを受け、受講申込者の氏名、ふりがな、メールアドレス、電話番号、生年月日、性別、住所の情報2,464件が漏えいした可能性があると公表した。パスワード、支払い情報は含まれない。脆弱性は対策済みという。
+sources:
+  - title: 名古屋市 報道発表 不正アクセスにより個人情報が漏えいした可能性のある事案について
+    url: https://www.city.nagoya.jp/houdou/3003942/3003951/3006597.html
+checklist:
+  - text: 看護協会やmanaable株式会社、市を装った不審なメール・SMS・電話に注意し、パスワードやカード番号を入力しない

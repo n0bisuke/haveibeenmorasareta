@@ -1,0 +1,24 @@
+organization: L.L.Bean, Inc.（日本支社）
+services:
+  - L.L.Bean公式オンラインストア
+industry: 小売・EC
+country: JP
+date_occurred: 2026-10-15
+date_announced: 2026-12-08
+affected_count: 126224
+count_note: 2018年3〜7月に商品レビューを投稿した、または投稿依頼メールを受信した顧客の一部
+cause: third_party
+root_cause: 商品レビューサービスを提供するBazaarvoiceのAWS環境が、第三者の連携用アクセスを悪用した不正アクセスを受けた
+vendor:
+  name: Bazaarvoice, Inc.
+data_types:
+  - メールアドレス
+  - 利用履歴
+summary: 公式オンラインストアで利用している外部の商品レビューサービス「Bazaarvoice」で第三者の不正アクセスが発生し、顧客情報126,224件が外部に漏洩したと公表した。対象は2018年3月から7月に商品レビューを投稿した、または投稿依頼メールを受信した顧客の一部で、項目はメールアドレスとレビュー投稿のWeb商品コード。氏名、住所、電話番号、パスワード、クレジットカード情報、ニックネーム、レビュー内容は含まれない。報道によると、Bazaarvoiceは10月15〜22日にデータを持ち出され、11月24日に把握した。同社は12月12日に攻撃者がデータを公開したと報告している。
+sources:
+  - title: L.L.Bean 公式発表 商品レビューサービス「Bazaarvoice」への不正アクセスに伴うお客様情報漏洩に関するお知らせとお詫び
+    url: https://www.llbean.co.jp/news/info-20261207.html
+  - title: セキュリティ対策Lab L.L.Beanで12万6,224件の個人情報漏洩、委託先Bazaarvoiceにサイバー攻撃
+    url: https://rocket-boys.co.jp/security-measures-lab/llbean-bazaarvoice-data-breach-126224-2026/
+checklist:
+  - text: L.L.BeanやBazaarvoiceを名乗る不審なメールのURLや添付ファイルを開かない

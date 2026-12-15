@@ -10,7 +10,7 @@ prefecture: 滋賀県
 date_occurred: 2026-11-25
 date_announced: 2026-12-10
 affected_count: 14000
-count_note: 約1万4千件（報道、概数）
+count_note: 約1万4千件（受講者ID数、概数）
 cause: third_party
 root_cause: 研修の申込・受講管理に使う委託先manaable社の研修管理システムが11月25〜27日に第三者の不正アクセスを受けた
 vendor:
@@ -20,8 +20,12 @@ data_types:
   - メールアドレス
   - 生年月日
   - 住所
+  - 電話番号
+  - 性別
 summary: 協会が利用する研修管理システム「manaable（マナブル）」が不正アクセスを受け、受講者の氏名やメールアドレス、生年月日、住所など個人情報約1万4千件が漏えいした恐れがあると滋賀県が12月10日に発表した。現時点で不正利用は確認されていないという。manaableは各地の看護協会などが研修の申込・受講管理に使うシステムで、運営会社は11月25〜27日に不正アクセスを受けたと12月2日に公表している。
 sources:
+  - title: 滋賀県 看護職員等向け研修事業における受講者等個人情報の漏えいのおそれについて（研修管理システムへの不正アクセス）
+    url: https://www.pref.shiga.lg.jp/ef00/press-release/35717.html
   - title: 京都新聞（dメニューニュース） 看護職員の研修システムに不正アクセス 個人情報1万4千件が漏えいか
     url: https://topics.smt.docomo.ne.jp/amp/article/kyoto_np/region/kyoto_np-20261210172925
 checklist:
