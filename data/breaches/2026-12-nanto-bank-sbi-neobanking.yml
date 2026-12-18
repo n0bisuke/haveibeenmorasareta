@@ -1,0 +1,28 @@
+organization: 株式会社南都銀行
+services:
+  - 南都銀行アプリ
+industry: 金融・保険
+country: JP
+org_type: regional_bank
+prefecture: 奈良県
+date_occurred: 2026-12-16
+date_announced: 2026-12-18
+affected_count: 19
+count_note: 19名（22口座）。詳細と影響範囲は調査中
+cause: third_party
+root_cause: 委託先のバンキングアプリの開発管理システムが、10月に把握し修正未適用だった脆弱性を突かれ不正アクセスを受けた
+attack_methods:
+  - known_vulnerability
+vendor:
+  name: SBIネオバンキングシステム株式会社
+  group: SBIグループ
+data_types:
+  - 口座番号
+summary: 南都銀行は、南都銀行アプリの提携先であるSBIネオバンキングシステムのシステムが第三者の不正アクセスを受け、顧客19名（22口座）の口座番号が外部に持ち出されたと公表した。氏名や住所は含まれていない。12月16日に同社から報告を受け、予防的措置としてアプリのサービスを一時停止した。委託先のSBIネオバンキングシステムによると、同社が13金融機関に提供するバンキングアプリで10月の総点検で把握した脆弱性の修正が未適用だった金融機関で、開発管理システムに不正アクセスを受けてサーバーログデータを取得され、利用者の個人情報が含まれていた。不正な資金流出は確認されていない。
+sources:
+  - title: 南都銀行 公式発表 提携先（SBIネオバンキングシステム株式会社）への不正アクセスによるお客さま情報漏えいについて
+    url: https://www.nantobank.co.jp/news/oshirase/20261218.html
+  - title: Iolite SBI系の銀行アプリ基盤に不正アクセス 南都銀行も口座番号の漏えいを公表し計6行に
+    url: https://iolite.net/news/sbi-neobanking-app-breach-regional-banks
+checklist:
+  - text: 銀行を名乗る電話・メール・SMSで暗証番号やパスワード、ワンタイムパスワードを聞かれても答えない

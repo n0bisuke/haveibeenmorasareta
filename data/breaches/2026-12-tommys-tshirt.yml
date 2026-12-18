@@ -1,0 +1,16 @@
+organization: 株式会社トミーズコーポレーション
+services:
+  - オリジナルTシャツ作成トミーズ（TOMMY'S Original T-Shirts）
+industry: 小売・EC
+country: JP
+leaked: false
+date_announced: 2026-12-15
+affected_count: null
+count_note: フォレンジック調査で個人情報の持ち出し・閲覧の形跡は確認されなかった
+cause: vulnerability
+vuln_target: web_app
+root_cause: Webサイトで使用していたソフトウェアの脆弱性を悪用されたとみられる不正アクセス
+summary: オリジナルTシャツ作成サイト「トミーズ」で、Webサイトが第三者の不正アクセスを受けていたと公表した。セキュリティ環境の刷新の一環で既存のWebサイトやサーバー環境を点検したところ、10月下旬にサイトで使用していたソフトウェアの脆弱性を悪用したとみられる不正アクセスの形跡を確認し、サイトを停止した。外部の専門調査会社のフォレンジック調査の結果、顧客の個人情報が外部へ持ち出された、あるいは不正に閲覧された形跡は確認されなかった。安全性を確認した新しい環境でサイトを再構築し、通常どおり稼働している。
+sources:
+  - title: トミーズ 公式発表 Webサイトへの不正アクセスに関するお知らせとお詫び
+    url: https://www.tmys-t.com/news/notice_and_apology_regarding_unauthorized_access

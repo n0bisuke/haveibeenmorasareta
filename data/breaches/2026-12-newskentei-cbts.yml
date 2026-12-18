@@ -29,6 +29,8 @@ sources:
     url: https://mainichi.jp/articles/20261202/k00/00m/040/069000c
   - title: 朝日新聞 ニュース検定 申込者53万件の情報漏洩 システムに不正アクセス
     url: https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html
+  - title: ScanNetSecurity 試験申込・受験システムに不正アクセス、ログインID・パスワードを改ざん
+    url: https://s.netsecurity.ne.jp/article/2026/12/17/57075.html
 checklist:
   - text: 受検申込システムの再開後、初回ログイン時にパスワードを変更する
   - text: 心当たりのないメールのURLや添付ファイルを開かない

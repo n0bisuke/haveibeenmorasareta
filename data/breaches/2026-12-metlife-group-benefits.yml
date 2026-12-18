@@ -1,0 +1,19 @@
+organization: MetLife, Inc.
+services:
+  - U.S. Group Benefits portals（米国の団体保険・福利厚生ポータル）
+industry: 金融・保険
+country: US
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_occurred: 2026-11-18
+date_announced: 2026-12-15
+affected_count: null
+count_note: 件数・情報の種類は未公表。調査中
+cause: unauthorized_access
+root_cause: 米国の団体保険・福利厚生ポータルでセキュリティ事象が発生した（侵入経路は未公表）
+summary: 米保険大手メットライフは米証券取引委員会（SEC）への報告で、11月18日に米国の団体保険・福利厚生（Group Benefits）ポータルに影響するセキュリティ事象を確認し、ポータル内の一部のデータが露出したと判断したと公表した。検知後に一部のシステムを停止し、1日以内に復旧した。外部のフォレンジック専門家と調査を続けており、法執行機関に通報した。データの不正利用は確認されていないとし、影響を受けた顧客と規制当局に法令に従って通知する。露出した情報の種類と人数は公表していない。
+sources:
+  - title: MetLife, Inc. Form 8-K（2026年12月15日 SEC提出）
+    url: https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm
+  - title: ABC7 New York MetLife data breach exposes U.S. customer information
+    url: https://abc7ny.com/post/metlife-confirms-customer-data-stolen-november-cyberattack/20166160/
