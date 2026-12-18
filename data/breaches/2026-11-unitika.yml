@@ -1,0 +1,28 @@
+organization: ユニチカ株式会社
+services:
+  - ユニWebシステム（資材購買システム）
+industry: 製造
+country: JP
+date_occurred: 2026-10-29
+date_announced: 2026-11-06
+affected_count: 7123
+count_note: 漏えいを確認したのは9名、漏えいのおそれがあるのは最大7,123名（取引先担当者、従業員・退職者）。2026年12月17日公表
+cause: unauthorized_access
+root_cause: 第三者にIDとパスワードを不正に使用されて資材購買システムにログインされた。手法の詳細は非公表
+attack_methods:
+  - stolen_credentials
+data_types:
+  - 氏名
+  - 住所
+  - メールアドレス
+  - 電話番号
+  - 取引先情報
+  - 従業員情報
+summary: ユニチカは、資材購入（購買）業務システム「ユニWebシステム」への第三者の不正アクセスを10月29日に認識してシステムを停止したと11月6日に公表し、12月17日に調査結果を公表した。第三者がIDとパスワードを不正に使用してログインし、情報漏えいにつながる不正操作の履歴があった。見積書や注文書などの取引関連情報の一部が漏えいし、取引先担当者と従業員（退職者を含む）の氏名、会社名、住所、所属、メールアドレス、電話番号、FAX番号のうち9名分の漏えいを確認、最大7,123名分に漏えいのおそれがある。クレジットカード情報やマイナンバーは含まれない。システムは安全性が確認できるまで停止している。
+sources:
+  - title: ユニチカ 公式発表 当社システムへの不正アクセス及び個人情報漏えいに関するお知らせとお詫び
+    url: https://www.unitika.co.jp/news/company/post_321.html
+  - title: セキュリティ対策Lab ユニチカへのサイバー攻撃、9名の個人情報漏洩を確認 最大7,123名に漏洩の恐れ、購買システムの見積書・注文書も流出
+    url: https://rocket-boys.co.jp/security-measures-lab/unitika-uniweb-procurement-system-data-breach-7123-20261217/
+checklist:
+  - text: ユニチカや取引先を装った不審なメールのURL・添付ファイルを開かず、振込先変更などの依頼は電話などで確認する

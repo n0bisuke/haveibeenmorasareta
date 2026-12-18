@@ -1,0 +1,27 @@
+organization: 株式会社ウィルゲート
+services:
+  - エディトル
+industry: IT・通信
+country: JP
+date_occurred: 2026-12-06
+date_announced: 2026-12-17
+affected_count: 2300
+count_note: 登録ユーザー最大2,300件（発注企業の担当者、クリエイターを含む）
+cause: vulnerability
+root_cause: 管理者向け機能の利用者制限の設定に漏れがあり、一般ユーザーとして新規登録したアカウントから呼び出せた
+vuln_target: web_app
+attack_methods:
+  - broken_access_control
+data_types:
+  - 会員ID
+  - アカウント名
+  - 氏名
+  - 保存データ（写真・文書等）
+summary: ウィルゲートは、コンテンツ制作プラットフォーム「エディトル」で、12月6日12時16分ごろから23時41分ごろまで、新規登録された1つのアカウントから本来は管理者しか使えない機能が不正に呼び出され、登録ユーザー最大2,300件の情報が取得された可能性があると公表した。対象は発注企業の担当者とクリエイターのユーザーID、ユーザー名（氏名や会社名を含む）、プロフィール画像を閲覧できるURL、アカウント種別。メールアドレス、パスワード、決済情報は含まれない。12月8日にアカウントを停止して不具合を修正し、プロフィール画像を削除した。新規アカウント登録の受付は停止している。
+sources:
+  - title: ウィルゲート 公式発表 当社サービス「エディトル」における個人情報流出の可能性に関するお知らせとお詫び
+    url: https://www.willgate.co.jp/10541/
+  - title: セキュリティ対策Lab ウィルゲート「エディトル」に不正アクセス、最大2,300件のユーザー情報流出の恐れ 管理者機能のアクセス制御不備が原因
+    url: https://rocket-boys.co.jp/security-measures-lab/willgate-editoru-data-breach-2300-20261217/
+checklist:
+  - text: プロフィール画像が必要なら再登録する。エディトルを名乗る不審なメールのリンクを開かない

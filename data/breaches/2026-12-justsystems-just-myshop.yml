@@ -1,0 +1,25 @@
+organization: 株式会社ジャストシステム
+services:
+  - Just MyShop
+industry: [IT・通信, 小売・EC]
+country: JP
+leaked: false
+date_announced: 2026-12-14
+affected_count: 1485216
+count_note: Just MyShop会員最大148万5,216件が閲覧可能な状態にあった。閲覧された事実は確認されていない
+cause: unauthorized_access
+root_cause: 外部から不正なアクセスが行われ、会員情報が閲覧可能な状態になった。原因の詳細は非公表
+data_types:
+  - 氏名
+  - 生年月日
+  - 住所
+  - 電話番号
+  - メールアドレス
+summary: ジャストシステムは、直営の通販サイト「Just MyShop」に外部から不正なアクセスが行われ、会員最大148万5,216件の氏名、生年月日、住所、電話番号、メールアドレス、会員種別、法人名などが閲覧可能な状態にあったことが12月8日に判明したと公表した。閲覧された事実は確認されておらず、インターネット上で不特定多数から閲覧可能だったものではないとしている。パスワードとクレジットカード情報は含まれない。調査は完了し、原因の究明と再発防止策を講じたとしているが、原因の詳細は明らかにしていない。対象者には個別に連絡する。
+sources:
+  - title: Just MyShop 公式発表 不正アクセスによるお客様情報の閲覧可能性について
+    url: https://www.justmyshop.com/top/info/info_2026121401.html
+  - title: ITmedia NEWS ジャストシステム直販サイトに不正アクセス 最大148万件の会員情報が閲覧可能な状態に
+    url: https://www.itmedia.co.jp/news/article/2612/15/2000004024/
+checklist:
+  - text: ジャストシステムやJust MyShopを装った不審なメール・電話に注意する

@@ -1,0 +1,27 @@
+organization: 株式会社大林組
+group: 大林組グループ
+services:
+  - 工事用機材管理システム
+  - 車両搬入出予約管理システム
+industry: 建設
+country: JP
+date_occurred: 2026-12-10
+date_announced: 2026-12-16
+affected_count: 462
+count_note: 工事用機材管理システム経由で参照できた協力会社担当者などのメールアドレス最大462件（12月10日時点）。車両搬入出予約管理システムの件数は未公表
+cause: vulnerability
+root_cause: 12月9日に公表されたMicrosoft .NET Frameworkの脆弱性（CVE-2026-142748）を悪用したサイバー攻撃とみられる
+vuln_target: business_tool
+attack_methods:
+  - known_vulnerability
+data_types:
+  - メールアドレス
+  - 取引先情報
+  - 氏名
+  - 電話番号
+summary: 国内で利用する「工事用機材管理システム」と「車両搬入出予約管理システム」の2つの業務システムに対するサイバー攻撃を12月10日から11日にかけて検知し、対象システム・サーバーをネットワークから隔離したと公表した。攻撃は12月9日に公表されたMicrosoft .NET Frameworkの脆弱性（CVE-2026-142748）を悪用したものとみられる。工事用機材管理システムのサーバーには個人情報はないが、基幹データベースの協力会社担当者などのメールアドレス最大462件を参照できる構成だった。工事現場1か所で使う車両搬入出予約管理システムのサーバーには、車両搬入出担当者の氏名や携帯電話番号などが含まれる。外部送信の痕跡は確認されていないが、漏えいの可能性を否定できないとしている。
+sources:
+  - title: 大林組 公式発表 当社が利用する2つの業務システムへの不正アクセスによる情報漏えいの可能性について
+    url: https://www.obayashi.co.jp/news/detail/news20261216_1.html
+checklist:
+  - text: 大林組やサービス提供会社を装った不審なメールのURLや添付ファイルを開かない
