@@ -1,0 +1,25 @@
+organization: 株式会社JPX総研
+group: 日本取引所グループ
+services:
+  - J-Quants DataCube
+industry: [金融・保険, IT・通信]
+country: JP
+date_announced: 2026-12-18
+affected_count: 200
+count_note: 第三者が取得できた可能性がある支払い情報の最大延べ件数。実際に取得されたかどうかと件数は未確認
+cause: unauthorized_access
+root_cause: JPX総研が管理する決済サービス用のAPIキーが第三者に不正利用され、決済代行事業者の支払い情報照会機能にアクセスされた
+data_types:
+  - 氏名
+  - 住所
+  - メールアドレス
+  - 取引先情報
+  - クレジットカード情報（番号の一部・有効期限等）
+summary: 日本取引所グループ傘下のJPX総研は、Web画面から買い切り型でデータを購入できる「J-Quants DataCube」の決済サービスで、同社が管理する決済サービス用のAPIキーが第三者に不正利用され、決済代行事業者のシステムにアクセスされていたと公表した。12月17日に支払い情報を照会する機能への2回の不正アクセスの記録を確認し、最大で延べ200件の支払い情報が取得された可能性がある。対象は氏名、住所、メールアドレス、法人名、クレジットカードのブランド・番号下4桁・有効期限で、カード番号の全桁とセキュリティコードは含まれない。APIキーを停止し、対象者に個別にメールで連絡する。J-Quants APIなど他のサービスでは同様の不正アクセスは確認されていない。
+sources:
+  - title: 日本取引所グループ J-Quants DataCubeの決済サービスにおける不正アクセスについて
+    url: https://www.jpx.co.jp/corporate/news/news-releases/0060/20261218-01.html
+  - title: 日本経済新聞 JPX子会社で顧客情報漏洩 クレカ下4桁など200件、不正アクセスで
+    url: https://www.nikkei.com/article/DGXZQOUB189440Y6A211C2000000/
+checklist:
+  - text: クレジットカードの利用明細に身に覚えのない請求がないか確認する
