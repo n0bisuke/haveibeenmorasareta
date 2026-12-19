@@ -1,0 +1,33 @@
+organization: 秋田県大仙市
+services:
+  - 放課後児童クラブ（出欠管理アプリ「hugnote」）
+industry: [行政, 人材・教育]
+country: JP
+org_type: local_gov
+prefecture: 秋田県
+date_occurred: 2026-12-09
+date_announced: 2026-12-18
+affected_count: null
+count_note: 対象者の範囲と件数は委託事業者などと確認中
+cause: third_party
+root_cause: 放課後児童クラブの出欠管理アプリのログインに使う共通IDサービス「Gakken ID」が不正アクセスを受けた
+vendor:
+  name: 株式会社学研プロダクツサポート
+  group: 学研グループ
+data_types:
+  - 会員ID
+  - 氏名
+  - 生年月日
+  - 性別
+  - 住所
+  - 郵便番号
+  - 電話番号
+  - メールアドレス
+summary: 大仙市は、放課後児童クラブを利用する児童の保護者の個人情報が漏えいしたと公表した。市の放課後児童クラブの運営を受託するシダックス大新東ヒューマンサービスが、Gakken SEEDの出欠管理アプリ「hugnote」を使っており、そのログイン認証に使う学研プロダクツサポートの共通IDサービス「Gakken ID」が12月9日に外部から不正アクセスを受けていた。対象はGakken ID、氏名、生年月日、性別、住所、電話番号、メールアドレス、ニックネーム、郵便番号、管理用コードで、パスワードは含まれない。対象者の範囲や件数は確認中で、12月17日時点で二次被害は確認されていない。
+sources:
+  - title: 大仙市 【放課後児童クラブ】Gakken IDへの不正アクセスに伴う個人情報の漏えいについて
+    url: https://www.city.daisen.lg.jp/archive/p20261217140715
+  - title: 秋田魁新報 大仙市の放課後児童クラブ 保護者の個人情報漏えいの可能性
+    url: https://www.sakigake.jp/news/article/20261219AK0025/
+checklist:
+  - text: 学研グループを名乗る不審なメールのURLや添付ファイルを開かない

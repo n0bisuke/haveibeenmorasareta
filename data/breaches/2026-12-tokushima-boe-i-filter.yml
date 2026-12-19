@@ -1,0 +1,24 @@
+organization: 徳島県教育委員会
+services:
+  - 県立学校の児童生徒1人1台端末（i-FILTER@Cloud）
+industry: 行政
+country: JP
+org_type: local_gov
+prefecture: 徳島県
+date_announced: 2026-12-04
+affected_count: 8400
+count_note: 県立学校30校の児童生徒約8,400人分のメールアドレス（個人名・学校名を含まないランダムな文字列）。実際の閲覧は未確認
+cause: third_party
+root_cause: Webフィルタリングサービスの提供元が運用用の認証情報を不正に取得され、運用環境に侵入された
+attack_methods:
+  - stolen_credentials
+vendor:
+  name: デジタルアーツ株式会社
+data_types:
+  - メールアドレス
+summary: 県立学校の児童生徒1人1台端末のフィルタリングに使うデジタルアーツの「i-FILTER@Cloud」で不正アクセスがあり、児童生徒のメールアドレスが第三者に閲覧され得る状態にあったと公表した。対象は高校18校、特別支援学校11校、県立中学校1校の計30校の児童生徒約8,400人分で、メールアドレスは個人名や学校名を含まないランダムな文字列。12月1日にデジタルアーツから通知への協力依頼があり、学校を通じて児童生徒・保護者へ文書で通知している。二次被害は確認されていない。
+sources:
+  - title: 徳島県 デジタルアーツ社への不正アクセスに係る県立学校への影響について
+    url: https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/
+  - title: セキュリティ対策Lab デジタルアーツへのサイバー攻撃、山口県・徳島県の計98校、約2万3,400人の児童生徒の情報に漏洩の恐れ
+    url: https://rocket-boys.co.jp/security-measures-lab/digital-arts-ifilter-cloud-yamaguchi-tokushima-23400-202612/
