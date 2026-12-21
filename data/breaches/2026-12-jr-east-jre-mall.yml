@@ -1,0 +1,28 @@
+organization: 東日本旅客鉄道株式会社
+group: JR東日本グループ
+services:
+  - JRE MALL（JRE MALLショッピング）
+  - JRE ID
+industry: [交通・モビリティ, 小売・EC]
+country: JP
+date_occurred: 2026-12-18
+date_announced: 2026-12-21
+affected_count: 150268
+count_note: 対象会員の最大人数（注文は最大234,035件）。実際に漏えいした人数は精査中。別にJRE IDのユーザーID423件の漏えいを確認
+cause: unauthorized_access
+root_cause: JRE MALLショッピングが不正アクセスを受け、同サーバー経由でJRE IDサーバーにも不正アクセスされた。原因は調査中
+data_types:
+  - 会員ID
+  - 氏名
+  - 住所
+  - 電話番号
+  - メールアドレス
+  - 購入履歴
+summary: JR東日本は、同社とJR東日本ネットステーションが運営するECサイト「JRE MALL」が第三者の不正アクセスを受け、会員情報と注文情報が外部に取得されたと公表した。12月18日に不正アクセスを確認した。漏えいした情報はログインID、氏名、住所、電話番号、メールアドレス、配送先の氏名・住所、購入商品・購入日時などで、対象は会員最大15万268人、注文最大23万4035件。JRE MALLサーバーからJRE IDサーバーへの不正なアクセスもあり、JRE IDのユーザーID423件も取得された。クレジットカード情報やパスワードの漏えいは確認されていない。12月18日公表のえきねっと経由のJRE ID漏えいとは別の発表。
+sources:
+  - title: JR東日本 お知らせ 「JRE MALL」における不正アクセスによるお客さま情報の漏えいについて
+    url: https://www.jreast.co.jp/press/2026/20261221_ho02.pdf
+  - title: ITmedia NEWS JR東の通販サイト「JRE MALL」、最大約15万人分の会員情報漏えい 購入商品や配送先も
+    url: https://www.itmedia.co.jp/news/article/2612/21/2000004252/
+checklist:
+  - text: JR東日本・加盟店・配送業者を装った不審なメール・SMS・電話のリンクを開かず、パスワードなどを入力しない
