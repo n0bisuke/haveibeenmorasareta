@@ -1,0 +1,22 @@
+organization: ハーマンズ株式会社
+services:
+  - インターネットあきばお～
+industry: 小売・EC
+country: JP
+date_occurred: 2026-12-08
+date_announced: 2026-12-21
+affected_count: 494
+count_note: 領収書データ510件、顧客494名
+cause: vulnerability
+root_cause: 通販サイトの領収書機能の脆弱性を第三者に悪用され、他の顧客の領収書情報を取得された
+vuln_target: web_app
+data_types:
+  - 氏名
+  - 住所
+  - 購入履歴
+summary: パソコン周辺機器などを販売する「あきばお～」を運営するハーマンズは、通販サイト「インターネットあきばお～」の領収書機能の脆弱性を第三者に悪用され、領収書データ510件（顧客494名）に記載された氏名、届け先住所、購入商品が外部に漏えいしたと公表した。12月8日午前5時に領収書機能を停止して不正アクセスの経路を遮断し、同日午前6時35分に修正を終えて再開した。メールアドレス、クレジットカード情報、ログインパスワードは含まれない。対象者への個別連絡は完了しており、個人情報保護委員会への報告と警察への相談を行った。12月21日時点で二次被害は確認されていない。
+sources:
+  - title: セキュリティ対策Lab あきばお～の通販サイトに不正アクセス、494名の個人情報が漏洩 領収書機能の脆弱性を悪用
+    url: https://rocket-boys.co.jp/security-measures-lab/akibaoo-receipt-vulnerability-data-breach-494-20261221/
+checklist:
+  - text: あきばお～を装い、購入情報を示してパスワードやカード番号を尋ねる連絡に応じない

@@ -1,0 +1,24 @@
+organization: デジタル庁
+services:
+  - マイナポータル（自治体への電子申請システム）
+  - 法人設立ワンストップサービス
+industry: 行政
+country: JP
+org_type: national_gov
+prefecture: 東京都
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_occurred: 2026-12-19
+date_announced: 2026-12-22
+affected_count: null
+count_note: 個人情報の漏えいの有無・件数・項目は調査中で未公表
+cause: unauthorized_access
+root_cause: マイナポータルから使う自治体への電子申請システムと法人設立ワンストップサービスに不正アクセス（原因は調査中）
+summary: デジタル大臣は12月22日の記者会見で、マイナポータルから利用できる「自治体への電子申請システム」と「法人設立等ワンストップサービス」への不正アクセスを12月19日に検知し、同日中に両システムを停止して外部との通信を遮断したと公表した。引っ越しの手続き、公金受取口座の登録・変更、旅券や年金の申請など16項目のオンライン手続きが停止しており、児童手当や旅券申請など急ぎの手続きは窓口で申請するよう呼びかけた。マイナポータルに登録された個人情報の流出の有無を含め、原因と影響範囲は調査中としている。
+sources:
+  - title: ＠IT 【速報】マイナポータルに不正アクセス、外部通信遮断も影響範囲は調査中
+    url: https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html
+  - title: ケータイ Watch 「マイナポータル」に不正アクセス、自治体への電子申請など停止 急ぎの手続きは窓口へ
+    url: https://k-tai.watch.impress.co.jp/docs/news/2167039.html
+  - title: TBS NEWS DIG 「マイナポータル」12月19日に不正アクセス 予防的措置として一部サービス停止 利用者の情報漏えいについて調査中…デジタル庁
+    url: https://newsdig.tbs.co.jp/articles/-/3175656
