@@ -1,0 +1,22 @@
+organization: 九州旅客鉄道株式会社
+group: JR九州グループ
+services:
+  - JRキューポアプリ
+industry: 交通・モビリティ
+country: JP
+date_announced: 2026-12-22
+affected_count: 11000
+count_note: 約11,000件の精算明細データ（報道では利用者約9,300人分）
+cause: unauthorized_access
+root_cause: JRキューポアプリ加盟店との請求・精算業務に使う精算システムに外部から不正アクセスされた
+data_types:
+  - 購入履歴
+  - 会員ID
+summary: JRキューポアプリの加盟店と同社との請求・精算業務に用いる精算システムが外部から不正アクセスを受け、約11,000件の精算明細データ（取引日時、店舗名、支払金額、決済手段などの取引情報と、会員を識別するシステム自動採番の内部ID）が漏えいしたと公表した。氏名、住所、電話番号、メールアドレス、クレジットカード番号は含まれていない。利用者が使うアプリとポイント基盤は別系統で、侵入や漏えいの形跡はない。外部からのアクセスを遮断し、委託先の保守会社と認証情報の変更やアクセス制限などの対策を進める。不正利用や外部公開は確認されていない。
+sources:
+  - title: JR九州 公式発表 JRキューポアプリ加盟店向け精算システムへの不正アクセスに伴う精算明細データ漏えいについて
+    url: https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/22/20261222_jr_kyupo.pdf
+  - title: NHKニュース JRキューポアプリ 買い物情報が漏えい 約1.1万件 JR九州
+    url: https://news.web.nhk/newsweb/na/nd-20261222de95700
+  - title: MBC南日本放送（dメニューニュース） JRキューポアプリに不正アクセス 利用者の清算明細が流出
+    url: https://topics.smt.docomo.ne.jp/article/mbc/region/mbc-3176448

@@ -1,0 +1,25 @@
+organization: 鹿児島県
+services:
+  - 2025年度かごしま「推しの旅」誘客促進事業のSNS活用キャンペーン
+industry: [行政, 旅行]
+country: JP
+org_type: local_gov
+prefecture: 鹿児島県
+date_occurred: 2026-12-13
+date_announced: 2026-12-22
+affected_count: 23
+count_note: キャンペーン当選者の人数
+cause: third_party
+root_cause: 県の委託事業者の外注先（県外企業）の外部データベースが不正アクセスを受けた。委託先・外注先の名称は報道では未公表
+data_types:
+  - 氏名
+  - 住所
+  - 電話番号
+summary: 鹿児島県は、2025年度に実施した観光キャンペーン「かごしま『推しの旅』誘客促進事業」のSNS活用キャンペーンの当選者23人分の氏名、住所、電話番号が不正アクセスで流出したと公表した。県の委託事業者から業務を外注されていた県外企業の外部データベースに、12月13日に第三者の不正アクセスがあった。当選者へのプレゼントの発送は終わっており、発表時点で被害は確認されていない。担当は県PR観光課。委託先と外注先の名称は報道では明らかにされていない。
+sources:
+  - title: KYT鹿児島読売テレビ 当選者の個人情報漏えいの恐れ 県が委託する事業者の外注先が不正アクセス
+    url: https://news.ntv.co.jp/n/kyt/category/society/kyce84c666cfd843dd850f473e78fa657a
+  - title: KTS鹿児島テレビ（dメニューニュース） 鹿児島県「推しの旅」誘客促進事業の当選者23人分の個人情報が流出 不正アクセス
+    url: https://topics.smt.docomo.ne.jp/article/ktstv/nation/ktstv-29806
+  - title: 南日本新聞 鹿児島県の観光キャンペーンで個人情報が流出 不正アクセスで23人分
+    url: https://373news.com/news/local/detail/244765/

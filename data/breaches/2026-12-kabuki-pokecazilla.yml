@@ -1,0 +1,27 @@
+organization: 株式会社カブキ
+services:
+  - ポケカジラ
+industry: [IT・通信, エンタメ・スポーツ]
+country: JP
+date_occurred: 2026-11-11
+date_announced: 2026-12-21
+affected_count: null
+count_note: 件数は未公表。対象は会員登録者全員と加盟店の管理画面アカウント
+cause: vulnerability
+root_cause: サイトを動かすソフトウェアの一部の機能が外部から悪用できる状態で、第三者にサーバーを操作された
+vuln_target: web_app
+data_types:
+  - メールアドレス
+  - アカウント名
+  - パスワード（ハッシュ化・暗号化済み）
+summary: トレーディングカードの価格比較サイト「ポケカジラ」を運営するカブキは、サーバーが第三者の不正アクセスを受け、会員情報と加盟店向け管理画面のアカウント情報が読み出されたと公表した。2026年11月11日と12月2日〜5日に外部の複数の接続元からアクセスがあり、12月17日に確認して侵入口を閉じた。流出したのは会員のメールアドレス、ニックネーム、変換後のパスワードの値と、加盟店のログインIDと変換後のパスワード。2024年12月以前に設定されたパスワードは保護方式が古く、元のパスワードを割り出されるおそれが比較的高いとして再設定を求めている。住所・電話番号・生年月日・カード情報は保存しておらず流出していない。12月18日に個人情報保護委員会へ報告した。
+sources:
+  - title: ポケカジラ 不正アクセスによる個人情報流出に関するお詫びとお知らせ
+    url: https://pokecazilla.com/column/notice-20261221/
+  - title: セキュリティ対策Lab ポケカジラに不正アクセス、会員の個人情報と加盟店の認証情報が漏洩
+    url: https://rocket-boys.co.jp/security-measures-lab/pokecazilla-data-breach-passwords-merchant-accounts-20261221/
+checklist:
+  - text: ポケカジラのパスワードを再設定する（2024年12月以前から変更していない場合は再設定しないとログインできない）
+    url: https://pokecazilla.com/forgot
+    link_title: パスワード再設定
+  - text: 同じパスワードをほかのサービスで使っている場合は、そのサービスのパスワードも変更する

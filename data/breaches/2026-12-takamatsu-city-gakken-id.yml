@@ -1,0 +1,27 @@
+organization: 高松市
+services:
+  - 公立放課後児童クラブ（出欠管理用アプリ）
+industry: [行政, 人材・教育]
+country: JP
+org_type: local_gov
+prefecture: 香川県
+date_occurred: 2026-12-09
+date_announced: 2026-12-21
+affected_count: null
+count_note: 対象者の範囲と件数は市が調査中
+cause: third_party
+root_cause: 放課後児童クラブの出欠管理用アプリなどのログインに使う共通IDサービス「Gakken ID」が不正アクセスを受けた
+vendor:
+  name: 株式会社学研プロダクツサポート
+  group: 学研グループ
+data_types:
+  - 氏名
+  - 住所
+  - 電話番号
+  - メールアドレス
+summary: 高松市は、公立放課後児童クラブで使っている出欠管理用アプリなどのIDサービスが不正アクセスを受け、利用者の個人情報の一部が漏えいしたと公表した。不正アクセスを受けたのは学研プロダクツサポートが運営する「Gakken ID」で、市の放課後児童クラブの運営委託業者がこのIDサービスを利用した出欠管理用アプリを使っていた。漏えいした恐れがあるのはGakken IDを利用する保護者の氏名、住所、電話番号、メールアドレスなどで、児童の情報や口座情報の漏えいは確認されていない。12月9日に不正アクセスが判明してサービスが停止され、17日に復旧した。21日時点で二次被害は確認されていない。
+sources:
+  - title: KSB瀬戸内海放送 高松市の放課後児童クラブ利用者の個人情報が漏えいか 「Gakken ID」への不正アクセスで
+    url: https://news.ksb.co.jp/article/17150205
+checklist:
+  - text: 放課後児童クラブや学研グループを名乗る不審なメールを開かない
