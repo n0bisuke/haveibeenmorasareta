@@ -1,0 +1,21 @@
+organization: トレイダーズ証券株式会社
+services:
+  - みんなのFX
+  - LIGHT FX
+industry: 金融・保険
+country: JP
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_announced: 2026-12-19
+affected_count: null
+count_note: 対象者・件数・漏えいした情報の項目は調査中
+cause: unauthorized_access
+root_cause: 「みんなのFX」「LIGHT FX」のホームページ関連サーバーが不正アクセスを受けた（原因は調査中）
+summary: トレイダーズ証券は、「みんなのFX」と「LIGHT FX」のホームページへの不正アクセスにより、顧客情報が外部に漏えいした可能性があると公表した。2026年12月19日に不正アクセスを公表し、その後の調査でホームページに関連するサーバー内の一部のファイルが第三者に取得された可能性を確認した。ファイルには過去に実施したキャンペーンやセミナーなどの申込者の情報が含まれていた可能性があり、取得されていた情報は調査中。取引システムはホームページとは別の環境で運用しており、侵害や不正ログイン・不正取引は確認されていない。ホームページは別環境に再構築して再開し、キャンペーン申込フォームなど一部機能を停止している。
+sources:
+  - title: トレイダーズ証券 【重要】「みんなのFX」ならびに「LIGHT FX」のホームページへの不正アクセスによるお客様情報の漏えいの可能性に関するお詫びとお知らせ（PDF）
+    url: https://min-fx.jp/pdf/20261221-security-notice.pdf
+  - title: トレイダーズ証券 【重要】当社ホームページへの不正アクセスおよび緊急メンテナンスについて（PDF）
+    url: https://min-fx.jp/pdf/20261219-maintenance.pdf
+checklist:
+  - text: 同社を装った不審なメールやSMSのURLを開かず、ブックマークや公式アプリからログインする

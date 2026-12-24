@@ -1,0 +1,23 @@
+organization: Hamee株式会社
+services:
+  - iFace公式サイト（日本）
+industry: 小売・EC
+country: JP
+date_announced: 2026-12-17
+affected_count: 267982
+count_note: メールアドレス単位で267,982件
+cause: third_party
+root_cause: iFace公式サイトで利用するYotpo社のシステムが第三者の不正アクセスを受けた
+vendor:
+  name: Yotpo Inc.
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 購入履歴
+summary: Hameeは、モバイルアクセサリーブランド「iFace」の日本公式サイトで利用しているYotpo社のシステム「Yotpo」が第三者の不正アクセスを受け、顧客の個人情報267,982件（メールアドレス単位）が漏えいしたと公表した。12月13日にYotpo社から報告を受け、16日の照合で自社の顧客情報が含まれることを確認した。項目は氏名、メールアドレス、電話番号、注文番号、注文日時、購入商品名で、決済情報やパスワードは含まれない。注文番号や商品名を示して同社を名乗る連絡も偽物の可能性があるとして注意を呼びかけた。
+sources:
+  - title: Hamee 公式発表 iFace公式サイトで利用している外部サービスへの不正アクセスによるお客様情報漏えいに関するお詫びとお知らせ
+    url: https://hamee.co.jp/news/Wjwfod24
+checklist:
+  - text: 注文番号や購入商品名を示してiFace・Hameeを名乗るメールやSMSでも、記載のURLを開かず公式サイトで確認する

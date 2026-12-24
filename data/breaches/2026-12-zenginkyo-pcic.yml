@@ -28,5 +28,7 @@ sources:
     url: https://www.nikkei.com/article/DGXZQOUB10COR0Q6A211C2000000/
   - title: 朝日新聞 12.4万人分の情報漏洩の可能性、全銀協会長が謝罪「深くおわび」
     url: https://www.asahi.com/articles/ASVDK3JLLVDKULFA00BM.html
+  - title: ScanNetSecurity 全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに不正アクセス
+    url: https://scan.netsecurity.ne.jp/article/2026/12/23/57142.html
 checklist:
   - text: 全銀協・個信センターや金融機関を装った不審なメール、SMS、電話、郵便物に応じない
