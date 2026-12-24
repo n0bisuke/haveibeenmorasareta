@@ -32,6 +32,8 @@ sources:
     url: https://news.yahoo.co.jp/articles/2ff1b90d3bcb6e345c8cbb56839454ee07e22d01
   - title: 北海道新聞（47NEWS）
     url: https://www.47news.jp/15256750.html
+  - title: 日経クロステック 北海道4市町で住民情報漏洩の恐れ 知らぬ間に再委託、データ残存
+    url: https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401547/
 checklist:
   - text: 市役所や委託業者を名乗る不審な電話・郵便・メールに注意する
   - text: 要支援者情報の登録者は家族と情報を共有し、不審な訪問に応じない

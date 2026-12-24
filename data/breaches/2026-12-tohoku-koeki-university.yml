@@ -1,0 +1,23 @@
+organization: 公立大学法人東北公益文科大学
+industry: 人材・教育
+country: JP
+org_type: university
+prefecture: 山形県
+date_occurred: 2026-11-05
+date_announced: 2026-12-22
+affected_count: null
+count_note: 学生の個人情報を含むメール4,178通（人数は公表されていない）
+cause: unauthorized_access
+root_cause: 教員が個人で取得した外部のメールアカウントと端末等が不正アクセスを受けた
+data_types:
+  - メールアドレス
+  - メッセージ・チャット履歴
+  - 保存データ（写真・文書等）
+summary: 東北公益文科大学は、教員が個人で取得した外部のメールアカウントへの不正アクセスにより、その教員が過去に大学のアカウントで送受信したメールの情報が外部へ流出した可能性があると公表した。11月5日にこの外部アカウントから不審メール5件が送信され、教員に確認したところ端末等への不正アクセスが判明した。流出した可能性があるのは学生の個人情報を含むメール4,178通で、メールアドレス、本文、添付資料などが含まれる。公表時点で流出や被害の連絡は受けていないとしている。該当する関係者には説明と謝罪を行い、教職員に個人情報とアカウント情報の管理徹底を周知する。
+sources:
+  - title: 東北公益文科大学 不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ（PDF）
+    url: https://www.koeki-u.ac.jp/uploaded/library/20261222_apology.pdf
+  - title: NHK 東北公益大 学生個人情報流出か 教員メール不正アクセス 山形
+    url: https://news.web.nhk/newsweb/na/nd-20261224de96888
+checklist:
+  - text: 大学や教員を名乗る不審なメールの添付ファイルやURLを開かない

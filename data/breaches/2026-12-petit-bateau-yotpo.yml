@@ -1,0 +1,20 @@
+organization: プチバトー・ジャパン株式会社
+services:
+  - プチバトー公式オンラインストア（マーケティングツール「Yotpo」）
+industry: 小売・EC
+country: JP
+date_announced: 2026-12-15
+affected_count: 211897
+count_note: 211,897件（漏えいの可能性）
+cause: third_party
+root_cause: マーケティングツールを運営するYotpo社が管理するシステムが第三者の不正アクセスを受けた
+vendor:
+  name: Yotpo Inc.
+data_types:
+  - メールアドレス
+  - 氏名
+  - 電話番号
+summary: 子ども服ブランドのプチバトーは、サービス運営のため情報を連携していたYotpo社のマーケティングツール「Yotpo」のシステムが第三者の不正アクセスを受け、顧客のメールアドレス、氏名、電話番号211,897件が漏えいした可能性があると公表した。12月13日付のYotpo社の報告で判明した。クレジットカードなどの決済情報やパスワードは含まれない。自社の会員情報システムへの不正アクセスは確認されておらず、対象者には12月15日以降に個別に連絡している。
+sources:
+  - title: プチバトー 公式発表 「Yotpo」への不正アクセスに伴う情報漏えいに関するお知らせ
+    url: https://www.petit-bateau.co.jp/pages/info20261213

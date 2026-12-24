@@ -1,0 +1,28 @@
+organization: 株式会社Misumi
+services:
+  - 会員アプリ「Misumi Car Life Support」
+industry: エネルギー・インフラ
+country: JP
+date_occurred: 2026-12-08
+date_announced: 2026-12-23
+affected_count: null
+count_note: 件数は公表されていない。外部に取得されたかどうかは調査中
+cause: third_party
+root_cause: 会員アプリのシステムの運営・管理を委託するデータバンクの顧客情報連携システムが不正アクセスを受けた
+vendor:
+  name: データバンク株式会社
+data_types:
+  - 氏名
+  - 電話番号
+  - メールアドレス
+  - 車両情報
+summary: 鹿児島のMisumiは、会員アプリ「Misumi Car Life Support」のシステムの運営・管理を委託するデータバンクが第三者の不正アクセスを受け、顧客の個人情報が取得された可能性があると12月17日に報告を受けたと公表した。対象はDr.Driveセルフ国分店、Dr.Driveセルフ青葉町店、セルフ小林SS、セルフアクアドーム前SSの4店舗で、システムでは氏名、電話番号、メールアドレス、車両情報などを扱っていた。データバンクは12月8日に顧客情報連携システムへの不審なアクセスを確認して外部からの接続を遮断した。同社によるとクレジットカード情報は含まれない。2026年11月に公表されたミスミ（KARTE経由）の事案とは別の会社・別の事案。
+sources:
+  - title: 株式会社Misumi 当社外部委託先システムへの不正アクセスに関するお詫びとお知らせ
+    url: https://kk-misumi.jp/archives/16143
+  - title: データバンク株式会社 当社システムへの不審なアクセスに関するお詫びとお知らせ
+    url: https://www.databank-net.co.jp/notice-20261214.php
+  - title: セキュリティ対策Lab データバンクに不正アクセス、ガソリンスタンドの会員アプリで個人情報漏洩の恐れ Misumi・北日本エネルギーに影響
+    url: https://rocket-boys.co.jp/security-measures-lab/databank-misumi-kitanihon-energy-app-data-breach-20261223/
+checklist:
+  - text: ガソリンスタンドや車検・点検の案内を装った不審なメール・SMS・電話に注意し、利用店舗の公式窓口で確認する

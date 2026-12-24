@@ -1,0 +1,27 @@
+organization: 公益財団法人JKA
+services:
+  - KEIRIN.JP（競輪公式投票CTC）
+  - 車両情報システム（2022VIS）
+industry: エンタメ・スポーツ
+country: JP
+org_type: public_org
+prefecture: 東京都
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_announced: 2026-12-24
+affected_count: null
+count_note: 件数・項目は調査中（競輪公式投票CTC会員の顧客情報が漏えいの可能性）
+cause: unauthorized_access
+root_cause: 競輪の基幹システム「車両情報システム（2022VIS）」の一部サーバーが外部から不正アクセスを受けた
+summary: 競輪とオートレースを振興するJKAは、競輪の基幹システムである車両情報システム（2022VIS）の一部のサーバーが外部から不正アクセスを受け、競輪オフィシャルサイト「KEIRIN.JP」の競輪公式投票CTC会員の顧客情報が漏えいした可能性があると公表した。12月24日に予定していた全国8場の全開催を中止して25日に順延し、調査のためKEIRIN.JPのサービスを停止した。漏えいの範囲と影響はシステムの構築メーカーと連携して調査している。投票サービスのチャリロトが10月に公表した事案とは別のシステムの事案。
+sources:
+  - title: JKA 公式発表 12月24日の開催順延および車両情報システムサーバーへの不正アクセスによる情報漏洩の可能性に関するお知らせについて
+    url: https://www.keirin-autorace.or.jp/NEWS/20261224.html
+  - title: ITmedia NEWS 競輪の基幹システムに不正アクセス、24日の全レース中止　「競輪公式投票CTC」会員情報流出か
+    url: https://www.itmedia.co.jp/news/article/2612/24/2000004368/
+  - title: Impress Watch 競輪の基幹システムに不正アクセス　24日は全開催中止
+    url: https://www.watch.impress.co.jp/docs/news/2167624.html
+  - title: テクノエッジ 競輪、不正アクセスで12月24日の全8開催を中止　公式サイト「KEIRIN.JP」も停止、投票会員の顧客情報が漏えいの可能性
+    url: https://www.techno-edge.net/article/2026/12/24/6138.html
+checklist:
+  - text: JKAや競輪の投票サービスを装った不審なメール・SMSに注意し、記載のURLからログインしない
