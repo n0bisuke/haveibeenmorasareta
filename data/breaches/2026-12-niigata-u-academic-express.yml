@@ -1,0 +1,25 @@
+organization: 国立大学法人新潟大学
+services:
+  - スーパー英語 Academic Express 3
+industry: 人材・教育
+country: JP
+org_type: university
+prefecture: 新潟県
+date_occurred: 2026-12-09
+date_announced: 2026-12-25
+affected_count: 25027
+count_note: 漏えいのおそれがある利用者アカウントの総数（在学生・教職員・卒業生等）。流出は未確認
+cause: third_party
+root_cause: 提供事業者エル・インターフェースの英語学習システムのサーバーが、システムの脆弱性を悪用され不正アクセスを受けた
+vendor:
+  name: 株式会社エル・インターフェース
+data_types:
+  - 会員ID
+  - 氏名
+  - メールアドレス
+summary: 学生らに提供している英語学習システム「スーパー英語 Academic Express 3」が外部から不正アクセスを受け、利用者の個人情報が漏えいしたおそれがあると公表した。12月9日〜10日にシステムの脆弱性を悪用した不正アクセスがあり、提供事業者のエル・インターフェースは10日からサービスを停止した。データベースから情報が読み出された痕跡は確認されていないが、漏えいの可能性を完全には否定できないとしている。対象は在学生・教職員・卒業生等の利用者アカウント25,027件のログインID、氏名（漢字・ローマ字）、メールアドレス、所属学部・学科。
+sources:
+  - title: 新潟大学 「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて
+    url: https://www.niigata-u.ac.jp/news/2026/1312237
+checklist:
+  - text: 新潟大学やエル・インターフェースを装ったメールのURLや添付ファイルを開かず、ID・パスワードを入力しない

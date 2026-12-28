@@ -1,0 +1,26 @@
+organization: 神奈川大学
+services:
+  - MNS認証基盤システム
+industry: 人材・教育
+country: JP
+org_type: university
+prefecture: 神奈川県
+date_occurred: 2026-10-25
+date_announced: 2026-11-09
+affected_count: null
+count_note: 件数は未公表
+cause: unauthorized_access
+root_cause: 認証基盤システムのサーバーに不正侵入された。侵入経路は未公表
+data_types:
+  - 氏名
+  - アカウント名
+  - パスワード（保管形式不明）
+  - メールアドレス
+summary: 本学サーバーへの不正アクセスにより、MNSアカウントの氏名、ID、パスワード、メールアドレスが外部に漏えいした可能性があると公表した。10月25日の認証基盤システムの通信記録の監査で不正な侵入の形跡を確認し、該当サーバーと学外との通信を遮断した。学外からのメール、VPN接続、ポータルなどの利用を停止し、パスワードの一斉変更と認証基盤システムの更新を行った。jindai.jpのパスワードは漏えいしていない。12月25日に、必要な安全対策が完了したと公表した。
+sources:
+  - title: 神奈川大学 個人情報漏洩に関するお詫びとお知らせ（アーカイブ）
+    url: https://web.archive.org/web/20261125161633/https://www.kanagawa-u.ac.jp/news/article0101_04968
+  - title: 神奈川大学 本学サーバーへの不正アクセスによる個人情報漏洩に関する対応完了のお知らせ
+    url: https://www.kanagawa-u.ac.jp/news/article0101_05364
+checklist:
+  - text: MNSアカウントと同じパスワードを他のサイトで使っている場合は変更する

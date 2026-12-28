@@ -1,0 +1,21 @@
+organization: 株式会社finetrack
+services:
+  - ブランドサイト「finetrack.com」
+industry: [製造, 小売・EC]
+country: JP
+date_occurred: 2026-12-01
+date_announced: 2026-12-15
+affected_count: 183
+count_note: 2016年当時に作成したメディア関係者向けメーリングリスト
+cause: unauthorized_access
+root_cause: ブランドサイトが海外から大量の攻撃を受け、公開領域に置いていたファイルが不正にダウンロードされた
+data_types:
+  - 氏名
+  - メールアドレス
+  - 取引先情報
+summary: ブランドサイト「finetrack.com」が第三者の不正アクセスを受け、インターネット上の公開領域に置いていたファイルが不正にダウンロードされたと公表した。12月1日にサーバー管理会社から不正ログインなどを試みるアクセスを検知したと連絡があり、アクセスログの解析で海外の複数のコンピューターからの大量の攻撃とファイルの窃取の痕跡を確認した。翌2日、窃取されたファイルに2016年当時のメディア関係者のメーリングリスト183件（氏名、メールアドレス、法人名）が含まれていることを確認し、ファイルを削除した。
+sources:
+  - title: finetrack 【お詫び】ブランドサイトへの不正アクセスによる取引先様個人情報の漏えいについて
+    url: https://www.finetrack.com/news/post-107292/
+  - title: ScanNetSecurity 2016年当時のメディア関係者メーリングリストの情報が漏えい ～ finetrackブランドサイトに不正アクセス
+    url: https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html

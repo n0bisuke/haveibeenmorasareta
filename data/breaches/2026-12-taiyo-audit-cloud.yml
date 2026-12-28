@@ -1,0 +1,25 @@
+organization: 太陽有限責任監査法人
+group: グラント・ソントン
+services:
+  - 監査業務で利用する外部クラウドサービス
+industry: 団体・その他
+country: JP
+date_occurred: 2026-12-12
+date_announced: 2026-12-25
+affected_count: 70000
+count_note: 約7万件（報道による。被監査会社6社に関係する資料に記載された個人情報）
+cause: unauthorized_access
+root_cause: クラウドサービスへのログインに使う外部組織のID連携基盤が侵害され、認証情報を不正取得されて悪用された
+attack_methods:
+  - stolen_credentials
+data_types:
+  - 氏名
+  - 住所
+  - 従業員情報
+  - 取引先情報
+summary: 太陽有限責任監査法人は、利用する外部クラウドサービスの一部に12月12日から13日にかけて第三者の不正アクセスがあり、監査の過程で入手した被監査会社6社に関係する情報が外部に流出したと公表した。ログインに使う外部組織のID連携基盤が不正アクセスを受けて認証情報を取得され、それを悪用してクラウド上のファイルがダウンロードされた。流出した情報には氏名、住所、給与情報などの個人情報が含まれ、被監査会社の財務・会計情報なども含まれる可能性がある。報道によると個人情報は約7万件。ネット上への公開は確認されていない。
+sources:
+  - title: 太陽有限責任監査法人 不正アクセスによる情報漏えいに関するお詫びとお知らせ
+    url: https://www.grantthornton.jp/news-topics/assurance/20261225/
+  - title: 日本経済新聞 太陽監査法人、監査先6社の情報漏洩　氏名や住所など約7万件
+    url: https://www.nikkei.com/article/DGXZQOUB252GH0V21C26A2000000/

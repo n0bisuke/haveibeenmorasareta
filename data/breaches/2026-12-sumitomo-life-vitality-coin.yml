@@ -1,0 +1,24 @@
+organization: 住友生命保険相互会社
+services:
+  - Vitality
+  - Vitalityコイン専用サイト
+industry: 金融・保険
+country: JP
+date_occurred: 2026-12-20
+date_announced: 2026-12-25
+affected_count: 29000
+count_note: 約2.9万人。うち約9,000人のVitalityコインが電子マネーギフト等に不正交換された（原状回復済み）
+cause: third_party
+root_cause: システム開発・保守の委託先で、Vitalityコイン専用サイトのログイン認証機能に不正アクセスを受けた
+data_types:
+  - 会員ID
+  - 資産・取引情報
+  - 利用履歴
+summary: Vitalityコイン専用サイトのシステム開発・保守を委託する企業で不正アクセスが発生し、Vitality健康プログラムの現在・過去の加入者約2.9万人のVitality会員番号、コイン残高、交換履歴（交換日時・金額・交換先・ギフトコード）が漏えいしたと公表した。12月20日にログイン認証機能への不正アクセスを確認してサイトを停止した。うち約9,000人のコインが電子マネーギフト等に不正交換されたが、すべて原状回復した。サイトには氏名、住所、電話番号、カード情報は保有していない。委託先の名称は公表されていない。11月に公表したNTTデータ経由の事案とは別の事案。
+sources:
+  - title: 住友生命 委託先システムへの不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ
+    url: https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html
+  - title: 日本経済新聞 健康増進サービスで情報漏洩 専用コインで一時不正交換
+    url: https://www.nikkei.com/article/DGXZQOUB254VN0V21C26A2000000/
+checklist:
+  - text: 住友生命を装ったメール・SMS・電話でパスワードや暗証番号を伝えない

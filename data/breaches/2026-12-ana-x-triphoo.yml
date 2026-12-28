@@ -1,0 +1,37 @@
+organization: ANA X株式会社
+group: ANAグループ
+services:
+  - ANAトラベラーズ海外ツアー
+industry: 旅行
+country: JP
+date_occurred: 2026-12-02
+date_announced: 2026-12-24
+affected_count: 24800
+count_note: 約24,800名（2023年8月24日〜2026年12月8日に申し込んだ顧客。うちANAマイレージクラブ会員約14,800名）
+cause: third_party
+root_cause: 海外ツアーの企画・手配に使うUSAELの「TRIPHOO」のソフトウェアの脆弱性を突かれ不正アクセスされた
+attack_methods:
+  - known_vulnerability
+vendor:
+  name: 株式会社USAEL
+data_types:
+  - 氏名
+  - 生年月日
+  - 性別
+  - 住所
+  - 電話番号
+  - メールアドレス
+  - パスポート番号
+  - 利用履歴
+  - 会員ID
+  - パスワード（ハッシュ化・暗号化済み）
+summary: ANA Xは、「ANAトラベラーズ海外ツアー」の企画・手配に利用しているシステムが第三者の不正アクセスを受け、予約情報の一部が漏えいしたと公表した。対象は2023年8月24日から2026年12月8日に申し込んだ約24,800名で、氏名、生年月日、性別、住所、電話番号、メールアドレス、パスポート番号、航空券番号、旅程。ANAマイレージクラブ会員約14,800名はお客様番号と暗号化されたAMCパスワード（数字4桁）も含み、パスワードはリセット済み。クレジットカード情報は含まれない。報道によると、システムはUSAELの「TRIPHOO」。海外ツアーの全サービスを停止している。
+sources:
+  - title: ANA X （お詫び）ANAトラベラーズ海外ツアーシステムへの不正アクセスに伴うお客様情報の漏えいについて
+    url: https://www.ana.co.jp/ja/jp/special-notice/001658.html
+  - title: TRAICY ANA X、海外ツアーのシステムに不正アクセス　約24,800人の予約情報が漏えい、パスポート番号も
+    url: https://www.traicy.com/posts/20261224401677/
+  - title: 読売新聞オンライン ＡＮＡに不正アクセス、海外ツアー申し込んだ顧客２万４８００人の個人情報漏えい
+    url: https://www.yomiuri.co.jp/economy/20261224-GYT1T00166/
+checklist:
+  - text: ANAグループを装った不審なメールやSNS広告のURLにアクセスせず、個人情報を入力しない

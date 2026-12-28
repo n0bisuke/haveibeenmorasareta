@@ -1,0 +1,22 @@
+organization: TISI株式会社
+group: TISインテックグループ
+services:
+  - Dialog Play
+industry: IT・通信
+country: JP
+date_occurred: 2026-12-18
+date_announced: 2026-12-25
+affected_count: 1500
+count_note: 約1,500件と想定。調査継続中
+cause: unauthorized_access
+root_cause: AI搭載型チャットボット作成サービス「Dialog Play」が第三者による不正アクセスを受けた（原因は調査中）
+data_types:
+  - 氏名
+  - メールアドレス
+  - メッセージ・チャット履歴
+summary: AI搭載型チャットボット作成サービス「Dialog Play」が不正アクセスを受け、個人情報を含む情報が漏えいしたと公表した。漏えいしたのは、導入企業・団体の担当者のログイン情報（氏名、メールアドレス）、外部システムと連携するためのAPIキー、チャットボットとエンドユーザーの会話履歴の一部で、会話履歴には利用形態により個人情報を含む。件数は約1,500件と想定している。12月18日に検知して通信を遮断し、サービス全体を停止した。23日に会話ログの一部に個人情報が含まれることを確認し、24日に個人情報保護委員会へ報告した。
+sources:
+  - title: TISI 当社サービス「Dialog Play」への不正アクセスによる個人情報を含む情報の漏えいについて
+    url: https://www.tisi.jp/documents/jp/news/2026/tisi_info/20261225_1.pdf
+  - title: 日本経済新聞 TISIのAIチャット作成基盤、不正アクセスで約1500件情報漏洩か
+    url: https://www.nikkei.com/article/DGXZQOUC188I50Y6A211C2000000/

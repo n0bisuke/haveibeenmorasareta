@@ -1,0 +1,29 @@
+organization: CADA株式会社
+group: メディカル・データ・ビジョン
+services:
+  - CADA払い（医療費支払支援サービス）
+industry:
+  - 金融・保険
+  - 医療
+country: JP
+date_occurred: 2026-12-15
+date_announced: 2026-12-18
+affected_count: 8166
+count_note: 漏えいの可能性がある人数。全員の情報の持ち出しが確認されたわけではない。第三者が取得した情報の範囲は調査中
+cause: unauthorized_access
+root_cause: CADA社が管理するWebサーバーが不正アクセスを受け不審なプログラムが稼働。侵入経路・原因は調査中
+data_types:
+  - 氏名
+  - 住所
+  - 資産・取引情報
+  - 契約情報
+summary: メディカル・データ・ビジョンは、100％子会社で医療費の後払い・分割払いを支援する「CADA払い」を提供するCADA株式会社の管理するWebサーバーが第三者の不正アクセスを受け、サーバー上の個人情報が閲覧可能な状態にあったため、8,166人分の個人情報が漏えいしたものとして対応していると公表した。対象は氏名、住所、医療機関への支払日付・金額などで、マイナンバー、クレジットカード情報、診療情報は保有していないとしている。12月15日にサーバーの応答速度の異常な低下から不審なプログラムの稼働を発見し、16日に外部との通信を遮断した。対象サービスは一時停止し、影響を受けた可能性のある利用者には年内に文書を郵送するとしている。
+sources:
+  - title: メディカル・データ・ビジョン CADA社への不正アクセスおよび個人情報漏えいに関するご報告
+    url: https://www.mdv.co.jp/press/2026/detail_2772.html
+  - title: セキュリティ対策Lab 医療費後払いサービス「CADA払い」にサイバー攻撃、8,166人の個人情報漏洩の恐れ　加東市民病院や山梨県の事業にも影響
+    url: https://rocket-boys.co.jp/security-measures-lab/cada-medical-payment-cyberattack-data-breach-8166-kato-yamanashi-202612/
+checklist:
+  - text: CADA社や医療機関を装った不審な連絡・請求に応じず、公式の窓口に確認する
+    url: https://www.mdv.co.jp/press/2026/detail_2772.html
+    link_title: CADA社への不正アクセスに関するご報告
