@@ -1,0 +1,25 @@
+organization: 山口県周南市
+services:
+  - 市立中学校
+industry:
+  - 行政
+  - 人材・教育
+country: JP
+org_type: local_gov
+prefecture: 山口県
+date_occurred: 2026-10-29
+date_announced: 2026-11-17
+affected_count: 360
+count_note: 当該校の生徒・教員約360名
+cause: lost_device
+root_cause: 中学校の職員が使用禁止の私物USBメモリ（パスワード・暗号化なし）を共用パソコンで使った後に校内で紛失した
+data_types:
+  - 氏名
+  - 従業員情報
+  - 保存データ（写真・文書等）
+summary: 山口県周南市教育委員会は、市立中学校の職員が個人情報を保存した私物のUSBメモリを10月29日に校内で紛失したと公表した。生徒・教員約360名分の生徒の氏名、学年、組、出席番号、教員の氏名のほか、学校行事などで撮影した写真データ約150枚と校内刊行物が保存され、パスワードや暗号化はなかった。校内を捜索したが見つかっておらず、外部者の立ち入りや敷地外への持ち出しは確認されていないことから、誤ってごみと一緒に廃棄された可能性が高いとしている。
+sources:
+  - title: 周南市 市立中学校における個人情報（生徒の氏名等）が保存されたＵＳＢメモリの紛失について(お詫び）
+    url: https://www.city.shunan.lg.jp/soshiki/58/155109.html
+  - title: Security NEXT 生徒の個人情報含む私物USBメモリを紛失 - 周南市
+    url: https://www.security-next.com/194287

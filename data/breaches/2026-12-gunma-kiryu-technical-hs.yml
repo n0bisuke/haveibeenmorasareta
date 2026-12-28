@@ -1,0 +1,23 @@
+organization: 群馬県立桐生工業高等学校
+services:
+  - 修学旅行の引率教員用グループチャット
+industry: 人材・教育
+country: JP
+org_type: university
+prefecture: 群馬県
+date_occurred: 2026-12-02
+date_announced: 2026-12-23
+affected_count: 555
+count_note: 2学年生徒145名と保護者等410名。外部の7名から閲覧された形跡あり
+cause: misconfiguration
+root_cause: 引率教員の連絡用に開設したメッセージアプリの公開型グループチャットの設定を誤り、外部から閲覧できる状態だった
+data_types:
+  - 氏名
+  - 電話番号
+  - 保存データ（写真・文書等）
+summary: 群馬県教育委員会は、県立桐生工業高校で2学年の修学旅行の引率教員の連絡手段として開設したメッセージアプリの公開型グループチャットの設定を誤り、12月2日から10日まで外部から閲覧できる状態だったと公表した。2学年全生徒145名のクラス・出席番号・氏名、緊急連絡先として登録した保護者等410名の氏名・続柄・電話番号、生徒2名が映った画像1枚が漏えいした可能性があり、外部の7名から閲覧された形跡が確認された。二次被害の報告はない。
+sources:
+  - title: 群馬県 県立高校における個人情報の漏えいについて（高校教育課）
+    url: https://www.pref.gunma.jp/site/houdou/788138.html
+  - title: 上毛新聞 システム設定ミス　群馬県立高2校で個人情報漏えい
+    url: https://www.jomo-news.co.jp/articles/-/1093773

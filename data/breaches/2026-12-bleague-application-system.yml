@@ -1,0 +1,26 @@
+organization: 公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ
+services:
+  - B.LEAGUE 申請関連業務システム
+industry: エンタメ・スポーツ
+country: JP
+org_type: public_org
+prefecture: 東京都
+date_occurred: 2026-11-15
+date_announced: 2026-12-24
+affected_count: 1169
+count_note: 所属クラブや取引先93社のシステム利用担当者。別に申請データも流出
+cause: vulnerability
+root_cause: 委託先が構築した申請関連業務システムのプログラムの脆弱性を悪用され、ネットワーク内部に侵入された
+vuln_target: business_tool
+data_types:
+  - 氏名
+  - メールアドレス
+  - 住所
+  - 電話番号
+  - 取引先情報
+summary: B.LEAGUEとBクラブ、取引先との申請関連業務に使うシステムが不正アクセスを受け、システム利用担当者の個人情報を含む業務データの一部が流出したと公表した。11月15日〜16日に委託先が構築したシステムのプログラムの脆弱性を悪用されて侵入され、12月7日〜8日にアカウント情報と申請データなどが外部へ送信された。流出したのは所属クラブや取引先93社の1,169人分の氏名、メールアドレス、企業名と、氏名、住所、電話番号、部署名などを含む申請データ。12月11日に確認してシステムを停止した。ファン・ブースターの個人情報の漏えいはない。
+sources:
+  - title: B.LEAGUE B.LEAGUEが運用する申請関連業務システムへの不正アクセスおよび情報流出について
+    url: https://www.bleague.jp/news_detail/id=669331
+  - title: Security NEXT 業務システムから取引先の個人情報が流出 - B.LEAGUE
+    url: https://www.security-next.com/194719

@@ -1,0 +1,28 @@
+organization: 株式会社九州フィナンシャルグループ
+group: 九州フィナンシャルグループ
+services:
+  - KFGグループアルムナイ・キャリア登録
+industry: 金融・保険
+country: JP
+org_type: regional_bank
+prefecture: 熊本県
+date_announced: 2026-12-25
+affected_count: 178
+count_note: アルムナイ登録・キャリア登録者。対象項目は入力状況により異なる
+cause: third_party
+root_cause: アルムナイ・キャリア登録の運営に使うTalentXの「MyTalent CRM」が第三者による不正アクセスを受けた
+vendor:
+  name: 株式会社TalentX
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 生年月日
+summary: アルムナイ登録とキャリア登録の運営に使っていたTalentXの採用候補者管理サービス「MyTalent CRM」が第三者による不正アクセスを受け、登録者178人の氏名、メールアドレス、電話番号、生年月日、職務経歴などが外部に漏えいしたと公表した。TalentXから報告を受けて登録サービスの利用を停止し、対象者に個別に連絡する。同日、ホームページの運用に使うTOPPANのホスティングサービスも12月16日に不正アクセスを受けてホームページを緊急停止したと公表したが、こちらは顧客情報の漏えいはないとしている。
+sources:
+  - title: 九州フィナンシャルグループ 当社アルムナイ登録およびキャリア登録をされた方の個人情報漏えいについて
+    url: https://www.kyushu-fg.co.jp/cmn_sorry/pdf/News1225_2.pdf
+  - title: ニッキン 九州FG、外部2社への不正アクセスで被害 HP停止、178人の個人情報漏えい
+    url: https://www.nikkinonline.com/article/451266
+checklist:
+  - text: 九州フィナンシャルグループやグループ会社を装った不審なメール・SMS・電話に注意する

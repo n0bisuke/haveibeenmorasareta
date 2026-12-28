@@ -1,0 +1,24 @@
+organization: 株式会社コロプラ
+services:
+  - 業務用端末
+industry: [IT・通信, エンタメ・スポーツ]
+country: JP
+date_occurred: 2026-12-08
+date_announced: 2026-12-15
+affected_count: 146
+count_note: 流出したファイル名に含まれていた従業員の氏名など146件。ゲーム利用者の情報は含まれない
+cause: third_party
+root_cause: SaaS管理サービス「ジョーシス」への不正アクセスで窃取された認証情報が使われ、業務用端末で不正なプログラムが実行された
+attack_methods:
+  - stolen_credentials
+vendor:
+  name: ジョーシス株式会社
+data_types:
+  - 氏名
+  - 従業員情報
+summary: 一部の業務用端末で、ジョーシス株式会社が提供する外部サービス「ジョーシス」への不正アクセスで窃取された認証情報が使われ、特定の情報を取得する不正なプログラムが実行されたことを12月8日に確認し、調査の結果、一部の情報が社外に流出したと公表した。流出したのは主に社内で使っていたファイルの名称の一部で、従業員の氏名など146件が含まれていた。ファイルの内容は流出しておらず、ゲームサービスの利用者の情報も含まれない。該当者には個別に連絡する。
+sources:
+  - title: コロプラ 一部の業務用端末への不正アクセスについて
+    url: https://colopl.co.jp/news/other/2026121502.php
+  - title: ScanNetSecurity コロプラの業務用端末に不正アクセス、「ジョーシス」で窃取された認証情報が用いられる
+    url: https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html

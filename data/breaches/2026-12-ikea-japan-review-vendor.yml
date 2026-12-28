@@ -1,0 +1,24 @@
+organization: イケア・ジャパン株式会社
+group: Ingkaグループ
+services:
+  - IKEA Family
+  - 商品レビュー
+industry: 小売・EC
+country: JP
+date_announced: 2026-12-25
+affected_count: 2880000
+count_note: 約288万人（2024年8月31日以前に商品レビュー依頼メールを受け取ったIKEA Familyメンバー。漏えいの可能性）
+cause: third_party
+root_cause: 商品レビューの管理を委託している外部サービス提供会社が不正アクセスを受けた（委託先名は未公表）
+data_types:
+  - 氏名
+  - メールアドレス
+  - 購入履歴
+summary: イケア・ジャパンは、顧客の商品レビューの管理を委託している外部サービス提供会社で不正アクセスが発生し、日本国内の顧客約288万人の個人情報が漏えいした可能性があると公表した。対象は2024年8月31日以前に商品レビュー依頼のメールを受け取ったメンバーシップクラブ「IKEA Family」のメンバーで、項目は氏名またはニックネーム、メールアドレス、レビューを依頼した商品の注文情報。住所、電話番号、生年月日、ログインパスワード、クレジットカード情報は含まれない。委託先の名称は公表していない。委託先と連携して影響範囲を調査し、関係当局への報告と対象者への連絡を進めている。
+sources:
+  - title: イケア・ジャパン 外部委託先への不正アクセスに伴うお客さま情報漏えいのお詫びとお知らせ
+    url: https://www.ikea.com/jp/ja/newsroom/corporate-news/20261225-data-breach-announce-pub97f63c00/
+  - title: ITmedia NEWS イケア、約288万人の会員情報漏えいの可能性　委託先に不正アクセス
+    url: https://www.itmedia.co.jp/news/article/2612/28/2000004451/
+checklist:
+  - text: イケアを装った注文・返金・配送に関する不審なメールやSMSのリンクを開かない
