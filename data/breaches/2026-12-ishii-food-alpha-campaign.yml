@@ -1,0 +1,26 @@
+organization: 石井食品株式会社
+services:
+  - おつまみの流儀キャンペーン
+industry: 食品
+country: JP
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_occurred: 2026-12-16
+date_announced: 2026-12-28
+affected_count: null
+count_note: LINEで応募・当選した人の一部。対象者は特定中。はがき応募は対象外
+cause: third_party
+root_cause: キャンペーン運営を委託する株式会社アルファのキャンペーンシステムが第三者から不正アクセスを受けた
+vendor:
+  name: 株式会社アルファ
+data_types:
+  - 氏名
+  - 郵便番号
+  - 住所
+  - 電話番号
+  - メールアドレス
+  - 連携サービスID
+summary: キャンペーン運営業務を委託している株式会社アルファのキャンペーンシステムが12月16日に第三者の不正アクセスを受け、9月1日〜10月31日に実施した「おつまみの流儀キャンペーン」にLINEで応募・当選した人の一部の個人情報が漏えいした可能性があると公表した。対象となりうるのは氏名、ふりがな、郵便番号、住所、電話番号、LINE連携の識別子、メールアドレス。応募者の個人情報は全てアルファが取得・管理しており、石井食品は保有していない。はがき応募者は対象外で、クレジットカード情報は取得していない。対象者を特定でき次第、個別に連絡する。実施中の「受験メシキャンペーン」は別システムで影響はないとしている。
+sources:
+  - title: 石井食品 当社キャンペーン運営業務委託先における個人情報漏えいに関するお知らせとお詫び
+    url: https://www.ishiifood.co.jp/news/p17655/

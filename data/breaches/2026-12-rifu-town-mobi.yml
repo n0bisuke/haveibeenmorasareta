@@ -1,0 +1,24 @@
+organization: 宮城県利府町
+services:
+  - 利府町版mobi（AIオンデマンド交通）
+industry: 行政
+country: JP
+org_type: local_gov
+prefecture: 宮城県
+date_occurred: 2026-12-16
+date_announced: 2026-12-28
+affected_count: 1
+count_note: 町内の利用者1件
+cause: third_party
+root_cause: 町が導入するAIオンデマンド交通「mobi」の予約システムを運営するWILLERS社が第三者から不正アクセスを受けた
+vendor:
+  name: WILLERS PTE. LTD.
+  group: WILLERグループ
+data_types:
+  - メールアドレス
+  - 会員ID
+  - 契約情報
+summary: 町が導入しているAIオンデマンド交通「mobi」の予約システムを管理・運営するWILLER株式会社のグループ会社WILLERS PTE. LTD.が第三者から不正アクセスを受け、町内の利用者1件のメールアドレス、ユーザーID、プラン種別が漏えいしたと公表した。パスワードやクレジットカード情報の漏えい、情報の不正利用は確認されていない。対象者には運営を担うKDDIスマートモビリティ株式会社がおわびと注意喚起の連絡をした。町内のmobiはアクセス制限の強化などの対策を講じたうえで通常どおり運行している。
+sources:
+  - title: 利府町 WILLERS社提供「mobiシステム」に対する不正アクセスによる個人情報漏えいについて
+    url: https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html

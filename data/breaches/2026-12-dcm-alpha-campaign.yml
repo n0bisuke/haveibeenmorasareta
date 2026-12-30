@@ -1,0 +1,24 @@
+organization: DCMホールディングス株式会社
+group: DCMグループ
+services:
+  - DCM＆日本ペットフード共同企画 おこづかいキャンペーン
+industry: 小売・EC
+country: JP
+date_occurred: 2026-12-16
+date_announced: 2026-12-25
+affected_count: 49
+count_note: Web応募者49名。ハガキ応募者は対象外
+cause: third_party
+root_cause: 共同企画先の日本ペットフードがキャンペーン運営を委託した株式会社アルファのシステムが不正アクセスを受けた
+vendor:
+  name: 株式会社アルファ
+data_types:
+  - 氏名
+  - 郵便番号
+  - 住所
+  - 電話番号
+  - メールアドレス
+summary: DCM、DCMニコット、エンチョーの店舗で実施した「DCM＆日本ペットフード共同企画 おこづかいキャンペーン」で、日本ペットフードが運営を委託した株式会社アルファのキャンペーンシステムが不正アクセスを受け、Web応募者49名の個人情報が流出したと公表した。流出した情報は氏名、ふりがな、郵便番号、住所、電話番号、メールアドレス。ハガキでの応募者は対象外で、Web応募の受付は終了し、今後はハガキ応募のみ受け付ける。現時点で情報の不正利用は確認されていない。
+sources:
+  - title: DCMホールディングス キャンペーン運営会社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ
+    url: https://www.dcm-hc.co.jp/news/news_file/file/20261225news.pdf

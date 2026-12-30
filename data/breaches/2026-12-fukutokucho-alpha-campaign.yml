@@ -1,0 +1,20 @@
+organization: 福徳長酒類株式会社
+group: オエノングループ
+services:
+  - 博多の華 1億本突破キャンペーン
+industry: 食品
+country: JP
+date_occurred: 2026-12-16
+date_announced: 2026-12-22
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+affected_count: null
+count_note: 件数は未公表。未使用のQUOカードPayバリューコードの流出と一部不正使用を確認。LINE ID等の個人情報への影響は調査中
+cause: third_party
+root_cause: キャンペーン運営を委託する株式会社アルファのキャンペーンシステムが不正アクセスを受け、賞品コードなどが流出した
+vendor:
+  name: 株式会社アルファ
+summary: 2024年8月1日〜10月31日に実施した「博多の華 1億本突破キャンペーン」の運営委託先である株式会社アルファのキャンペーンシステムが不正アクセスを受け、賞品の未使用分のQUOカードPayバリューコードが流出し、一部が不正使用されたことを確認したと12月22日に公表した。12月28日に内容を更新し、LINE連携の認証情報とLINE ID等の個人情報についても影響が懸念されるとして調査を続けている。
+sources:
+  - title: オエノンホールディングス 外部サービスの不正アクセスに伴う一部情報流出に関するお知らせとお詫び【第一報】（2026年12月28日更新）
+    url: https://www.oenon.jp/news/2026/1222-1.html

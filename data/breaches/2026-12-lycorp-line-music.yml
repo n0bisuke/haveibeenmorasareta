@@ -1,0 +1,29 @@
+organization: LINEヤフー株式会社
+group: LINEヤフーグループ
+services:
+  - LINE MUSIC
+industry: [IT・通信, エンタメ・スポーツ]
+country: JP
+date_occurred: 2026-12-13
+date_announced: 2026-12-28
+affected_count: 15200
+count_note: 日本約1,200人、国外約14,000人。LINE MUSICを利用していない人を含む
+cause: unauthorized_access
+root_cause: 外部サービスなどから入手したとみられるメールアドレスとパスワードでLINE MUSICウェブ版に不正ログインされた
+attack_methods:
+  - credential_stuffing
+data_types:
+  - アカウント名
+  - メールアドレス
+  - 会員ID
+  - 契約情報
+summary: 12月13〜14日、第三者が外部サービスなどから入手したとみられるメールアドレスとパスワードの組み合わせでLINE MUSICウェブ版に不正ログインし、一部ユーザーの情報が閲覧されたと公表した。LINE MUSICを使っていない人は、第三者にアカウントを不正に作られる過程で同じ情報を閲覧された。影響は日本約1,200人、国外約14,000人。閲覧された可能性があるのはLINEの表示名、プロフィール画像のURL、10分間有効の認証情報、内部識別子、有料プランの購入状況、登録メールアドレス。電話番号・住所・決済情報は対象外で、有料プランの不正購入も確認されていない。12月14日に全アカウントでWebログインの2要素認証を適用した。
+sources:
+  - title: LINEヤフー 公式発表 LINE MUSICへの不正ログインに関するお知らせとお詫び
+    url: https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/
+  - title: CNET Japan LINE MUSICで情報漏洩、約1.5万人に影響 利用していない人も被害に
+    url: https://japan.cnet.com/article/35257105
+  - title: Impress Watch LINE MUSICに不正アクセス “使っていない人”も被害
+    url: https://watch.impress.co.jp/docs/news/2168675.html
+checklist:
+  - text: LINEのパスワードを他のサービスと使い回している場合は変更し、Webログインの2要素認証がオンになっているか確認する

@@ -1,0 +1,30 @@
+organization: 株式会社TOKIUM
+services:
+  - TOKIUMインボイス
+  - TOKIUM電子帳簿保存
+industry: IT・通信
+country: JP
+date_occurred: 2026-09-16
+date_announced: 2026-12-30
+affected_count: 470000
+count_note: 9月16日の不正アクセスで取得された請求書送付企業の情報が約47万件（推定値、一覧の行数で重複を含む）。12月20日の不正アクセスでは1万9,930件（11社分。9月分と重複）。請求書受領企業は5,703件分の名称などが取得された
+cause: vulnerability
+root_cause: 請求書アップロードサイトに、本来は閲覧できない一覧情報を取得できるアクセス制御の不備があった
+vuln_target: web_app
+attack_methods:
+  - broken_access_control
+data_types:
+  - 取引先情報
+  - 氏名
+summary: 「TOKIUMインボイス」「TOKIUM電子帳簿保存」の請求書アップロードサイトが不正アクセスを受け、請求書受領企業と請求書送付企業の情報の一部が漏えいしたと公表した。12月20日に第三者が不正に作成したアカウントでログインし、アクセス制御の不備を突いて企業名などの一覧を取得した。過去の記録の調査で9月16日にも同じ不備で一覧が取得されていたことが判明した。漏えいしたのは受領企業の名称や同社発行の受け取り用メールアドレス、送付企業の名称（個人の氏名を含む場合あり）など。送付企業分は9月が推定約47万件、12月が1万9,930件。請求書自体や送付企業の個別連絡先、ログイン情報は含まれない。
+sources:
+  - title: TOKIUM 公式発表 当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ
+    url: https://corp.tokium.jp/news/91-ei6pzav/
+  - title: TOKIUM 適時開示 当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ
+    url: https://tdnet-pdf.kabutan.jp/20261230/140120261229504883.pdf
+  - title: ビジネス＋IT TOKIUMで取引先の登録情報が推計約47万件漏えい、9月の不正アクセスを12月に把握
+    url: https://news.yahoo.co.jp/articles/5ecfd41118b238075fd69cca91f67dc4a04e635a
+checklist:
+  - text: 自分（個人事業主など）が対象か知りたい場合は、TOKIUMの本件専用窓口に問い合わせる
+    url: https://corp.tokium.jp/news/91-ei6pzav/
+    link_title: TOKIUM 本件のお知らせと問い合わせ窓口

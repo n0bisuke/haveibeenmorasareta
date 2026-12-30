@@ -1,0 +1,27 @@
+organization: 福岡県
+services:
+  - 農林業総合試験場豊前分場の敷地の測量・登記業務
+industry: 行政
+country: JP
+org_type: local_gov
+prefecture: 福岡県
+date_occurred: 2026-10-03
+date_announced: 2026-11-30
+affected_count: 26
+count_note: 土地所有者ら26人分（うち署名者3人は電話番号と印影を含む）
+cause: third_party
+root_cause: 測量・登記の委託先の土地家屋調査士が、持ち出した立会証明書兼筆界承諾書を業務外の施設に立ち寄った後に紛失した
+vendor:
+  name: 公益社団法人福岡県公共嘱託登記土地家屋調査士協会
+data_types:
+  - 氏名
+  - 住所
+  - 電話番号
+summary: 農林業総合試験場豊前分場が敷地の測量や登記を委託している公益社団法人福岡県公共嘱託登記土地家屋調査士協会の土地家屋調査士が、個人情報を含む立会証明書兼筆界承諾書を紛失したと11月30日に公表した。添付資料には土地所有者25人分の氏名、登記簿上の住所、所有地番、地目、地積が、承諾書には署名した3人の氏名、住所、電話番号、印影が記載されていた。10月3日に書類を持って業務外の施設に立ち寄った後、所在不明に気づいた。不用品やシュレッダーで処分した紙片も確認したが見つかっていない。豊前分場と受託者が対象者を訪問して謝罪した。被害は確認されていない。
+sources:
+  - title: 読売新聞 福岡県：土地家屋調査士が土地所有者らの氏名など記された書類を紛失
+    url: https://www.yomiuri.co.jp/local/kyushu/news/20261201-GYS1T00137/
+  - title: Security NEXT 委託先が測量や登記関連の書類を紛失 - 福岡県
+    url: https://www.security-next.com/194727
+  - title: RKB毎日放送 県委託の土地家屋調査士が26人分の個人情報記載の書類を紛失
+    url: https://newsdig.tbs.co.jp/articles/rkb/3121806
