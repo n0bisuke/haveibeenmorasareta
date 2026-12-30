@@ -1,0 +1,33 @@
+organization: 高桑美術印刷株式会社
+services:
+  - 箱マイスター
+industry: [製造, 小売・EC]
+country: JP
+date_occurred: 2026-10-10
+date_announced: 2026-12-16
+affected_count: 15641
+count_note: 推計。2026年10月10日時点で保存されていた会員情報の件数を登録日時から推計したもので、取得が確認された件数ではない
+cause: vulnerability
+root_cause: 通販サイトで使用していたソフトウェアの脆弱性を悪用され、サイトの一部機能から10月10日・11日に不正アクセスされた
+attack_methods:
+  - known_vulnerability
+data_types:
+  - 氏名
+  - 性別
+  - 生年月日
+  - 住所
+  - 電話番号
+  - メールアドレス
+  - 会員ID
+  - 購入履歴
+  - ポイント情報
+summary: 包装資材の通販サイト「箱マイスター」が第三者の不正アクセスを受け、会員情報が漏えいしたおそれがあると公表した。12月9日に不正アクセスの疑いが判明して同日サイトを停止し、調査で10月10日・11日にサイトの一部機能が悪用された記録を確認した。原因は使用していたソフトウェアの脆弱性とみられる。対象は10月10日時点で保存されていた会員情報推計15,641件で、氏名、性別、生年月日、住所、電話番号、メールアドレス、会社名、職業、会員番号、購入回数、保有ポイント、顧客の管理メモなどが含まれる。新しいサーバー環境を構築して12月16日にサービスを再開し、警察と個人情報保護委員会に報告した。
+sources:
+  - title: 高桑美術印刷 当社ECサイト「箱マイスター」における個人情報漏えいのおそれに関するお詫びとご報告
+    url: https://hako.wave.jp/information_bar/infor_20261216_1
+  - title: Security NEXT 包装資材通販サイトで個人情報流出か - サイトの一部機能を悪用
+    url: https://www.security-next.com/194466
+  - title: セキュリティ対策Lab 包装資材EC「箱マイスター」にサイバー攻撃、15,641件の個人情報漏洩の恐れ
+    url: https://rocket-boys.co.jp/security-measures-lab/takakuwa-art-printing-hako-meister-data-breach-risk-15641-20261216
+checklist:
+  - text: 箱マイスターや配送業者を装った不審なメール・SMS・電話に注意し、急な支払先の変更は別の経路で確認する

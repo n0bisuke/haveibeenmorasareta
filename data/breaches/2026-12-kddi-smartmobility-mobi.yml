@@ -1,0 +1,22 @@
+organization: KDDIスマートモビリティ株式会社
+services:
+  - オンデマンド交通サービス「mobi」
+industry: 交通・モビリティ
+country: JP
+date_occurred: 2026-12-16
+date_announced: 2026-12-28
+affected_count: 3
+count_note: 同社が担当するエリアの利用者3名（mobiシステム全体では8名）
+cause: third_party
+root_cause: 一部エリアで利用するWILLERS社の予約システム「mobiシステム」が第三者から不正アクセスを受けた
+vendor:
+  name: WILLERS PTE. LTD.
+  group: WILLERグループ
+data_types:
+  - メールアドレス
+  - 会員ID
+  - 契約情報
+summary: オンデマンド交通サービス「mobi」の一部エリアで利用している、WILLER株式会社のグループ会社WILLERS PTE. LTD.が管理・運営する予約システム「mobiシステム」が第三者から不正アクセスを受け、同社が担当するエリアの利用者3名の情報が漏えいしたと公表した。12月24日にWILLER社から連絡を受けた。漏えいしたのはメールアドレス（3名）と、うち1名のユーザーIDとプラン種別。クレジットカード情報は決済代行会社が管理しており漏えいは確認されていない。対象の3名には個別に連絡済みで、二次被害は確認されていない。
+sources:
+  - title: KDDIスマートモビリティ WILLERS社提供の「mobiシステム」への不正アクセスによるお客さま情報の漏えいに関するお詫びとお知らせ
+    url: https://kddi.smartmobility.co.jp/news/news-3446/
