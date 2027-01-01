@@ -1,0 +1,23 @@
+organization: さくらインターネット株式会社
+services:
+  - オープンイノベーション施設「Blooming Camp」の会員管理（knotPLACE）
+industry: IT・通信
+country: JP
+date_occurred: 2026-12-17
+date_announced: 2026-12-31
+affected_count: 137
+count_note: 外部に取得が確認された請求に関する情報137件。ほかにプロフィール画像117件（うち社員8件、業務委託先関係者5件）。対象者は確認中
+cause: third_party
+root_cause: 会員管理に使う外部サービス「knotPLACE」（提供元ATOMica）が第三者の不正アクセスを受けた
+vendor:
+  name: 株式会社ATOMica
+data_types:
+  - 氏名
+  - メールアドレス
+  - 契約情報
+  - 資産・取引情報
+  - 保存データ（写真・文書等）
+summary: さくらインターネットは、運営するオープンイノベーション施設「Blooming Camp」の会員管理に使う外部サービス「knotPLACE」（提供元：株式会社ATOMica）が第三者の不正アクセスを受け、会員情報の一部が外部に取得されたと公表した。取得が確認されたのは主に2025年6月〜9月分の請求に関する情報137件（氏名、メールアドレス、契約番号、契約プラン名、請求明細、請求金額、支払方法、一部は会社名）と、12月17日に取得されていたプロフィール画像117件。住所や電話番号などの取得は確認されておらず、クレジットカード番号はknotPLACEで管理していない。同社システムへの不正アクセスは確認されていない。
+sources:
+  - title: さくらインターネット Blooming Campで利用する外部サービスへの不正アクセスによる会員情報の漏えいについて
+    url: https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/

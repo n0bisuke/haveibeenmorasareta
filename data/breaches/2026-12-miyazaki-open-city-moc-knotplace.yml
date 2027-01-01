@@ -1,0 +1,28 @@
+organization: 一般社団法人宮崎オープンシティ推進協議会
+services:
+  - MOCのサポーター会員登録・会費決済（knotPLACE）
+industry: 団体・その他
+country: JP
+org_type: public_org
+prefecture: 宮崎県
+date_occurred: 2026-12-29
+date_announced: 2026-12-31
+affected_count: null
+count_note: 件数は未公表。対象者と情報の範囲はATOMicaが調査中
+cause: third_party
+root_cause: 会員登録・会費決済に使う「knotPLACE」の提供元ATOMicaが、サーバー処理の悪用と画像保存場所の設定不備を突かれた
+vendor:
+  name: 株式会社ATOMica
+data_types:
+  - 取引先情報
+  - 氏名
+  - メールアドレス
+  - 契約情報
+  - 資産・取引情報
+  - 保存データ（写真・文書等）
+summary: 宮崎オープンシティ推進協議会（MOC）は、サポーター会員登録や会費決済に使うシステム「knotPLACE」（運営・管理：株式会社ATOMica）が12月29日夜に第三者の不正アクセスを受けたと公表した。MOCサポーター会費の請求に関する情報（企業名、担当者名、メールアドレス、契約番号、プラン、支払方法、金額）や登録者のプロフィール画像などが外部に取得された可能性があるとATOMicaから報告を受けた。原因はユーザー情報を更新するサーバー処理の悪用と画像保存場所のアクセス設定の不備とされる。クレジットカード番号などの取得は確認されていない。対象者にはATOMicaと協議会から個別に連絡する。
+sources:
+  - title: 宮崎オープンシティ推進協議会 【重要】MOC利用システム「knotPLACE」への不正アクセスと今後のご利用について
+    url: https://www.moc.ne.jp/news/7484.html
+checklist:
+  - text: ATOMica、knotPLACE、MOCを名乗る不審なメール・SMS・電話に注意し、同じパスワードを使う他サービスのパスワードを変更する
