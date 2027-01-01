@@ -1,0 +1,30 @@
+organization: 愛媛県
+services:
+  - 官民共創拠点「E:N BASE」の施設利用システム（knotPLACE）
+industry: 行政
+country: JP
+org_type: local_gov
+prefecture: 愛媛県
+date_occurred: 2026-12-29
+date_announced: 2026-12-30
+affected_count: 29
+count_note: 流出した可能性が高い会員数（12月30日18時時点の推定）。調査継続中で変わる可能性あり
+cause: third_party
+root_cause: 入館や予約に使う施設利用システム「knotPLACE」の提供元ATOMicaが第三者の不正アクセスを受けた
+vendor:
+  name: 株式会社ATOMica
+data_types:
+  - 氏名
+  - メールアドレス
+  - 住所
+  - 電話番号
+  - 性別
+  - 生年月日
+summary: 愛媛県は、県庁の官民共創拠点「E:N BASE」の入館や予約に使う施設利用システム「knotPLACE」（提供元：株式会社ATOMica）が第三者の不正アクセスを受け、会員29名の氏名、所属、メールアドレスが外部に流出した可能性が高いと公表した。29名のうち一部は住所、電話番号、性別、生年月日なども閲覧された可能性がある。ATOMicaが12月29日21時台に不審な操作を確認し、同日22時ごろにknotPLACEを全面停止した。対象者には県から個別にメールで連絡する。
+sources:
+  - title: 愛媛県 【重要】E:N BASE会員の個人情報が漏えいした可能性に関するお詫びとお知らせ
+    url: https://www.pref.ehime.jp/page/167987.html
+  - title: 南海放送（Yahoo!ニュース） 「E:N BASE」の施設利用システムに不正アクセス…29人分の個人情報流出の可能性
+    url: https://news.yahoo.co.jp/articles/297d15c51dbde6c60665a0614726ddf4c6969c83
+checklist:
+  - text: E:N BASE、愛媛県、ATOMica、knotPLACEを名乗る不審なメール・SMS・電話に注意する

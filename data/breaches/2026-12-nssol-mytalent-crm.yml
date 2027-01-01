@@ -1,0 +1,26 @@
+organization: 日鉄ソリューションズ株式会社
+group: 日本製鉄グループ
+services:
+  - 採用活動のメール情報配信
+industry: IT・通信
+country: JP
+date_occurred: 2026-12-20
+date_announced: 2026-12-31
+affected_count: 1560
+count_note: 現時点で確認されている人数。採用活動の情報配信サービスの登録者
+cause: third_party
+root_cause: 採用活動のメール情報配信を委託するTalentXの「MyTalent CRM」が第三者に不正アクセスされた
+vendor:
+  name: 株式会社TalentX
+data_types:
+  - 氏名
+  - メールアドレス
+  - 電話番号
+  - 生年月日
+  - 性別
+summary: 日鉄ソリューションズは、採用活動のメール情報配信を委託している株式会社TalentXの「MyTalent CRM」が12月20日に第三者の不正アクセスを受け、採用活動の情報配信サービスに登録した1,560名（現時点で確認されている人数）の個人情報が漏えいしたと公表した。12月24日にTalentXの調査で判明した。項目は氏名、メールアドレス、電話番号、生年月日、性別、登録時に入力した情報や採用活動に関連する情報などで、決済情報は含まれない。採用サイトの応募フォームから提出された応募書類などは対象外。二次被害は確認されていない。個人情報保護委員会に報告した。
+sources:
+  - title: 日鉄ソリューションズ 当社委託先サービス「MyTalent CRM」への不正アクセスによる個人情報の漏えいについて
+    url: https://www.nssol.nipponsteel.com/press/2026/20261231_170000.html
+checklist:
+  - text: 日鉄ソリューションズや採用関係者を名乗る不審なメール・SMS・電話に応じない

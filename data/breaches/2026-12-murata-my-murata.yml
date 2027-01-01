@@ -1,0 +1,19 @@
+organization: 株式会社村田製作所
+services:
+  - 登録会員制ポータルサイト「my Murata」
+industry: 製造
+country: JP
+status: investigating
+issue: https://github.com/n0bisuke/haveibeenmorasareta/issues/53
+date_occurred: 2026-12-23
+date_announced: 2026-12-29
+affected_count: null
+count_note: 件数・項目は未公表（調査中）
+cause: unauthorized_access
+root_cause: 登録会員制ポータルサイト「my Murata」で不正アクセスが疑われる事象を確認した（原因は調査中）
+summary: 村田製作所は、登録会員制ポータルサイト「my Murata」で12月23日に不正アクセスが疑われる事象を確認し、調査の結果、同サイトに登録された個人情報が不正に読み出された可能性を確認したと公表した。件数や項目は公表しておらず、漏えいが確認されれば対象者に個別に連絡する。対象システムを隔離し、外部の専門機関と調査している。サイトは即時停止し、再開時期は未定。基幹システムや電子メールシステムへの被害は認められていない。2026年3月に公表したIT環境への不正アクセスとは別の事案で、関連を示す事実は確認されていない。
+sources:
+  - title: 村田製作所 登録会員制ポータルサイト「my Murata」への不正アクセスに関するお知らせ
+    url: https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1229
+checklist:
+  - text: 村田製作所を名乗る不審なメールのリンクや添付ファイルを開かない
