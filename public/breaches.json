@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T10:30:28.000Z",
-  "count": 1690,
+  "generated_at": "2027-01-01T11:14:30.000Z",
+  "count": 1701,
   "severity_levels": [
     {
       "id": "critical",
@@ -468,6 +468,390 @@
   ],
   "breaches": [
     {
+      "id": "2026-12-atomica-knotplace",
+      "organization": "株式会社ATOMica",
+      "services": [
+        "knotPLACE（コワーキングスペース向け会員・契約管理システム）"
+      ],
+      "industry": "IT・通信",
+      "country": "JP",
+      "date_occurred": "2026-12-29",
+      "date_announced": "2026-12-31",
+      "affected_count": 8802,
+      "count_note": "対象となるユーザー数（2026年12月29日時点の登録情報）。重複を整理中で変動の可能性あり",
+      "cause": "vulnerability",
+      "root_cause": "アプリケーションの脆弱性を悪用されて侵入された。プロフィール画像等の保存場所のアクセス設定にも不備があった",
+      "vuln_target": "web_app",
+      "attack_methods": [
+        "broken_access_control"
+      ],
+      "data_types": [
+        "氏名",
+        "性別",
+        "生年月日",
+        "電話番号",
+        "メールアドレス",
+        "会員ID",
+        "パスワード（保管形式不明）",
+        "保存データ（写真・文書等）",
+        "契約情報",
+        "利用履歴",
+        "住所"
+      ],
+      "summary": "ATOMicaは、同社が開発・提供するコワーキングスペース向け会員・契約管理システム「knotPLACE」が第三者の不正アクセスを受け、会員の個人情報の一部が漏えいした、または漏えいした可能性があると公表した。12月29日21時頃に異常なアクセスを検知し、データベース内の情報の外部持ち出しの痕跡を確認して一部機能を停止した。対象は8,802件（ユーザー数）で、氏名、性別、生年月日、電話番号、メールアドレス、ログインID、パスワード、プロフィール画像、契約プラン、利用施設名、契約期間、利用履歴、請求先住所など。パスワード文字列の流出は確認されていないが、不正利用のおそれから対象に含めた。原因はアプリケーションの脆弱性の悪用と、画像の保存場所のアクセス設定の不備。カード情報は保持していない。",
+      "sources": [
+        {
+          "title": "ATOMica 当社サービス「knotPLACE」への不正アクセスによる個人情報および契約情報の漏洩に関するお詫びとお知らせ",
+          "url": "https://atomica.co.jp/news/wxwrii5d16a"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "knotPLACEと同じパスワードを他のサービスで使っていれば変更し、サービス再開時にパスワードを再設定する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 2,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-miyazaki-open-city-moc-knotplace",
+      "organization": "一般社団法人宮崎オープンシティ推進協議会",
+      "services": [
+        "MOCのサポーター会員登録・会費決済（knotPLACE）"
+      ],
+      "industry": "団体・その他",
+      "country": "JP",
+      "org_type": "public_org",
+      "prefecture": "宮崎県",
+      "date_occurred": "2026-12-29",
+      "date_announced": "2026-12-31",
+      "affected_count": null,
+      "count_note": "件数は未公表。対象者と情報の範囲はATOMicaが調査中",
+      "cause": "third_party",
+      "root_cause": "会員登録・会費決済に使う「knotPLACE」の提供元ATOMicaが、サーバー処理の悪用と画像保存場所の設定不備を突かれた",
+      "vendor": {
+        "name": "株式会社ATOMica"
+      },
+      "data_types": [
+        "取引先情報",
+        "氏名",
+        "メールアドレス",
+        "契約情報",
+        "資産・取引情報",
+        "保存データ（写真・文書等）"
+      ],
+      "summary": "宮崎オープンシティ推進協議会（MOC）は、サポーター会員登録や会費決済に使うシステム「knotPLACE」（運営・管理：株式会社ATOMica）が12月29日夜に第三者の不正アクセスを受けたと公表した。MOCサポーター会費の請求に関する情報（企業名、担当者名、メールアドレス、契約番号、プラン、支払方法、金額）や登録者のプロフィール画像などが外部に取得された可能性があるとATOMicaから報告を受けた。原因はユーザー情報を更新するサーバー処理の悪用と画像保存場所のアクセス設定の不備とされる。クレジットカード番号などの取得は確認されていない。対象者にはATOMicaと協議会から個別に連絡する。",
+      "sources": [
+        {
+          "title": "宮崎オープンシティ推進協議会 【重要】MOC利用システム「knotPLACE」への不正アクセスと今後のご利用について",
+          "url": "https://www.moc.ne.jp/news/7484.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "ATOMica、knotPLACE、MOCを名乗る不審なメール・SMS・電話に注意し、同じパスワードを使う他サービスのパスワードを変更する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 2,
+      "reliability": "mid"
+    },
+    {
+      "id": "2026-12-nssol-mytalent-crm",
+      "organization": "日鉄ソリューションズ株式会社",
+      "group": "日本製鉄グループ",
+      "services": [
+        "採用活動のメール情報配信"
+      ],
+      "industry": "IT・通信",
+      "country": "JP",
+      "date_occurred": "2026-12-20",
+      "date_announced": "2026-12-31",
+      "affected_count": 1560,
+      "count_note": "現時点で確認されている人数。採用活動の情報配信サービスの登録者",
+      "cause": "third_party",
+      "root_cause": "採用活動のメール情報配信を委託するTalentXの「MyTalent CRM」が第三者に不正アクセスされた",
+      "vendor": {
+        "name": "株式会社TalentX"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "電話番号",
+        "生年月日",
+        "性別"
+      ],
+      "summary": "日鉄ソリューションズは、採用活動のメール情報配信を委託している株式会社TalentXの「MyTalent CRM」が12月20日に第三者の不正アクセスを受け、採用活動の情報配信サービスに登録した1,560名（現時点で確認されている人数）の個人情報が漏えいしたと公表した。12月24日にTalentXの調査で判明した。項目は氏名、メールアドレス、電話番号、生年月日、性別、登録時に入力した情報や採用活動に関連する情報などで、決済情報は含まれない。採用サイトの応募フォームから提出された応募書類などは対象外。二次被害は確認されていない。個人情報保護委員会に報告した。",
+      "sources": [
+        {
+          "title": "日鉄ソリューションズ 当社委託先サービス「MyTalent CRM」への不正アクセスによる個人情報の漏えいについて",
+          "url": "https://www.nssol.nipponsteel.com/press/2026/20261231_170000.html"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "日鉄ソリューションズや採用関係者を名乗る不審なメール・SMS・電話に応じない"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 11,
+      "reliability": "mid"
+    },
+    {
+      "id": "2026-12-sakura-internet-blooming-camp-knotplace",
+      "organization": "さくらインターネット株式会社",
+      "services": [
+        "オープンイノベーション施設「Blooming Camp」の会員管理（knotPLACE）"
+      ],
+      "industry": "IT・通信",
+      "country": "JP",
+      "date_occurred": "2026-12-17",
+      "date_announced": "2026-12-31",
+      "affected_count": 137,
+      "count_note": "外部に取得が確認された請求に関する情報137件。ほかにプロフィール画像117件（うち社員8件、業務委託先関係者5件）。対象者は確認中",
+      "cause": "third_party",
+      "root_cause": "会員管理に使う外部サービス「knotPLACE」（提供元ATOMica）が第三者の不正アクセスを受けた",
+      "vendor": {
+        "name": "株式会社ATOMica"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "契約情報",
+        "資産・取引情報",
+        "保存データ（写真・文書等）"
+      ],
+      "summary": "さくらインターネットは、運営するオープンイノベーション施設「Blooming Camp」の会員管理に使う外部サービス「knotPLACE」（提供元：株式会社ATOMica）が第三者の不正アクセスを受け、会員情報の一部が外部に取得されたと公表した。取得が確認されたのは主に2025年6月〜9月分の請求に関する情報137件（氏名、メールアドレス、契約番号、契約プラン名、請求明細、請求金額、支払方法、一部は会社名）と、12月17日に取得されていたプロフィール画像117件。住所や電話番号などの取得は確認されておらず、クレジットカード番号はknotPLACEで管理していない。同社システムへの不正アクセスは確認されていない。",
+      "sources": [
+        {
+          "title": "さくらインターネット Blooming Campで利用する外部サービスへの不正アクセスによる会員情報の漏えいについて",
+          "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 14,
+      "reliability": "mid"
+    },
+    {
+      "id": "2026-12-bell-shotan",
+      "organization": "ベル少額短期保険株式会社",
+      "group": "鎌倉新書グループ",
+      "services": [
+        "Web申込サイト",
+        "代理店マイページ",
+        "共済の支部向けサイト",
+        "申込書印字サイト"
+      ],
+      "industry": "金融・保険",
+      "country": "JP",
+      "date_occurred": "2026-10-20",
+      "date_announced": "2026-12-30",
+      "affected_count": 96000,
+      "count_note": "延べ約9万6千人（重複を含む）。共済・Web申込の契約者、被保険者、受取人（解約者を含む）など。11月29日の不正アクセスでは約10件",
+      "cause": "vulnerability",
+      "root_cause": "Web申込サイトのプログラムの脆弱性を悪用され、データベースに不正アクセスされたとみている",
+      "vuln_target": "web_app",
+      "data_types": [
+        "氏名",
+        "住所",
+        "電話番号",
+        "生年月日",
+        "性別",
+        "メールアドレス",
+        "契約情報",
+        "会員ID",
+        "パスワード（保管形式不明）"
+      ],
+      "summary": "鎌倉新書は、連結子会社で葬儀に備える少額短期保険を扱うベル少額短期保険のWeb申込サイト等が第三者の不正アクセスを受け、延べ約9万6千人分（重複を含む）の個人情報が漏えいしたおそれがあると公表した。12月28日に不審なアクセスを検知し、翌29日の調査で10月20日にデータベースへの不正アクセスがあり共済とWeb申込の情報が読み出された可能性と、11月29日にも約10件が読み取られた可能性が判明した。項目は氏名、住所、電話番号、生年月日、性別、メールアドレス、続柄や契約金額などの契約内容、共済の支部向けサイトのログインIDとパスワード。健康告知や口座情報の流出は確認されていない。原因はWeb申込サイトのプログラムの脆弱性とみており、4つのサイトを停止した。",
+      "sources": [
+        {
+          "title": "鎌倉新書 当社子会社への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ（適時開示）",
+          "url": "https://contents.xj-storage.jp/xcontents/AS02853/0847538b/db8e/4c8d/b1fa/6816a674be9f/140120261230505050.pdf"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "ベル少額短期保険を名乗る不審な電話・メール・郵便物に注意する"
+        },
+        {
+          "text": "共済の支部向けサイトと同じパスワードを他のサービスで使っていれば変更する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 71,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-ehime-pref-en-base-knotplace",
+      "organization": "愛媛県",
+      "services": [
+        "官民共創拠点「E:N BASE」の施設利用システム（knotPLACE）"
+      ],
+      "industry": "行政",
+      "country": "JP",
+      "org_type": "local_gov",
+      "prefecture": "愛媛県",
+      "date_occurred": "2026-12-29",
+      "date_announced": "2026-12-30",
+      "affected_count": 29,
+      "count_note": "流出した可能性が高い会員数（12月30日18時時点の推定）。調査継続中で変わる可能性あり",
+      "cause": "third_party",
+      "root_cause": "入館や予約に使う施設利用システム「knotPLACE」の提供元ATOMicaが第三者の不正アクセスを受けた",
+      "vendor": {
+        "name": "株式会社ATOMica"
+      },
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "住所",
+        "電話番号",
+        "性別",
+        "生年月日"
+      ],
+      "summary": "愛媛県は、県庁の官民共創拠点「E:N BASE」の入館や予約に使う施設利用システム「knotPLACE」（提供元：株式会社ATOMica）が第三者の不正アクセスを受け、会員29名の氏名、所属、メールアドレスが外部に流出した可能性が高いと公表した。29名のうち一部は住所、電話番号、性別、生年月日なども閲覧された可能性がある。ATOMicaが12月29日21時台に不審な操作を確認し、同日22時ごろにknotPLACEを全面停止した。対象者には県から個別にメールで連絡する。",
+      "sources": [
+        {
+          "title": "愛媛県 【重要】E:N BASE会員の個人情報が漏えいした可能性に関するお詫びとお知らせ",
+          "url": "https://www.pref.ehime.jp/page/167987.html"
+        },
+        {
+          "title": "南海放送（Yahoo!ニュース） 「E:N BASE」の施設利用システムに不正アクセス…29人分の個人情報流出の可能性",
+          "url": "https://news.yahoo.co.jp/articles/297d15c51dbde6c60665a0614726ddf4c6969c83"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "E:N BASE、愛媛県、ATOMica、knotPLACEを名乗る不審なメール・SMS・電話に注意する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 1,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-honshi-expressway",
+      "organization": "本州四国連絡高速道路株式会社",
+      "services": [
+        "非常時に関係者と情報を共有するためのシステム"
+      ],
+      "industry": "交通・モビリティ",
+      "country": "JP",
+      "date_occurred": "2026-12-28",
+      "date_announced": "2026-12-30",
+      "affected_count": 192,
+      "count_note": "社員141件、関係機関職員51件。ほかに個人情報に該当しない関係機関の名称とメールアドレス238件も流出",
+      "cause": "unauthorized_access",
+      "root_cause": "非常時の情報共有のためクラウドサービス上に構築したシステムが第三者の不正アクセスを受けた（原因は調査中）",
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "従業員情報"
+      ],
+      "summary": "本州四国連絡高速道路（本四高速）は、非常時に関係者と情報を共有するためのシステムが12月28日に第三者の不正アクセスを受け、保存されていた個人情報192件が外部に流出したと公表した。内訳は同社社員の姓、役職、メールアドレス141件と、関係機関職員の姓、所属組織名称、役職、メールアドレス51件。個人情報に該当しない関係機関の名称とメールアドレス238件も流出した。報道によると関係機関には国土交通省や他の高速道路会社、自治体などが含まれ、システムはクラウドサービス上に構築していた。高速道路の利用者や取引先の情報の流出は確認されていない。外部からのアクセスを遮断し、個人情報保護委員会に報告した。",
+      "sources": [
+        {
+          "title": "本州四国連絡高速道路 不正アクセスに伴う個人情報の流出について",
+          "url": "https://www.jb-honshi.co.jp/corp_index/news/pdf/2026/261230news-1.pdf"
+        },
+        {
+          "title": "神戸新聞NEXT（Yahoo!ニュース） 本四高速会社で192人分の個人情報漏えい　非常時の情報共有システムに不正アクセス",
+          "url": "https://news.yahoo.co.jp/articles/ebae47439252a6b7871b87afd48c16430465310d"
+        }
+      ],
+      "severity": "medium",
+      "disclosure_days": 2,
+      "reliability": "mid"
+    },
+    {
+      "id": "2026-12-kimoto-web-meisai",
+      "organization": "株式会社きもと",
+      "services": [
+        "KIMOTO WEB明細サービス（請求書発行サービス）"
+      ],
+      "industry": "製造",
+      "country": "JP",
+      "date_occurred": "2026-12-26",
+      "date_announced": "2026-12-30",
+      "affected_count": null,
+      "count_note": "請求書発行サービスを利用する取引先最大1,836社（人数は未公表）。一部帳票等のダウンロードが確認されたのは4社",
+      "cause": "unauthorized_access",
+      "root_cause": "利用する請求書発行サービスの同社管理画面に第三者がなりすましで不正ログインした",
+      "attack_methods": [
+        "stolen_credentials"
+      ],
+      "data_types": [
+        "取引先情報",
+        "メールアドレス",
+        "郵便番号",
+        "住所",
+        "会員ID",
+        "保存データ（写真・文書等）"
+      ],
+      "summary": "きもと（KIMOTO）は、利用している請求書発行サービス「KIMOTO WEB明細サービス」で第三者による同社管理画面への不正ログイン（なりすまし）が発生し、顧客情報の一部が閲覧・取得された可能性があると公表した。12月26日に不正アクセスと一部情報の改ざんを確認し、28日にサービスの利用を停止した。対象は同サービスを利用する最大1,836社で、会社名、メールアドレス、郵便番号・住所、ログインID。大半は閲覧にとどまるが、4社では一部帳票等のダウンロードが確認され、個別に連絡した。金銭的被害などの二次被害は確認されていない。請求書の送信元メールアドレスを変更する。",
+      "sources": [
+        {
+          "title": "KIMOTO 【重要】外部からの不正アクセスによる情報漏えいの可能性に関するお知らせとお詫び",
+          "url": "https://www.kimoto.co.jp/news/news_20261230"
+        },
+        {
+          "title": "株探（Yahoo!ファイナンス） ＫＩＭＯＴＯ－もみ合い 外部からの不正アクセスによる情報漏えいの可能性",
+          "url": "https://finance.yahoo.co.jp/news/detail/4c2336f1411f1a3a9afbde50d181b18a90381c82"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "きもとをかたるメールや、請求内容・振込先口座の変更の連絡は担当者に確認してから対応する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 4,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-mazda-auth-server",
+      "organization": "マツダ株式会社",
+      "services": [
+        "社内の認証システム（業務システムのアカウント）"
+      ],
+      "industry": "製造",
+      "country": "JP",
+      "date_occurred": "2026-12-24",
+      "date_announced": "2026-12-30",
+      "affected_count": 10831,
+      "count_note": "最大10,831件（重複を含む現時点の最大値）。同社、国内外のグループ会社、販売会社、取引先（業務委託先を含む）の従業員等。顧客の情報は含まれない",
+      "cause": "vulnerability",
+      "root_cause": "社内で運用する認証システムのサーバーの脆弱性を悪用され、参照するアカウント情報の取得を試みた痕跡が確認された",
+      "vuln_target": "business_tool",
+      "data_types": [
+        "氏名",
+        "メールアドレス",
+        "会員ID",
+        "パスワード（保管形式不明）",
+        "従業員情報",
+        "取引先情報"
+      ],
+      "summary": "マツダは、社内で運用する認証システムのサーバーが12月24日から25日にかけて外部の第三者にシステムの脆弱性を悪用して不正アクセスされ、アカウント情報の一部が漏えいした可能性があると公表した。対象は業務システムのアカウントを持つ同社、国内外のグループ会社、販売会社、取引先（業務委託先を含む）の従業員等で、氏名、メールアドレス、ユーザーID、パスワードの最大10,831件（重複を含む）。顧客の個人情報とクレジットカード情報は含まれない。12月25日に認識してアクセスを遮断し、27日にも新たな不審な通信を検知して遮断した。パスワードを初期化し、一部の業務システムを停止した。3月の倉庫業務管理システム、10月の会員コミュニティサイトの事案とは別の事案。",
+      "sources": [
+        {
+          "title": "マツダ 当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+          "url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf"
+        },
+        {
+          "title": "テレビ新広島（Yahoo!ニュース） マツダ 社内システムに不正アクセス １万件超の個人情報漏えいの可能性",
+          "url": "https://news.yahoo.co.jp/articles/7078728a98369c593510cf6fe35377afe508a553"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "マツダの業務システムと同じパスワードを他のサービスで使っていれば変更する"
+        }
+      ],
+      "severity": "high",
+      "disclosure_days": 6,
+      "reliability": "high"
+    },
+    {
       "id": "2026-12-tokium-upload-site",
       "organization": "株式会社TOKIUM",
       "services": [
@@ -606,6 +990,38 @@
       ],
       "severity": "high",
       "disclosure_days": 9,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-murata-my-murata",
+      "organization": "株式会社村田製作所",
+      "services": [
+        "登録会員制ポータルサイト「my Murata」"
+      ],
+      "industry": "製造",
+      "country": "JP",
+      "status": "investigating",
+      "issue": "https://github.com/n0bisuke/haveibeenmorasareta/issues/53",
+      "date_occurred": "2026-12-23",
+      "date_announced": "2026-12-29",
+      "affected_count": null,
+      "count_note": "件数・項目は未公表（調査中）",
+      "cause": "unauthorized_access",
+      "root_cause": "登録会員制ポータルサイト「my Murata」で不正アクセスが疑われる事象を確認した（原因は調査中）",
+      "summary": "村田製作所は、登録会員制ポータルサイト「my Murata」で12月23日に不正アクセスが疑われる事象を確認し、調査の結果、同サイトに登録された個人情報が不正に読み出された可能性を確認したと公表した。件数や項目は公表しておらず、漏えいが確認されれば対象者に個別に連絡する。対象システムを隔離し、外部の専門機関と調査している。サイトは即時停止し、再開時期は未定。基幹システムや電子メールシステムへの被害は認められていない。2026年3月に公表したIT環境への不正アクセスとは別の事案で、関連を示す事実は確認されていない。",
+      "sources": [
+        {
+          "title": "村田製作所 登録会員制ポータルサイト「my Murata」への不正アクセスに関するお知らせ",
+          "url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1229"
+        }
+      ],
+      "checklist": [
+        {
+          "text": "村田製作所を名乗る不審なメールのリンクや添付ファイルを開かない"
+        }
+      ],
+      "severity": null,
+      "disclosure_days": 6,
       "reliability": "high"
     },
     {
@@ -13003,6 +13419,40 @@
         }
       ],
       "severity": "high",
+      "disclosure_days": null,
+      "reliability": "high"
+    },
+    {
+      "id": "2026-12-mazda-karte",
+      "organization": "マツダ株式会社",
+      "services": [
+        "オフィシャルウェブサイト（お知らせ表示・アンケート）"
+      ],
+      "industry": "製造",
+      "country": "JP",
+      "date_announced": "2026-12-04",
+      "affected_count": 114446,
+      "count_note": "最大114,446件の「お客さま番号」（社内管理用のランダムな識別番号で、単体では個人を特定できない）。氏名・メールアドレス・パスワード・カード情報は含まない",
+      "cause": "third_party",
+      "root_cause": "公式サイトのお知らせ表示やアンケートに使う委託先プレイドの「KARTE」が第三者の不正アクセスを受けた",
+      "vendor": {
+        "name": "株式会社プレイド"
+      },
+      "data_types": [
+        "会員ID"
+      ],
+      "summary": "マツダは、オフィシャルウェブサイトのお知らせ表示やアンケートに利用している業務委託先の株式会社プレイドのサービス「KARTE」が第三者の不正アクセスを受け、KARTEに保管されていた顧客情報の一部が漏えいした可能性があると公表した。11月16日にプレイドから報告を受けた。対象は社内管理上ランダムに付与している「お客さま番号」の最大114,446件で、ログインIDではなく単体では個人を特定できない。メールアドレス、氏名、パスワード、クレジットカード情報は含まれない。マツダのシステムへの不正アクセスは確認されていない。公式サイトでのKARTEの利用を停止し、個人情報保護委員会への報告などを進めている。",
+      "sources": [
+        {
+          "title": "マツダ 当社委託先が提供するサービス「KARTE」への不正アクセスに関するお詫びとお知らせ",
+          "url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261204a.pdf"
+        },
+        {
+          "title": "レスポンス マツダ、委託先サービス「KARTE」に不正アクセス…顧客の番号が最大11万4446件漏えいの可能性",
+          "url": "https://s.response.jp/article/2026/12/07/419861.html"
+        }
+      ],
+      "severity": "low",
       "disclosure_days": null,
       "reliability": "high"
     },
@@ -37280,6 +37730,10 @@
         {
           "title": "日経クロステック 無印、カード番号109万件流出恐れ 発行会社が削除を依頼も実行せず",
           "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001537/"
+        },
+        {
+          "title": "日経クロステック 無印良品が不正アクセス被害の会見　109万件のカード番号が全桁漏洩の恐れ　クレディセゾンからの削除依頼にも応じず",
+          "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800012/121700351"
         }
       ],
       "severity": "critical",
